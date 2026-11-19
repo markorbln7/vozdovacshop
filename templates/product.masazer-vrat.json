@@ -1,0 +1,924 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "cro-product-main",
+      "blocks": {
+        "stars": {
+          "type": "stars",
+          "disabled": true,
+          "settings": {
+            "rating": 4.8,
+            "star_color": "#00b67a",
+            "label": "1.392 ocene kupaca"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "usps": {
+          "type": "usp_list",
+          "settings": {
+            "item_1": "👐 4 rotirajuća čvora gnječe kao prave ruke masera",
+            "item_2": "🔥 Prijatno grejanje opušta napete mišiće i čvorove",
+            "item_3": "⚙️ 2 brzine i promena smera rotacije",
+            "item_4": "🙌 Hands-free — kod kuće, na poslu ili u kolima"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_saving": true,
+            "note": "Specijalna akcija — 30% popusta, uštedite 1.110 RSD"
+          }
+        },
+        "trust": {
+          "type": "trust_badges",
+          "settings": {
+            "image_url_1": "",
+            "emoji_1": "💆",
+            "title_1": "Masaža kad god poželite",
+            "text_1": "Bez zakazivanja i odlaska u salon",
+            "image_url_2": "",
+            "emoji_2": "📸",
+            "title_2": "100% kao na slici",
+            "text_2": "Bez iznenađenja i skrivenih mana",
+            "image_url_3": "",
+            "emoji_3": "🚚",
+            "title_3": "Ekspresna dostava",
+            "text_3": "Na vašoj adresi za 1–2 dana"
+          }
+        },
+        "stock": {
+          "type": "stock",
+          "settings": {
+            "text": "🔴 Požurite! Po akcijskoj ceni ostalo je još samo",
+            "count": "14 komada",
+            "show_bar": true,
+            "percent": 20
+          }
+        },
+        "buy": {
+          "type": "buy",
+          "settings": {
+            "action": "cart",
+            "show_quantity": true,
+            "pulse": true,
+            "button_label": "NARUČI MASAŽER -30%",
+            "sold_out_label": "Rasprodato",
+            "unavailable_label": "Nedostupno",
+            "adding_label": "Dodajem…",
+            "added_label": "Dodato u korpu",
+            "cart_label": "Idi na korpu",
+            "button_color": "#41bc3f",
+            "button_text_color": "#ffffff",
+            "note": "🔒 Plaćanje pouzećem — platite tek kada paket stigne"
+          }
+        },
+        "countdown": {
+          "type": "countdown",
+          "settings": {
+            "title": "AKCIJA -30% SE USKORO ZAVRŠAVA!",
+            "subtitle": "Cena od 2.590 RSD važi dok traju zalihe",
+            "deadline": "",
+            "rolling_hours": 48
+          }
+        },
+        "description": {
+          "type": "description",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "stars",
+        "title",
+        "usps",
+        "price",
+        "trust",
+        "stock",
+        "buy",
+        "countdown",
+        "description"
+      ],
+      "name": "Proizvod",
+      "settings": {
+        "product": "",
+        "media_position": "left",
+        "media_fit": "contain",
+        "show_thumbnails": true,
+        "thumbnails_per_row": 5,
+        "media_radius": 0,
+        "enable_zoom": true,
+        "show_discount_badge": true,
+        "sticky_info": false,
+        "accent_color": "#1e3d2f",
+        "enable_sticky_atc": true,
+        "sticky_button_label": "NARUČI MASAŽER -30%",
+        "sticky_button_color": "#41bc3f",
+        "padding_top": 0,
+        "padding_bottom": 24
+      }
+    },
+    "image_spine": {
+      "type": "cro-media-with-text",
+      "name": "Slika — ukočen vrat",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/masazer-vrat-2-ukocen-vrat.png",
+        "image_url": "",
+        "image_alt": "4D masažer za vrat sa grejanjem — rešenje za ukočen vrat",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Ukočen vrat posle celog dana za računarom?",
+        "highlight_words": "ukočen vrat",
+        "text": "<p>Sati za računarom, telefon u ruci, vožnja, stres — sve se skuplja u vratu i ramenima. Mišići se zategnu, naprave se čvorovi, a uveče osetite ukočenost, pa čak i glavobolju.</p><p>Dovoljno je <strong>10 minuta dnevno</strong>: postavite masažer oko vrata, uključite grejanje i pustite da 4 rotirajuća čvora odrade posao — bez zakazivanja i bez gužve.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1e3d2f",
+        "highlight_color": "#dcebdf",
+        "button_color": "#41bc3f",
+        "padding_top": 28,
+        "padding_bottom": 20
+      }
+    },
+    "icons": {
+      "type": "cro-icons-with-content",
+      "blocks": {
+        "i1": {
+          "type": "item",
+          "settings": {
+            "emoji": "👐",
+            "title": "4D gnječenje",
+            "text": "<p>4 rotirajuća čvora imitiraju ruke masera i duboko gnječe napete mišiće.</p>"
+          }
+        },
+        "i2": {
+          "type": "item",
+          "settings": {
+            "emoji": "🔥",
+            "title": "Prijatno grejanje",
+            "text": "<p>Toplota pospešuje cirkulaciju i brže opušta zategnut vrat i ramena.</p>"
+          }
+        },
+        "i3": {
+          "type": "item",
+          "settings": {
+            "emoji": "⚙️",
+            "title": "2 brzine i smer",
+            "text": "<p>Birate jačinu i menjate smer rotacije — masaža po vašoj meri.</p>"
+          }
+        },
+        "i4": {
+          "type": "item",
+          "settings": {
+            "emoji": "🙌",
+            "title": "Hands-free",
+            "text": "<p>Kaiševi drže masažer na mestu, pa radite, čitate ili gledate TV dok se opuštate.</p>"
+          }
+        },
+        "i5": {
+          "type": "item",
+          "settings": {
+            "emoji": "🧳",
+            "title": "Prenosiv",
+            "text": "<p>Mali i lagan — koristite ga kod kuće, na poslu ili na putu.</p>"
+          }
+        },
+        "i6": {
+          "type": "item",
+          "settings": {
+            "emoji": "💪",
+            "title": "Vrat, ramena i leđa",
+            "text": "<p>Pogodan za vrat, ramena i gornji deo leđa — tamo gde se napetost najviše skuplja.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "i1",
+        "i2",
+        "i3",
+        "i4",
+        "i5",
+        "i6"
+      ],
+      "name": "Ikone — prednosti",
+      "settings": {
+        "heading": "Zašto ga ljudi vole",
+        "heading_alignment": "center",
+        "columns": "3",
+        "icon_size": 56,
+        "background_color": "#ffffff",
+        "accent_color": "#1e3d2f",
+        "highlight_color": "#dcebdf",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_love": {
+      "type": "cro-media-with-text",
+      "name": "Slika — ruke masera",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/masazer-vrat-3-ruke-masera.png",
+        "image_url": "",
+        "image_alt": "4D masažer za vrat — gnječenje, grejanje, 2 brzine, prenosiv",
+        "image_width": 1080,
+        "image_height": 1350,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "4/5",
+        "media_position": "right",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Ruke masera u jednom malom uređaju",
+        "highlight_words": "Ruke masera",
+        "text": "<p>Četiri rotirajuća čvora oblikovana kao prsti <strong>hvataju i gnječe mišić</strong>, baš kao što to rade ruke masera — duboko, ali prijatno.</p><p>Birate između 2 brzine i menjate smer rotacije, a funkcija grejanja daje prijatnu toplotu koja <strong>pospešuje cirkulaciju i opušta napetost</strong>. Kaiševi drže masažer na mestu, pa su vam ruke slobodne.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1e3d2f",
+        "highlight_color": "#dcebdf",
+        "button_color": "#41bc3f",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "ticker": {
+      "type": "cro-ticker",
+      "blocks": {
+        "t1": {
+          "type": "item",
+          "settings": {
+            "text": "4D gnječenje",
+            "icon": ""
+          }
+        },
+        "t2": {
+          "type": "item",
+          "settings": {
+            "text": "Prijatno grejanje",
+            "icon": ""
+          }
+        },
+        "t3": {
+          "type": "item",
+          "settings": {
+            "text": "2 brzine",
+            "icon": ""
+          }
+        },
+        "t4": {
+          "type": "item",
+          "settings": {
+            "text": "Hands-free",
+            "icon": ""
+          }
+        },
+        "t5": {
+          "type": "item",
+          "settings": {
+            "text": "Prenosiv",
+            "icon": ""
+          }
+        },
+        "t6": {
+          "type": "item",
+          "settings": {
+            "text": "Plaćanje pouzećem",
+            "icon": ""
+          }
+        }
+      },
+      "block_order": [
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "t5",
+        "t6"
+      ],
+      "name": "Traka — prednosti",
+      "settings": {
+        "background_color": "#1e3d2f",
+        "text_color": "#ffffff",
+        "outer_background": "#ffffff",
+        "speed": 50,
+        "direction": "left",
+        "bar_padding": 16,
+        "aria_label": "Prednosti proizvoda",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_cover": {
+      "type": "cro-media-with-text",
+      "name": "Slika — salon vs. kod kuće",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/masazer-vrat-4-salon.png",
+        "image_url": "",
+        "image_alt": "Poređenje masaže u salonu i 4D masažera kod kuće",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Masaža kod kuće, svaki dan — za cenu jedne",
+        "highlight_words": "za cenu jedne",
+        "text": "<p>Jedan tretman u salonu košta oko 3.000 RSD — uz zakazivanje, čekanje i put do salona. I onda opet čekate par nedelja do sledećeg.</p><p>Masažer plaćate <strong>jednom 2.590 RSD</strong> i koristite ga kad god poželite — uveče na kauču, za stolom na poslu ili kao suvozač u kolima.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1e3d2f",
+        "highlight_color": "#dcebdf",
+        "button_color": "#41bc3f",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "stats": {
+      "type": "cro-stats",
+      "blocks": {
+        "s1": {
+          "type": "stat",
+          "settings": {
+            "percent": 93,
+            "text": "kaže da <strong>oseća manje napetosti u vratu i ramenima</strong>"
+          }
+        },
+        "s2": {
+          "type": "stat",
+          "settings": {
+            "percent": 90,
+            "text": "primećuje da se <strong>lakše opušta posle posla</strong>"
+          }
+        },
+        "s3": {
+          "type": "stat",
+          "settings": {
+            "percent": 88,
+            "text": "kaže da <strong>ređe ima glavobolje od ukočenog vrata</strong>"
+          }
+        },
+        "s4": {
+          "type": "stat",
+          "settings": {
+            "percent": 95,
+            "text": "<strong>koristi masažer skoro svaki dan</strong>"
+          }
+        },
+        "s5": {
+          "type": "stat",
+          "settings": {
+            "percent": 92,
+            "text": "je <strong>preporučilo masažer nekome bliskom</strong>"
+          }
+        }
+      },
+      "block_order": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "name": "Statistika",
+      "settings": {
+        "heading": "Šta kažu oni koji ga koriste svaki dan",
+        "accent_color": "#1e3d2f",
+        "row_background": "#f0f5f1",
+        "track_color": "#d6e6da",
+        "background_color": "#ffffff",
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "image_offer": {
+      "type": "cro-media-with-text",
+      "name": "Slika — poklon / akcija",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/masazer-vrat-5-poklon.png",
+        "image_url": "",
+        "image_alt": "4D masažer za vrat kao poklon — akcija -30%",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "right",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Poklon koji se koristi svaki dan",
+        "highlight_words": "koristi svaki dan",
+        "text": "<p>Za mamu, tatu, partnera… ili za sebe. Masažer je poklon koji ne završi u fioci — <strong>koristi se svako veče</strong> i podseća na vas.</p><p>Sada po akcijskoj ceni od <strong>2.590 RSD umesto 3.700 RSD</strong>, uz plaćanje pouzećem i isporuku za 1–2 dana.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1e3d2f",
+        "highlight_color": "#dcebdf",
+        "button_color": "#41bc3f",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "big_image": {
+      "type": "cro-media-with-text",
+      "disabled": true,
+      "name": "Velika slika",
+      "settings": {
+        "video_url": "",
+        "image_url": "",
+        "image_alt": "4D masažer za vrat i ramena — prikaz proizvoda",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "auto",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "",
+        "highlight_words": "",
+        "text": "",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1e3d2f",
+        "highlight_color": "#dcebdf",
+        "button_color": "#41bc3f",
+        "padding_top": 8,
+        "padding_bottom": 8
+      }
+    },
+    "spec": {
+      "type": "cro-spec-table",
+      "blocks": {
+        "r1": {
+          "type": "row",
+          "settings": {
+            "name": "Tip",
+            "value": "Električni 4D masažer za vrat i ramena"
+          }
+        },
+        "r2": {
+          "type": "row",
+          "settings": {
+            "name": "Tehnologija",
+            "value": "4 rotirajuća čvora — duboko gnječenje (imitacija ruku)"
+          }
+        },
+        "r3": {
+          "type": "row",
+          "settings": {
+            "name": "Grejanje",
+            "value": "Da — prijatna toplota za opuštanje mišića"
+          }
+        },
+        "r4": {
+          "type": "row",
+          "settings": {
+            "name": "Brzine",
+            "value": "2 nivoa brzine + promena smera rotacije"
+          }
+        },
+        "r5": {
+          "type": "row",
+          "settings": {
+            "name": "Dizajn",
+            "value": "Hands-free, sa kaiševima za ruke"
+          }
+        },
+        "r6": {
+          "type": "row",
+          "settings": {
+            "name": "Namena",
+            "value": "Vrat, ramena i gornji deo leđa"
+          }
+        },
+        "r7": {
+          "type": "row",
+          "settings": {
+            "name": "Dimenzije",
+            "value": "POPUNITI"
+          },
+          "disabled": true
+        },
+        "r8": {
+          "type": "row",
+          "settings": {
+            "name": "Sadržaj pakovanja",
+            "value": "POPUNITI"
+          },
+          "disabled": true
+        },
+        "r9": {
+          "type": "row",
+          "settings": {
+            "name": "Upotreba",
+            "value": "Kod kuće, na poslu, na putu"
+          }
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7",
+        "r8",
+        "r9"
+      ],
+      "name": "Specifikacija",
+      "settings": {
+        "heading": "Specifikacija",
+        "heading_alignment": "left",
+        "disclaimer": "Moguća su manja odstupanja u nijansama boja između stvarnog proizvoda i prikaza na slikama.*",
+        "accent_color": "#1e3d2f",
+        "name_background": "#f0f5f1",
+        "border_color": "#d6e6da",
+        "background_color": "#ffffff",
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "declaration": {
+      "type": "cro-declaration",
+      "blocks": {
+        "d1": {
+          "type": "row",
+          "settings": {
+            "label": "Naziv artikla:",
+            "value": "4D bionički masažer za vrat i ramena sa grejanjem"
+          }
+        },
+        "d2": {
+          "type": "row",
+          "settings": {
+            "label": "Zemlja porekla:",
+            "value": "Kina"
+          }
+        },
+        "d3": {
+          "type": "row",
+          "settings": {
+            "label": "Uvoznik:",
+            "value": "BINGE DOO"
+          }
+        },
+        "d4": {
+          "type": "row",
+          "settings": {
+            "label": "Proizvođač:",
+            "value": "Kina"
+          }
+        }
+      },
+      "block_order": [
+        "d1",
+        "d2",
+        "d3",
+        "d4"
+      ],
+      "name": "Deklaracija",
+      "settings": {
+        "heading": "Deklaracija proizvoda",
+        "background_color": "#ffffff",
+        "padding_top": 30,
+        "padding_bottom": 40
+      }
+    },
+    "wave": {
+      "type": "cro-wave-divider",
+      "name": "Razdelnik",
+      "settings": {
+        "wave_color": "#f0f5f1",
+        "background_color": "#ffffff",
+        "height": 60,
+        "flip": false
+      }
+    },
+    "reviews": {
+      "type": "cro-social-reviews",
+      "blocks": {
+        "c1": {
+          "type": "review",
+          "settings": {
+            "avatar_url": "",
+            "name": "Milica S.",
+            "time": "pre 3 sata",
+            "text": "Ceo dan radim za računarom i uveče me vrat ubija. Sad stavim masažer 10–15 minuta sa grejanjem i kao da sam bila na masaži. Najbolja kupovina ove godine.",
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1080,
+            "reactions": "❤️😍 164"
+          }
+        },
+        "c2": {
+          "type": "review",
+          "settings": {
+            "avatar_url": "",
+            "name": "Nenad J.",
+            "time": "",
+            "text": "Kupio sam ga ženi za rođendan, a sad se svađamo ko će prvi da ga koristi 😄 Gnječi baš jako, a grejanje je prijatno.",
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1080,
+            "reactions": "👍❤️ 121"
+          }
+        },
+        "c3": {
+          "type": "review",
+          "settings": {
+            "avatar_url": "",
+            "name": "Snežana V.",
+            "time": "",
+            "text": "Kupila mami jer ima stalno ukočena ramena. Kaže da joj je mnogo lakše i koristi ga svako veče uz TV. Stiglo za dva dana, plaćeno kuriru.",
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1080,
+            "reactions": "👍❤️ 87"
+          }
+        }
+      },
+      "block_order": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "disabled": true,
+      "name": "Komentari kupaca",
+      "settings": {
+        "badge": "NAJNOVIJI UTISCI",
+        "heading": "Ko jednom proba, ne odvaja se od njega",
+        "highlight_words": "ne odvaja se od njega",
+        "columns": 3,
+        "autoplay": false,
+        "autoplay_speed": 6,
+        "accent_color": "#1e3d2f",
+        "highlight_color": "#dcebdf",
+        "background_color": "#f0f5f1",
+        "padding_top": 30,
+        "padding_bottom": 30
+      }
+    },
+    "faq": {
+      "type": "cro-faq",
+      "blocks": {
+        "q1": {
+          "type": "question",
+          "settings": {
+            "question": "Kako se koristi?",
+            "answer": "<p>Postavite masažer oko vrata tako da čvorovi naležu na mišiće, provucite ruke kroz kaiševe i uključite ga. Izaberite brzinu, smer i po želji grejanje. <strong>Preporuka je 10–15 minuta po sesiji.</strong></p>",
+            "open_by_default": false
+          }
+        },
+        "q2": {
+          "type": "question",
+          "settings": {
+            "question": "Da li je masaža jaka?",
+            "answer": "<p>Čvorovi duboko gnječe, ali jačinu kontrolišete brzinom i time koliko jako povučete kaiševe. <strong>Na nižoj brzini je nežniji</strong>, na višoj dublji.</p>",
+            "open_by_default": false
+          }
+        },
+        "q3": {
+          "type": "question",
+          "settings": {
+            "question": "Da li grejanje može da opeče?",
+            "answer": "<p>Ne. Grejanje daje <strong>prijatnu, umerenu toplotu</strong> koja opušta mišiće, i može se uključiti ili isključiti po želji.</p>",
+            "open_by_default": false
+          }
+        },
+        "q4": {
+          "type": "question",
+          "settings": {
+            "question": "Gde sve mogu da ga koristim?",
+            "answer": "<p>Na vratu, ramenima i gornjem delu leđa — sedeći za stolom, na kauču ili u kolima kao suvozač. Mali je i lagan, pa ga lako nosite sa sobom.</p>",
+            "open_by_default": false
+          }
+        },
+        "q5": {
+          "type": "question",
+          "settings": {
+            "question": "Da li je pogodan za poklon?",
+            "answer": "<p>Da — ovo je jedan od poklona koji se zaista <strong>koristi svaki dan</strong>. Idealan za roditelje, partnera ili kolegu koji ceo dan sedi.</p><p>Masažer nije medicinsko sredstvo i ne zamenjuje lečenje; ako imate hronične tegobe sa vratom ili kičmom, posavetujte se sa lekarom.</p>",
+            "open_by_default": false
+          }
+        },
+        "q6": {
+          "type": "question",
+          "settings": {
+            "question": "Mogu li da platim pouzećem?",
+            "answer": "<p>Da. Paket plaćate kuriru pri preuzimanju — bez kartice i bez avansa. Porudžbine primljene do 14h šaljemo istog dana, isporuka je za <strong>1–2 radna dana</strong>.</p>",
+            "open_by_default": false
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "name": "Česta pitanja",
+      "settings": {
+        "heading": "Često postavljana pitanja",
+        "highlight_words": "",
+        "default_icon_url": "",
+        "max_width": 900,
+        "accent_color": "#1e3d2f",
+        "highlight_color": "#dcebdf",
+        "background_color": "#ffffff",
+        "padding_top": 28,
+        "padding_bottom": 16
+      }
+    },
+    "testimonials": {
+      "type": "cro-testimonial-slider",
+      "blocks": {
+        "t1": {
+          "type": "slide",
+          "settings": {
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1350,
+            "alt": "Utisak kupca 1"
+          }
+        },
+        "t2": {
+          "type": "slide",
+          "settings": {
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1350,
+            "alt": "Utisak kupca 2"
+          }
+        },
+        "t3": {
+          "type": "slide",
+          "settings": {
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1350,
+            "alt": "Utisak kupca 3"
+          }
+        },
+        "t4": {
+          "type": "slide",
+          "settings": {
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1350,
+            "alt": "Utisak kupca 4"
+          }
+        },
+        "t5": {
+          "type": "slide",
+          "settings": {
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1350,
+            "alt": "Utisak kupca 5"
+          }
+        }
+      },
+      "block_order": [
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "t5"
+      ],
+      "disabled": true,
+      "name": "Utisci (slajder)",
+      "settings": {
+        "heading": "Šta drugi kažu o nama?",
+        "highlight_words": "",
+        "columns": 3,
+        "gap": 28,
+        "autoplay": true,
+        "autoplay_speed": 7,
+        "accent_color": "#1e3d2f",
+        "highlight_color": "#dcebdf",
+        "background_color": "#ffffff",
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "stories": {
+      "type": "cro-insta-stories",
+      "blocks": {
+        "st1": {
+          "type": "story",
+          "settings": {
+            "avatar_url": "",
+            "name": "kupac_1",
+            "image_url": "",
+            "video_url": "",
+            "link": "",
+            "link_label": "Pogledaj proizvod"
+          }
+        },
+        "st2": {
+          "type": "story",
+          "settings": {
+            "avatar_url": "",
+            "name": "kupac_2",
+            "image_url": "",
+            "video_url": "",
+            "link": "",
+            "link_label": "Pogledaj proizvod"
+          }
+        },
+        "st3": {
+          "type": "story",
+          "settings": {
+            "avatar_url": "",
+            "name": "kupac_3",
+            "image_url": "",
+            "video_url": "",
+            "link": "",
+            "link_label": "Pogledaj proizvod"
+          }
+        },
+        "st4": {
+          "type": "story",
+          "settings": {
+            "avatar_url": "",
+            "name": "kupac_4",
+            "image_url": "",
+            "video_url": "",
+            "link": "",
+            "link_label": "Pogledaj proizvod"
+          }
+        }
+      },
+      "block_order": [
+        "st1",
+        "st2",
+        "st3",
+        "st4"
+      ],
+      "disabled": true,
+      "name": "Priče kupaca",
+      "settings": {
+        "heading": "Drugi pričaju o nama",
+        "highlight_words": "",
+        "subheading": "<p>Gradimo zajednicu zadovoljnih kupaca — pridruži se.</p>",
+        "duration": 5,
+        "accent_color": "#1e3d2f",
+        "highlight_color": "#dcebdf",
+        "background_color": "#ffffff",
+        "padding_top": 12,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_spine",
+    "icons",
+    "image_love",
+    "ticker",
+    "image_cover",
+    "stats",
+    "image_offer",
+    "big_image",
+    "spec",
+    "declaration",
+    "wave",
+    "reviews",
+    "faq",
+    "testimonials",
+    "stories"
+  ]
+}
