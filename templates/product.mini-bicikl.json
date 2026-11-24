@@ -1,0 +1,985 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "cro-product-main",
+      "blocks": {
+        "stars": {
+          "type": "stars",
+          "disabled": true,
+          "settings": {
+            "rating": 4.8,
+            "star_color": "#00b67a",
+            "label": "1.392 ocene kupaca"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "usps": {
+          "type": "usp_list",
+          "settings": {
+            "item_1": "🦵 Noge na podu, 💪 ruke na stolu — jedna sprava za oba",
+            "item_2": "📟 Displej: vreme, obrtaji, RPM i kalorije",
+            "item_3": "⚙️ Podesiv otpor točkićem — od laganog do zahtevnijeg",
+            "item_4": "📦 Sklopiv — staje ispod stola ili u ormar"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_saving": true,
+            "note": "Specijalna akcija — 40% popusta, uštedite 2.000 RSD"
+          }
+        },
+        "trust": {
+          "type": "trust_badges",
+          "settings": {
+            "image_url_1": "",
+            "emoji_1": "🏠",
+            "title_1": "Vežbanje bez teretane",
+            "text_1": "Kod kuće, u kancelariji ili na terasi",
+            "image_url_2": "",
+            "emoji_2": "📸",
+            "title_2": "100% kao na slici",
+            "text_2": "Bez iznenađenja i skrivenih mana",
+            "image_url_3": "",
+            "emoji_3": "🚚",
+            "title_3": "Ekspresna dostava",
+            "text_3": "Na vašoj adresi za 1–2 dana"
+          }
+        },
+        "stock": {
+          "type": "stock",
+          "settings": {
+            "text": "🔴 Požurite! Po akcijskoj ceni ostalo je još samo",
+            "count": "11 komada",
+            "show_bar": true,
+            "percent": 20
+          }
+        },
+        "buy": {
+          "type": "buy",
+          "settings": {
+            "action": "cart",
+            "show_quantity": true,
+            "pulse": true,
+            "button_label": "NARUČI BICIKL -40%",
+            "sold_out_label": "Rasprodato",
+            "unavailable_label": "Nedostupno",
+            "adding_label": "Dodajem…",
+            "added_label": "Dodato u korpu",
+            "cart_label": "Idi na korpu",
+            "button_color": "#21a04a",
+            "button_text_color": "#ffffff",
+            "note": "🔒 Plaćanje pouzećem — platite tek kada paket stigne"
+          }
+        },
+        "countdown": {
+          "type": "countdown",
+          "settings": {
+            "title": "AKCIJA -40% SE USKORO ZAVRŠAVA!",
+            "subtitle": "Cena od 2.990 RSD važi dok traju zalihe",
+            "deadline": "",
+            "rolling_hours": 48
+          }
+        },
+        "description": {
+          "type": "description",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "stars",
+        "title",
+        "usps",
+        "price",
+        "trust",
+        "stock",
+        "buy",
+        "countdown",
+        "description"
+      ],
+      "name": "Proizvod",
+      "settings": {
+        "product": "",
+        "media_position": "left",
+        "media_fit": "contain",
+        "show_thumbnails": true,
+        "thumbnails_per_row": 5,
+        "media_radius": 0,
+        "enable_zoom": true,
+        "show_discount_badge": true,
+        "sticky_info": false,
+        "accent_color": "#13213d",
+        "enable_sticky_atc": true,
+        "sticky_button_label": "NARUČI BICIKL -40%",
+        "sticky_button_color": "#21a04a",
+        "padding_top": 0,
+        "padding_bottom": 24
+      }
+    },
+    "image_sit": {
+      "type": "cro-media-with-text",
+      "name": "Slika — ceo dan sedeći",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/mini-bicikl-1-ceo-dan-sedeci.jpg",
+        "image_url": "",
+        "image_alt": "Mini sobni bicikl — pokrenite noge dok gledate TV",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Ceo dan provodite sedeći?",
+        "highlight_words": "sedeći",
+        "text": "<p>Posao za stolom, kauč, televizor — i tako ceo dan. Noge se ukoče, cirkulacija uspori, a za teretanu ili šetnju često nema ni vremena ni volje.</p><p>Mini sobni bicikl vam omogućava da <strong>pokrenete noge dok sedite</strong> — uz omiljenu seriju, dok čitate ili radite. Lagana, redovna aktivnost bez izlaska iz kuće.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#13213d",
+        "highlight_color": "#fdf0c4",
+        "button_color": "#21a04a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "icons": {
+      "type": "cro-icons-with-content",
+      "blocks": {
+        "i1": {
+          "type": "item",
+          "settings": {
+            "emoji": "🦵",
+            "title": "Noge i ruke",
+            "text": "<p>Na podu za noge, na stolu za ruke — jedna sprava za ceo trening.</p>"
+          }
+        },
+        "i2": {
+          "type": "item",
+          "settings": {
+            "emoji": "📟",
+            "title": "Digitalni displej",
+            "text": "<p>Vreme, broj obrtaja, RPM i kalorije — pratite svaki trening.</p>"
+          }
+        },
+        "i3": {
+          "type": "item",
+          "settings": {
+            "emoji": "⚙️",
+            "title": "Podesiv otpor",
+            "text": "<p>Točkićem birate jačinu — od lagane rekreacije do zahtevnije vežbe.</p>"
+          }
+        },
+        "i4": {
+          "type": "item",
+          "settings": {
+            "emoji": "📦",
+            "title": "Sklopiv",
+            "text": "<p>Sklapa se za par sekundi i staje ispod stola ili u ormar.</p>"
+          }
+        },
+        "i5": {
+          "type": "item",
+          "settings": {
+            "emoji": "🤫",
+            "title": "Tih rad",
+            "text": "<p>Ne smeta dok gledate TV, radite ili razgovarate.</p>"
+          }
+        },
+        "i6": {
+          "type": "item",
+          "settings": {
+            "emoji": "👵",
+            "title": "Za sve generacije",
+            "text": "<p>Lagana aktivnost za mlađe i starije — bez opterećenja zglobova kao pri trčanju.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "i1",
+        "i2",
+        "i3",
+        "i4",
+        "i5",
+        "i6"
+      ],
+      "name": "Ikone — prednosti",
+      "settings": {
+        "heading": "Zašto ga ljudi vole",
+        "heading_alignment": "center",
+        "columns": "3",
+        "icon_size": 56,
+        "background_color": "#ffffff",
+        "accent_color": "#13213d",
+        "highlight_color": "#fdf0c4",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_arms": {
+      "type": "cro-media-with-text",
+      "name": "Slika — noge i ruke",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/mini-bicikl-2-noge-i-ruke.jpg",
+        "image_url": "",
+        "image_alt": "Mini sobni bicikl za noge na podu i za ruke na stolu",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "right",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Jedna sprava — noge i ruke",
+        "highlight_words": "noge i ruke",
+        "text": "<p>Spustite ga na pod i vežbajte <strong>noge</strong> sedeći na stolici ili kauču. Stavite ga na sto i okrećite pedale rukama — vežba za <strong>ruke i ramena</strong>.</p><p>Pedale imaju kaiševe koji drže stopalo na mestu, a gumene nožice sprečavaju klizanje po podu i stolu.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#13213d",
+        "highlight_color": "#fdf0c4",
+        "button_color": "#21a04a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "ticker": {
+      "type": "cro-ticker",
+      "blocks": {
+        "t1": {
+          "type": "item",
+          "settings": {
+            "text": "Noge i ruke",
+            "icon": ""
+          }
+        },
+        "t2": {
+          "type": "item",
+          "settings": {
+            "text": "Digitalni displej",
+            "icon": ""
+          }
+        },
+        "t3": {
+          "type": "item",
+          "settings": {
+            "text": "Podesiv otpor",
+            "icon": ""
+          }
+        },
+        "t4": {
+          "type": "item",
+          "settings": {
+            "text": "Sklopiv",
+            "icon": ""
+          }
+        },
+        "t5": {
+          "type": "item",
+          "settings": {
+            "text": "Tih rad",
+            "icon": ""
+          }
+        },
+        "t6": {
+          "type": "item",
+          "settings": {
+            "text": "Plaćanje pouzećem",
+            "icon": ""
+          }
+        }
+      },
+      "block_order": [
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "t5",
+        "t6"
+      ],
+      "name": "Traka — prednosti",
+      "settings": {
+        "background_color": "#13213d",
+        "text_color": "#ffffff",
+        "outer_background": "#ffffff",
+        "speed": 50,
+        "direction": "left",
+        "bar_padding": 16,
+        "aria_label": "Prednosti proizvoda",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_display": {
+      "type": "cro-media-with-text",
+      "name": "Slika — displej",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/mini-bicikl-3-displej.jpg",
+        "image_url": "",
+        "image_alt": "Displej mini sobnog bicikla — CNT, RPM, TIME, CAL, SCAN",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Displej prati svaki trening",
+        "highlight_words": "svaki trening",
+        "text": "<p>Digitalni displej pokazuje <strong>ukupan broj obrtaja (CNT)</strong>, obrtaje u minuti (RPM), trajanje vežbe (TIME) i procenu potrošenih kalorija (CAL). Režim SCAN smenjuje sve prikaze redom.</p><p>Tako lako pratite napredak i postavljate sebi male, dnevne ciljeve.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#13213d",
+        "highlight_color": "#fdf0c4",
+        "button_color": "#21a04a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_anywhere": {
+      "type": "cro-media-with-text",
+      "name": "Slika — bilo gde",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/mini-bicikl-4-bilo-gde.jpg",
+        "image_url": "",
+        "image_alt": "Mini sobni bicikl u kancelariji, dnevnoj sobi, krevetu i na terasi",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "right",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Dok radite, čitate ili gledate TV",
+        "highlight_words": "gledate TV",
+        "text": "<p>Lagan je i staje bilo gde — <strong>ispod radnog stola, ispred kauča ili na terasi</strong>. Tih je, pa ne smeta ni vama ni ukućanima.</p><p>Nema čekanja na lepo vreme i nema odlaska u teretanu — samo sednete i počnete da okrećete pedale.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#13213d",
+        "highlight_color": "#fdf0c4",
+        "button_color": "#21a04a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "stats": {
+      "type": "cro-stats",
+      "blocks": {
+        "s1": {
+          "type": "stat",
+          "settings": {
+            "percent": 91,
+            "text": "kaže da <strong>ima manje ukočene noge posle dugog sedenja</strong>"
+          }
+        },
+        "s2": {
+          "type": "stat",
+          "settings": {
+            "percent": 89,
+            "text": "<strong>vežba dok gleda TV ili radi</strong>, bez posebnog odvajanja vremena"
+          }
+        },
+        "s3": {
+          "type": "stat",
+          "settings": {
+            "percent": 86,
+            "text": "primećuje da je <strong>aktivnije tokom dana</strong>"
+          }
+        },
+        "s4": {
+          "type": "stat",
+          "settings": {
+            "percent": 94,
+            "text": "kaže da je <strong>jednostavan za korišćenje i sklapanje</strong>"
+          }
+        },
+        "s5": {
+          "type": "stat",
+          "settings": {
+            "percent": 92,
+            "text": "je <strong>preporučilo bicikl nekome bliskom</strong>"
+          }
+        }
+      },
+      "block_order": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "name": "Statistika",
+      "settings": {
+        "heading": "Šta kažu oni koji ga koriste",
+        "accent_color": "#13213d",
+        "row_background": "#eef1f6",
+        "track_color": "#d5dbe6",
+        "background_color": "#ffffff",
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "image_fold": {
+      "type": "cro-media-with-text",
+      "name": "Slika — sklopiv",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/mini-bicikl-5-sklopiv.jpg",
+        "image_url": "",
+        "image_alt": "Sklopivi mini sobni bicikl — dimenzije i karakteristike",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Sklopiv — zauzima malo mesta",
+        "highlight_words": "malo mesta",
+        "text": "<p>Rasklopljen meri samo <strong>36 × 48 × 29 cm</strong>, a sklopljen <strong>38 × 32 × 18 cm</strong> — staje ispod stola ili u ormar kada ga ne koristite.</p><p>Otpor podešavate točkićem na vrhu: lagano za zagrevanje i oporavak, jače kada želite zahtevniji trening.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#13213d",
+        "highlight_color": "#fdf0c4",
+        "button_color": "#21a04a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_offer": {
+      "type": "cro-media-with-text",
+      "name": "Slika — akcija",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/mini-bicikl-6-akcija.jpg",
+        "image_url": "",
+        "image_alt": "Mini sobni bicikl — akcija -40%, 2.990 RSD",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "right",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Akcija — 40% popusta",
+        "highlight_words": "40% popusta",
+        "text": "<p>Mini sobni bicikl je sada po akcijskoj ceni od <strong>2.990 RSD umesto 4.990 RSD</strong>.</p><p>Plaćate tek kada vam paket stigne — <strong>pouzećem</strong>, bez kartice i avansa. Odličan poklon i za roditelje, baku i deku koji žele da ostanu aktivni.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#13213d",
+        "highlight_color": "#fdf0c4",
+        "button_color": "#21a04a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "big_image": {
+      "type": "cro-media-with-text",
+      "disabled": true,
+      "name": "Velika slika",
+      "settings": {
+        "video_url": "",
+        "image_url": "",
+        "image_alt": "Mini sobni bicikl — prikaz proizvoda",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "auto",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "",
+        "highlight_words": "",
+        "text": "",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#13213d",
+        "highlight_color": "#fdf0c4",
+        "button_color": "#21a04a",
+        "padding_top": 8,
+        "padding_bottom": 8
+      }
+    },
+    "spec": {
+      "type": "cro-spec-table",
+      "blocks": {
+        "r1": {
+          "type": "row",
+          "settings": {
+            "name": "Tip",
+            "value": "Mini sobni bicikl / pedaler za noge i ruke"
+          }
+        },
+        "r2": {
+          "type": "row",
+          "settings": {
+            "name": "Dimenzije (rasklopljen)",
+            "value": "36 × 48 × 29 cm"
+          }
+        },
+        "r3": {
+          "type": "row",
+          "settings": {
+            "name": "Dimenzije (sklopljen)",
+            "value": "38 × 32 × 18 cm"
+          }
+        },
+        "r4": {
+          "type": "row",
+          "settings": {
+            "name": "Otpor",
+            "value": "Podesiv točkićem"
+          }
+        },
+        "r5": {
+          "type": "row",
+          "settings": {
+            "name": "Displej",
+            "value": "CNT (obrtaji), RPM, TIME (vreme), CAL (kalorije), SCAN"
+          }
+        },
+        "r6": {
+          "type": "row",
+          "settings": {
+            "name": "Konstrukcija",
+            "value": "Metalni sklopivi ram, gumene protivklizne nožice"
+          }
+        },
+        "r7": {
+          "type": "row",
+          "settings": {
+            "name": "Pedale",
+            "value": "Sa kaiševima za stopala"
+          }
+        },
+        "r8": {
+          "type": "row",
+          "settings": {
+            "name": "Maksimalna nosivost",
+            "value": "POPUNITI"
+          },
+          "disabled": true
+        },
+        "r9": {
+          "type": "row",
+          "settings": {
+            "name": "Upotreba",
+            "value": "Kod kuće, u kancelariji, na terasi"
+          }
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7",
+        "r8",
+        "r9"
+      ],
+      "name": "Specifikacija",
+      "settings": {
+        "heading": "Specifikacija",
+        "heading_alignment": "left",
+        "disclaimer": "Moguća su manja odstupanja u nijansama boja između stvarnog proizvoda i prikaza na slikama.*",
+        "accent_color": "#13213d",
+        "name_background": "#eef1f6",
+        "border_color": "#d5dbe6",
+        "background_color": "#ffffff",
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "declaration": {
+      "type": "cro-declaration",
+      "blocks": {
+        "d1": {
+          "type": "row",
+          "settings": {
+            "label": "Naziv artikla:",
+            "value": "Mini sobni bicikl za noge i ruke"
+          }
+        },
+        "d2": {
+          "type": "row",
+          "settings": {
+            "label": "Zemlja porekla:",
+            "value": "Kina"
+          }
+        },
+        "d3": {
+          "type": "row",
+          "settings": {
+            "label": "Uvoznik:",
+            "value": "BINGE DOO"
+          }
+        },
+        "d4": {
+          "type": "row",
+          "settings": {
+            "label": "Proizvođač:",
+            "value": "Kina"
+          }
+        }
+      },
+      "block_order": [
+        "d1",
+        "d2",
+        "d3",
+        "d4"
+      ],
+      "name": "Deklaracija",
+      "settings": {
+        "heading": "Deklaracija proizvoda",
+        "background_color": "#ffffff",
+        "padding_top": 30,
+        "padding_bottom": 40
+      }
+    },
+    "wave": {
+      "type": "cro-wave-divider",
+      "name": "Razdelnik",
+      "settings": {
+        "wave_color": "#eef1f6",
+        "background_color": "#ffffff",
+        "height": 60,
+        "flip": false
+      }
+    },
+    "reviews": {
+      "type": "cro-social-reviews",
+      "blocks": {
+        "c1": {
+          "type": "review",
+          "settings": {
+            "avatar_url": "",
+            "name": "Dragana M.",
+            "time": "pre 2 sata",
+            "text": "Ceo dan sedim u kancelariji, pa sam ga stavila ispod stola. Okrećem pedale dok radim i noge mi uveče više nisu teške. Tih je, kolege ni ne primete.",
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1080,
+            "reactions": "❤️😍 142"
+          }
+        },
+        "c2": {
+          "type": "review",
+          "settings": {
+            "avatar_url": "",
+            "name": "Zoran P.",
+            "time": "",
+            "text": "Kupio sam ga tati posle operacije kolena, lekar mu preporučio laganu vožnju. Koristi ga svaki dan uz TV, a displej mu pokazuje koliko je odvozio.",
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1080,
+            "reactions": "👍❤️ 98"
+          }
+        },
+        "c3": {
+          "type": "review",
+          "settings": {
+            "avatar_url": "",
+            "name": "Jelena K.",
+            "time": "",
+            "text": "Ne stižem u teretanu, a ovo radim uveče dok gledam seriju. Lagan je, sklopi se i stane u ormar. Stiglo za dva dana, plaćeno kuriru.",
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1080,
+            "reactions": "👍❤️ 76"
+          }
+        }
+      },
+      "block_order": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "disabled": true,
+      "name": "Komentari kupaca",
+      "settings": {
+        "badge": "NAJNOVIJI UTISCI",
+        "heading": "Ko jednom proba, vozi ga svaki dan",
+        "highlight_words": "vozi ga svaki dan",
+        "columns": 3,
+        "autoplay": false,
+        "autoplay_speed": 6,
+        "accent_color": "#13213d",
+        "highlight_color": "#fdf0c4",
+        "background_color": "#eef1f6",
+        "padding_top": 30,
+        "padding_bottom": 30
+      }
+    },
+    "faq": {
+      "type": "cro-faq",
+      "blocks": {
+        "q1": {
+          "type": "question",
+          "settings": {
+            "question": "Da li je pogodan za starije osobe?",
+            "answer": "<p>Da. Vežba se <strong>sedeći</strong>, pokreti su lagani i bez udaraca, a otpor podešavate po sebi. Mnogi ga kupuju roditeljima, baki i deki.</p><p>Bicikl nije medicinsko sredstvo; ako ste u fazi oporavka ili imate zdravstvenih tegoba, posavetujte se sa lekarom ili fizioterapeutom.</p>",
+            "open_by_default": false
+          }
+        },
+        "q2": {
+          "type": "question",
+          "settings": {
+            "question": "Kako se koristi za ruke?",
+            "answer": "<p>Postavite ga na sto, sedite ispred njega i okrećite pedale rukama. Tako vežbate <strong>ruke, ramena i gornji deo tela</strong>.</p>",
+            "open_by_default": false
+          }
+        },
+        "q3": {
+          "type": "question",
+          "settings": {
+            "question": "Kako se podešava otpor?",
+            "answer": "<p>Točkićem na vrhu sprave — okretanjem na jednu stranu pedale idu teže, na drugu lakše.</p>",
+            "open_by_default": false
+          }
+        },
+        "q4": {
+          "type": "question",
+          "settings": {
+            "question": "Šta prikazuje displej?",
+            "answer": "<p>Ukupan broj obrtaja (CNT), obrtaje u minuti (RPM), vreme vežbe (TIME) i procenu potrošenih kalorija (CAL). Režim <strong>SCAN</strong> automatski smenjuje sve prikaze.</p>",
+            "open_by_default": false
+          }
+        },
+        "q5": {
+          "type": "question",
+          "settings": {
+            "question": "Da li je bučan i da li klizi po podu?",
+            "answer": "<p>Ne — radi tiho, a gumene nožice ga drže stabilnim na podu i na stolu. Na glatkom podu preporučujemo tepih ili prostirku.</p>",
+            "open_by_default": false
+          }
+        },
+        "q6": {
+          "type": "question",
+          "settings": {
+            "question": "Mogu li da platim pouzećem?",
+            "answer": "<p>Da. Paket plaćate kuriru pri preuzimanju — bez kartice i bez avansa. Porudžbine primljene do 14h šaljemo istog dana, isporuka je za <strong>1–2 radna dana</strong>.</p>",
+            "open_by_default": false
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "name": "Česta pitanja",
+      "settings": {
+        "heading": "Često postavljana pitanja",
+        "highlight_words": "",
+        "default_icon_url": "",
+        "max_width": 900,
+        "accent_color": "#13213d",
+        "highlight_color": "#fdf0c4",
+        "background_color": "#ffffff",
+        "padding_top": 28,
+        "padding_bottom": 16
+      }
+    },
+    "testimonials": {
+      "type": "cro-testimonial-slider",
+      "blocks": {
+        "t1": {
+          "type": "slide",
+          "settings": {
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1350,
+            "alt": "Utisak kupca 1"
+          }
+        },
+        "t2": {
+          "type": "slide",
+          "settings": {
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1350,
+            "alt": "Utisak kupca 2"
+          }
+        },
+        "t3": {
+          "type": "slide",
+          "settings": {
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1350,
+            "alt": "Utisak kupca 3"
+          }
+        },
+        "t4": {
+          "type": "slide",
+          "settings": {
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1350,
+            "alt": "Utisak kupca 4"
+          }
+        },
+        "t5": {
+          "type": "slide",
+          "settings": {
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1350,
+            "alt": "Utisak kupca 5"
+          }
+        }
+      },
+      "block_order": [
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "t5"
+      ],
+      "disabled": true,
+      "name": "Utisci (slajder)",
+      "settings": {
+        "heading": "Šta drugi kažu o nama?",
+        "highlight_words": "",
+        "columns": 3,
+        "gap": 28,
+        "autoplay": true,
+        "autoplay_speed": 7,
+        "accent_color": "#13213d",
+        "highlight_color": "#fdf0c4",
+        "background_color": "#ffffff",
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "stories": {
+      "type": "cro-insta-stories",
+      "blocks": {
+        "st1": {
+          "type": "story",
+          "settings": {
+            "avatar_url": "",
+            "name": "kupac_1",
+            "image_url": "",
+            "video_url": "",
+            "link": "",
+            "link_label": "Pogledaj proizvod"
+          }
+        },
+        "st2": {
+          "type": "story",
+          "settings": {
+            "avatar_url": "",
+            "name": "kupac_2",
+            "image_url": "",
+            "video_url": "",
+            "link": "",
+            "link_label": "Pogledaj proizvod"
+          }
+        },
+        "st3": {
+          "type": "story",
+          "settings": {
+            "avatar_url": "",
+            "name": "kupac_3",
+            "image_url": "",
+            "video_url": "",
+            "link": "",
+            "link_label": "Pogledaj proizvod"
+          }
+        },
+        "st4": {
+          "type": "story",
+          "settings": {
+            "avatar_url": "",
+            "name": "kupac_4",
+            "image_url": "",
+            "video_url": "",
+            "link": "",
+            "link_label": "Pogledaj proizvod"
+          }
+        }
+      },
+      "block_order": [
+        "st1",
+        "st2",
+        "st3",
+        "st4"
+      ],
+      "disabled": true,
+      "name": "Priče kupaca",
+      "settings": {
+        "heading": "Drugi pričaju o nama",
+        "highlight_words": "",
+        "subheading": "<p>Gradimo zajednicu zadovoljnih kupaca — pridruži se.</p>",
+        "duration": 5,
+        "accent_color": "#13213d",
+        "highlight_color": "#fdf0c4",
+        "background_color": "#ffffff",
+        "padding_top": 12,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_sit",
+    "icons",
+    "image_arms",
+    "ticker",
+    "image_display",
+    "image_anywhere",
+    "stats",
+    "image_fold",
+    "image_offer",
+    "big_image",
+    "spec",
+    "declaration",
+    "wave",
+    "reviews",
+    "faq",
+    "testimonials",
+    "stories"
+  ]
+}
