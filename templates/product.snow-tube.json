@@ -1,0 +1,953 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "cro-product-main",
+      "blocks": {
+        "stars": {
+          "type": "stars",
+          "disabled": true,
+          "settings": {
+            "rating": 4.8,
+            "star_color": "#00b67a",
+            "label": "1.392 ocene kupaca"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "usps": {
+          "type": "usp_list",
+          "settings": {
+            "item_1": "👨‍👧 Mesta za roditelja i dete zajedno",
+            "item_2": "✋ Široke ručke sa obe strane za čvrst hvat",
+            "item_3": "⛷️ Ojačano dno za lakše klizanje po snegu",
+            "item_4": "🎒 Naduvate je za par minuta — spakovana staje u gepek"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_saving": true,
+            "note": "Specijalna akcija — 40% popusta, uštedite 1.700 RSD"
+          }
+        },
+        "trust": {
+          "type": "trust_badges",
+          "settings": {
+            "image_url_1": "",
+            "emoji_1": "👨‍👩‍👧",
+            "title_1": "Za decu i odrasle",
+            "text_1": "Nosivost do 135 kg",
+            "image_url_2": "",
+            "emoji_2": "📸",
+            "title_2": "100% kao na slici",
+            "text_2": "Bez iznenađenja i skrivenih mana",
+            "image_url_3": "",
+            "emoji_3": "🚚",
+            "title_3": "Ekspresna dostava",
+            "text_3": "Na vašoj adresi za 1–2 dana"
+          }
+        },
+        "stock": {
+          "type": "stock",
+          "settings": {
+            "text": "🔴 Požurite! Po akcijskoj ceni ostalo je još samo",
+            "count": "9 komada",
+            "show_bar": true,
+            "percent": 20
+          }
+        },
+        "buy": {
+          "type": "buy",
+          "settings": {
+            "action": "cart",
+            "show_quantity": true,
+            "pulse": true,
+            "button_label": "NARUČI SNOW TUBE -40%",
+            "sold_out_label": "Rasprodato",
+            "unavailable_label": "Nedostupno",
+            "adding_label": "Dodajem…",
+            "added_label": "Dodato u korpu",
+            "cart_label": "Idi na korpu",
+            "button_color": "#21a04a",
+            "button_text_color": "#ffffff",
+            "note": "🔒 Plaćanje pouzećem — platite tek kada paket stigne"
+          }
+        },
+        "countdown": {
+          "type": "countdown",
+          "settings": {
+            "title": "AKCIJA -40% SE USKORO ZAVRŠAVA!",
+            "subtitle": "Cena od 2.490 RSD važi dok traju zalihe",
+            "deadline": "",
+            "rolling_hours": 48
+          }
+        },
+        "description": {
+          "type": "description",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "stars",
+        "title",
+        "usps",
+        "price",
+        "trust",
+        "stock",
+        "buy",
+        "countdown",
+        "description"
+      ],
+      "name": "Proizvod",
+      "settings": {
+        "product": "",
+        "media_position": "left",
+        "media_fit": "contain",
+        "show_thumbnails": true,
+        "thumbnails_per_row": 5,
+        "media_radius": 0,
+        "enable_zoom": true,
+        "show_discount_badge": false,
+        "sticky_info": false,
+        "accent_color": "#13213d",
+        "enable_sticky_atc": true,
+        "sticky_button_label": "NARUČI SNOW TUBE -40%",
+        "sticky_button_color": "#21a04a",
+        "padding_top": 0,
+        "padding_bottom": 24
+      }
+    },
+    "image_family": {
+      "type": "cro-media-with-text",
+      "name": "Slika — za celu porodicu",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/snow-tube-1-porodica.jpg",
+        "image_url": "",
+        "image_alt": "Snow Tube guma za sankanje — roditelj i dete zajedno",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Zaboravite na obične sanke",
+        "highlight_words": "obične sanke",
+        "text": "<p>Snow Tube je velika guma za sankanje na naduvavanje — prečnika <strong>100 cm</strong>, sa mestom za <strong>roditelja i dete zajedno</strong>.</p><p>Spuštate se niz padinu brže i mekše nego na sankama, a smeh se čuje do vrha brda. Zimska avantura za celu porodicu.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#13213d",
+        "highlight_color": "#dbe8fb",
+        "button_color": "#21a04a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "icons": {
+      "type": "cro-icons-with-content",
+      "blocks": {
+        "i1": {
+          "type": "item",
+          "settings": {
+            "emoji": "🧊",
+            "title": "Kvalitetan PVC",
+            "text": "<p>Izdržljiva konstrukcija namenjena zimskim aktivnostima.</p>"
+          }
+        },
+        "i2": {
+          "type": "item",
+          "settings": {
+            "emoji": "⛷️",
+            "title": "Ojačano dno",
+            "text": "<p>Dizajnirano za lakše i brže klizanje po snegu.</p>"
+          }
+        },
+        "i3": {
+          "type": "item",
+          "settings": {
+            "emoji": "✋",
+            "title": "Široke ručke",
+            "text": "<p>Čvrsto i udobno držanje tokom celog spuštanja.</p>"
+          }
+        },
+        "i4": {
+          "type": "item",
+          "settings": {
+            "emoji": "💨",
+            "title": "Brzo naduvavanje",
+            "text": "<p>Jednostavno naduvavanje i izduvavanje za par minuta.</p>"
+          }
+        },
+        "i5": {
+          "type": "item",
+          "settings": {
+            "emoji": "🎒",
+            "title": "Kompaktan dizajn",
+            "text": "<p>Izduvana se lako sklapa, odlaže i staje u gepek.</p>"
+          }
+        },
+        "i6": {
+          "type": "item",
+          "settings": {
+            "emoji": "🪢",
+            "title": "Uže za vuču",
+            "text": "<p>Lakše vučete gumu nazad uz snežnu padinu.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "i1",
+        "i2",
+        "i3",
+        "i4",
+        "i5",
+        "i6"
+      ],
+      "name": "Ikone — prednosti",
+      "settings": {
+        "heading": "Zašto je deca obožavaju",
+        "heading_alignment": "center",
+        "columns": "3",
+        "icon_size": 56,
+        "background_color": "#ffffff",
+        "accent_color": "#13213d",
+        "highlight_color": "#dbe8fb",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_inflate": {
+      "type": "cro-media-with-text",
+      "name": "Slika — naduvavanje",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/snow-tube-2-naduvavanje.jpg",
+        "image_url": "",
+        "image_alt": "Snow Tube — naduvate je za par minuta",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "right",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Naduvate je za par minuta",
+        "highlight_words": "par minuta",
+        "text": "<p>Naduvavanje i izduvavanje je <strong>brzo i jednostavno</strong>. Kada se vratite sa snega, izduvate je, složite i spakovana <strong>staje u gepek</strong> ili ormar.</p><p>Ponesite je na planinu, ski-stazu ili najbližu snežnu padinu.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#13213d",
+        "highlight_color": "#dbe8fb",
+        "button_color": "#21a04a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "ticker": {
+      "type": "cro-ticker",
+      "blocks": {
+        "t1": {
+          "type": "item",
+          "settings": {
+            "text": "Prečnik 100 cm",
+            "icon": ""
+          }
+        },
+        "t2": {
+          "type": "item",
+          "settings": {
+            "text": "Nosivost do 135 kg",
+            "icon": ""
+          }
+        },
+        "t3": {
+          "type": "item",
+          "settings": {
+            "text": "Široke ručke",
+            "icon": ""
+          }
+        },
+        "t4": {
+          "type": "item",
+          "settings": {
+            "text": "Ojačano dno",
+            "icon": ""
+          }
+        },
+        "t5": {
+          "type": "item",
+          "settings": {
+            "text": "Uže za vuču",
+            "icon": ""
+          }
+        },
+        "t6": {
+          "type": "item",
+          "settings": {
+            "text": "Plaćanje pouzećem",
+            "icon": ""
+          }
+        }
+      },
+      "block_order": [
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "t5",
+        "t6"
+      ],
+      "name": "Traka — prednosti",
+      "settings": {
+        "background_color": "#13213d",
+        "text_color": "#ffffff",
+        "outer_background": "#ffffff",
+        "speed": 50,
+        "direction": "left",
+        "bar_padding": 16,
+        "aria_label": "Prednosti proizvoda",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_handles": {
+      "type": "cro-media-with-text",
+      "name": "Slika — ručke",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/snow-tube-3-rucke.jpg",
+        "image_url": "",
+        "image_alt": "Snow Tube sa ručkama sa obe strane",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Ručke sa obe strane za čvrst hvat",
+        "highlight_words": "čvrst hvat",
+        "text": "<p><strong>Široke ručke</strong> sa obe strane omogućavaju čvrsto i udobno držanje tokom spuštanja — i za male i za velike ruke.</p><p>Izdržljiv <strong>PVC materijal</strong> sa ojačanim dnom napravljen je za sneg, led i mnogo spuštanja.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#13213d",
+        "highlight_color": "#dbe8fb",
+        "button_color": "#21a04a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_kids": {
+      "type": "cro-media-with-text",
+      "name": "Slika — deca pamte",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/snow-tube-4-avantura.jpg",
+        "image_url": "",
+        "image_alt": "Mama i dete na Snow Tube gumi za sankanje",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "right",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Sankanje koje deca pamte celu zimu",
+        "highlight_words": "celu zimu",
+        "text": "<p>Savršena za decu i odrasle koji žele da uživaju u zimskim danima. Mesto za sedenje od <strong>38 cm</strong> i nosivost <strong>do 135 kg</strong> — dovoljno i za roditelja sa detetom.</p><p>Praktično <strong>uže za vuču</strong> olakšava povlačenje gume nazad uz padinu, pa se spuštate iznova i iznova.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#13213d",
+        "highlight_color": "#dbe8fb",
+        "button_color": "#21a04a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "stats": {
+      "type": "cro-stats",
+      "blocks": {
+        "s1": {
+          "type": "stat",
+          "settings": {
+            "percent": 94,
+            "text": "kaže da su <strong>deca oduševljena već od prvog spuštanja</strong>"
+          }
+        },
+        "s2": {
+          "type": "stat",
+          "settings": {
+            "percent": 91,
+            "text": "se <strong>sanka zajedno sa detetom</strong> na istoj gumi"
+          }
+        },
+        "s3": {
+          "type": "stat",
+          "settings": {
+            "percent": 89,
+            "text": "kaže da je <strong>naduvavanje brzo i jednostavno</strong>"
+          }
+        },
+        "s4": {
+          "type": "stat",
+          "settings": {
+            "percent": 92,
+            "text": "ističe da su <strong>ručke čvrste i udobne</strong>"
+          }
+        },
+        "s5": {
+          "type": "stat",
+          "settings": {
+            "percent": 93,
+            "text": "je <strong>preporučilo Snow Tube prijateljima</strong>"
+          }
+        }
+      },
+      "block_order": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "name": "Statistika",
+      "settings": {
+        "heading": "Šta kažu porodice koje je koriste",
+        "accent_color": "#13213d",
+        "row_background": "#eef1f6",
+        "track_color": "#d5dbe6",
+        "background_color": "#ffffff",
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "image_offer": {
+      "type": "cro-media-with-text",
+      "name": "Slika — poklon / akcija",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/snow-tube-5-poklon.jpg",
+        "image_url": "",
+        "image_alt": "Snow Tube — akcija -40%, 2.490 RSD",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Najlepši poklon za decu ove zime",
+        "highlight_words": "poklon",
+        "text": "<p>Snow Tube je sada po akcijskoj ceni od <strong>2.490 RSD umesto 4.190 RSD</strong>.</p><p>Plaćate tek kada vam paket stigne — <strong>pouzećem</strong>, bez kartice i avansa. Poručite na vreme i stiže pre praznika!</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#13213d",
+        "highlight_color": "#dbe8fb",
+        "button_color": "#21a04a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "big_image": {
+      "type": "cro-media-with-text",
+      "disabled": true,
+      "name": "Velika slika",
+      "settings": {
+        "video_url": "",
+        "image_url": "",
+        "image_alt": "Snow Tube guma za sankanje",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "auto",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "",
+        "highlight_words": "",
+        "text": "",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#13213d",
+        "highlight_color": "#dbe8fb",
+        "button_color": "#21a04a",
+        "padding_top": 8,
+        "padding_bottom": 8
+      }
+    },
+    "spec": {
+      "type": "cro-spec-table",
+      "blocks": {
+        "r1": {
+          "type": "row",
+          "settings": {
+            "name": "Tip",
+            "value": "Guma za sankanje na naduvavanje (snow tube)"
+          }
+        },
+        "r2": {
+          "type": "row",
+          "settings": {
+            "name": "Materijal",
+            "value": "Kvalitetan, izdržljiv PVC"
+          }
+        },
+        "r3": {
+          "type": "row",
+          "settings": {
+            "name": "Ukupan prečnik",
+            "value": "100 cm"
+          }
+        },
+        "r4": {
+          "type": "row",
+          "settings": {
+            "name": "Deo za sedenje",
+            "value": "38 cm"
+          }
+        },
+        "r5": {
+          "type": "row",
+          "settings": {
+            "name": "Maksimalna nosivost",
+            "value": "do 135 kg"
+          }
+        },
+        "r6": {
+          "type": "row",
+          "settings": {
+            "name": "Ručke",
+            "value": "Široke, sa obe strane"
+          }
+        },
+        "r7": {
+          "type": "row",
+          "settings": {
+            "name": "Dno",
+            "value": "Ojačano, za lakše klizanje"
+          }
+        },
+        "r8": {
+          "type": "row",
+          "settings": {
+            "name": "Dodatno",
+            "value": "Uže za vuču"
+          }
+        },
+        "r9": {
+          "type": "row",
+          "settings": {
+            "name": "Namena",
+            "value": "Za decu i odrasle, sneg i zimske padine"
+          }
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7",
+        "r8",
+        "r9"
+      ],
+      "name": "Specifikacija",
+      "settings": {
+        "heading": "Specifikacija",
+        "heading_alignment": "left",
+        "disclaimer": "Moguća su manja odstupanja u nijansama boja između stvarnog proizvoda i prikaza na slikama.*",
+        "accent_color": "#13213d",
+        "name_background": "#eef1f6",
+        "border_color": "#d5dbe6",
+        "background_color": "#ffffff",
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "declaration": {
+      "type": "cro-declaration",
+      "blocks": {
+        "d1": {
+          "type": "row",
+          "settings": {
+            "label": "Naziv artikla:",
+            "value": "Snow Tube guma za sankanje sa ručkama"
+          }
+        },
+        "d2": {
+          "type": "row",
+          "settings": {
+            "label": "Zemlja porekla:",
+            "value": "Kina"
+          }
+        },
+        "d3": {
+          "type": "row",
+          "settings": {
+            "label": "Uvoznik:",
+            "value": "BINGE DOO"
+          }
+        },
+        "d4": {
+          "type": "row",
+          "settings": {
+            "label": "Proizvođač:",
+            "value": "Kina"
+          }
+        }
+      },
+      "block_order": [
+        "d1",
+        "d2",
+        "d3",
+        "d4"
+      ],
+      "name": "Deklaracija",
+      "settings": {
+        "heading": "Deklaracija proizvoda",
+        "background_color": "#ffffff",
+        "padding_top": 30,
+        "padding_bottom": 40
+      }
+    },
+    "wave": {
+      "type": "cro-wave-divider",
+      "name": "Razdelnik",
+      "settings": {
+        "wave_color": "#eef1f6",
+        "background_color": "#ffffff",
+        "height": 60,
+        "flip": false
+      }
+    },
+    "reviews": {
+      "type": "cro-social-reviews",
+      "blocks": {
+        "c1": {
+          "type": "review",
+          "settings": {
+            "avatar_url": "",
+            "name": "Milica S.",
+            "time": "pre 3 sata",
+            "text": "Bili smo na Zlatiboru i deca nisu htela kući! Sela sam sa ćerkom zajedno, ima mesta za obe. Ručke su odlične.",
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1080,
+            "reactions": "❤️😍 131"
+          }
+        },
+        "c2": {
+          "type": "review",
+          "settings": {
+            "avatar_url": "",
+            "name": "Nenad V.",
+            "time": "",
+            "text": "Naduvao sam je pumpom za par minuta, izduvana stane u gepek pored skija. Klizi mnogo brže od običnih sanki.",
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1080,
+            "reactions": "👍❤️ 87"
+          }
+        },
+        "c3": {
+          "type": "review",
+          "settings": {
+            "avatar_url": "",
+            "name": "Ana R.",
+            "time": "",
+            "text": "Kupila sam kao poklon za sina i bratanca. Uže za vuču je super, sami je vuku uz brdo. Plaćeno kuriru.",
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1080,
+            "reactions": "👍❤️ 64"
+          }
+        }
+      },
+      "block_order": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "disabled": true,
+      "name": "Komentari kupaca",
+      "settings": {
+        "badge": "NAJNOVIJI UTISCI",
+        "heading": "Ko jednom proba, ne silazi sa snega",
+        "highlight_words": "ne silazi sa snega",
+        "columns": 3,
+        "autoplay": false,
+        "autoplay_speed": 6,
+        "accent_color": "#13213d",
+        "highlight_color": "#dbe8fb",
+        "background_color": "#eef1f6",
+        "padding_top": 30,
+        "padding_bottom": 30
+      }
+    },
+    "faq": {
+      "type": "cro-faq",
+      "blocks": {
+        "q1": {
+          "type": "question",
+          "settings": {
+            "question": "Da li mogu roditelj i dete zajedno?",
+            "answer": "<p>Da. Ukupan prečnik je <strong>100 cm</strong>, a nosivost <strong>do 135 kg</strong> — dovoljno za odraslu osobu sa detetom u krilu.</p>",
+            "open_by_default": false
+          }
+        },
+        "q2": {
+          "type": "question",
+          "settings": {
+            "question": "Koliko je velika?",
+            "answer": "<p>Ukupan prečnik je <strong>100 cm</strong>, a deo za sedenje <strong>38 cm</strong>.</p>",
+            "open_by_default": false
+          }
+        },
+        "q3": {
+          "type": "question",
+          "settings": {
+            "question": "Kako se naduvava?",
+            "answer": "<p>Ventilom, običnom pumpom (npr. za dušeke ili lopte) za par minuta. Izduvavanje je jednako brzo.</p>",
+            "open_by_default": false
+          }
+        },
+        "q4": {
+          "type": "question",
+          "settings": {
+            "question": "Da li je izdržljiva na hladnoći?",
+            "answer": "<p>Da — napravljena je od kvalitetnog PVC materijala namenjenog zimskim aktivnostima, sa <strong>ojačanim dnom</strong> za klizanje po snegu.</p>",
+            "open_by_default": false
+          }
+        },
+        "q5": {
+          "type": "question",
+          "settings": {
+            "question": "Kako se čuva posle sezone?",
+            "answer": "<p>Izduvate je, osušite i složite — kompaktna je i staje u gepek, ormar ili podrum.</p>",
+            "open_by_default": false
+          }
+        },
+        "q6": {
+          "type": "question",
+          "settings": {
+            "question": "Mogu li da platim pouzećem?",
+            "answer": "<p>Da. Paket plaćate kuriru pri preuzimanju — bez kartice i bez avansa. Porudžbine primljene do 14h šaljemo istog dana, isporuka je za <strong>1–2 radna dana</strong>.</p>",
+            "open_by_default": false
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "name": "Česta pitanja",
+      "settings": {
+        "heading": "Često postavljana pitanja",
+        "highlight_words": "",
+        "default_icon_url": "",
+        "max_width": 900,
+        "accent_color": "#13213d",
+        "highlight_color": "#dbe8fb",
+        "background_color": "#ffffff",
+        "padding_top": 28,
+        "padding_bottom": 16
+      }
+    },
+    "testimonials": {
+      "type": "cro-testimonial-slider",
+      "blocks": {
+        "t1": {
+          "type": "slide",
+          "settings": {
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1350,
+            "alt": "Utisak kupca 1"
+          }
+        },
+        "t2": {
+          "type": "slide",
+          "settings": {
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1350,
+            "alt": "Utisak kupca 2"
+          }
+        },
+        "t3": {
+          "type": "slide",
+          "settings": {
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1350,
+            "alt": "Utisak kupca 3"
+          }
+        },
+        "t4": {
+          "type": "slide",
+          "settings": {
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1350,
+            "alt": "Utisak kupca 4"
+          }
+        },
+        "t5": {
+          "type": "slide",
+          "settings": {
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1350,
+            "alt": "Utisak kupca 5"
+          }
+        }
+      },
+      "block_order": [
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "t5"
+      ],
+      "disabled": true,
+      "name": "Utisci (slajder)",
+      "settings": {
+        "heading": "Šta drugi kažu o nama?",
+        "highlight_words": "",
+        "columns": 3,
+        "gap": 28,
+        "autoplay": true,
+        "autoplay_speed": 7,
+        "accent_color": "#13213d",
+        "highlight_color": "#dbe8fb",
+        "background_color": "#ffffff",
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "stories": {
+      "type": "cro-insta-stories",
+      "blocks": {
+        "st1": {
+          "type": "story",
+          "settings": {
+            "avatar_url": "",
+            "name": "kupac_1",
+            "image_url": "",
+            "video_url": "",
+            "link": "",
+            "link_label": "Pogledaj proizvod"
+          }
+        },
+        "st2": {
+          "type": "story",
+          "settings": {
+            "avatar_url": "",
+            "name": "kupac_2",
+            "image_url": "",
+            "video_url": "",
+            "link": "",
+            "link_label": "Pogledaj proizvod"
+          }
+        },
+        "st3": {
+          "type": "story",
+          "settings": {
+            "avatar_url": "",
+            "name": "kupac_3",
+            "image_url": "",
+            "video_url": "",
+            "link": "",
+            "link_label": "Pogledaj proizvod"
+          }
+        },
+        "st4": {
+          "type": "story",
+          "settings": {
+            "avatar_url": "",
+            "name": "kupac_4",
+            "image_url": "",
+            "video_url": "",
+            "link": "",
+            "link_label": "Pogledaj proizvod"
+          }
+        }
+      },
+      "block_order": [
+        "st1",
+        "st2",
+        "st3",
+        "st4"
+      ],
+      "disabled": true,
+      "name": "Priče kupaca",
+      "settings": {
+        "heading": "Drugi pričaju o nama",
+        "highlight_words": "",
+        "subheading": "<p>Gradimo zajednicu zadovoljnih kupaca — pridruži se.</p>",
+        "duration": 5,
+        "accent_color": "#13213d",
+        "highlight_color": "#dbe8fb",
+        "background_color": "#ffffff",
+        "padding_top": 12,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_family",
+    "icons",
+    "image_inflate",
+    "ticker",
+    "image_handles",
+    "image_kids",
+    "stats",
+    "image_offer",
+    "big_image",
+    "spec",
+    "declaration",
+    "wave",
+    "reviews",
+    "faq",
+    "testimonials",
+    "stories"
+  ]
+}
