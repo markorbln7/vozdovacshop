@@ -1,0 +1,953 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "cro-product-main",
+      "blocks": {
+        "stars": {
+          "type": "stars",
+          "disabled": true,
+          "settings": {
+            "rating": 4.8,
+            "star_color": "#00b67a",
+            "label": "1.392 ocene kupaca"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "usps": {
+          "type": "usp_list",
+          "settings": {
+            "item_1": "🤲 Automatski tapka bebu po leđima — kao mamina ruka",
+            "item_2": "🧸 Duge mekane ruke koje nežno grle bebu",
+            "item_3": "📡 Uključujete ga daljinskim, bez prilaženja krevecu",
+            "item_4": "🫧 Mekan minky pliš sa tufnicama — navlaka se pere"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_saving": true,
+            "note": "Specijalna akcija — 40% popusta, uštedite 1.800 RSD"
+          }
+        },
+        "trust": {
+          "type": "trust_badges",
+          "settings": {
+            "image_url_1": "",
+            "emoji_1": "👶",
+            "title_1": "Za mirniji san",
+            "text_1": "Beba se uspavljuje lakše",
+            "image_url_2": "",
+            "emoji_2": "📸",
+            "title_2": "100% kao na slici",
+            "text_2": "Bez iznenađenja i skrivenih mana",
+            "image_url_3": "",
+            "emoji_3": "🚚",
+            "title_3": "Ekspresna dostava",
+            "text_3": "Na vašoj adresi za 1–2 dana"
+          }
+        },
+        "stock": {
+          "type": "stock",
+          "settings": {
+            "text": "🔴 Požurite! Po akcijskoj ceni ostalo je još samo",
+            "count": "8 komada",
+            "show_bar": true,
+            "percent": 20
+          }
+        },
+        "buy": {
+          "type": "buy",
+          "settings": {
+            "action": "cart",
+            "show_quantity": true,
+            "pulse": true,
+            "button_label": "NARUČI JASTUK -40%",
+            "sold_out_label": "Rasprodato",
+            "unavailable_label": "Nedostupno",
+            "adding_label": "Dodajem…",
+            "added_label": "Dodato u korpu",
+            "cart_label": "Idi na korpu",
+            "button_color": "#21a04a",
+            "button_text_color": "#ffffff",
+            "note": "🔒 Plaćanje pouzećem — platite tek kada paket stigne"
+          }
+        },
+        "countdown": {
+          "type": "countdown",
+          "settings": {
+            "title": "AKCIJA -40% SE USKORO ZAVRŠAVA!",
+            "subtitle": "Cena od 2.690 RSD važi dok traju zalihe",
+            "deadline": "",
+            "rolling_hours": 48
+          }
+        },
+        "description": {
+          "type": "description",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "stars",
+        "title",
+        "usps",
+        "price",
+        "trust",
+        "stock",
+        "buy",
+        "countdown",
+        "description"
+      ],
+      "name": "Proizvod",
+      "settings": {
+        "product": "",
+        "media_position": "left",
+        "media_fit": "contain",
+        "show_thumbnails": true,
+        "thumbnails_per_row": 5,
+        "media_radius": 0,
+        "enable_zoom": true,
+        "show_discount_badge": false,
+        "sticky_info": false,
+        "accent_color": "#13213d",
+        "enable_sticky_atc": true,
+        "sticky_button_label": "NARUČI JASTUK -40%",
+        "sticky_button_color": "#21a04a",
+        "padding_top": 0,
+        "padding_bottom": 24
+      }
+    },
+    "image_problem": {
+      "type": "cro-media-with-text",
+      "name": "Slika — beba se budi",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/01_hook_krevetac.jpg",
+        "image_url": "",
+        "image_alt": "Beba spava zagrljena uz pametni jastuk zeku",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Beba se budi čim je spustite?",
+        "highlight_words": "budi",
+        "text": "<p>Poznato vam je: beba konačno zaspi na rukama, a čim je spustite u krevetac — oči se otvore i sve kreće ispočetka.</p><p>Pametni jastuk je <strong>zagrli dugim mekanim rukama</strong> i <strong>nežno tapka po leđima</strong> umesto vas, pa beba oseća blizinu i lakše tone u san.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#13213d",
+        "highlight_color": "#dbe8fb",
+        "button_color": "#21a04a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "icons": {
+      "type": "cro-icons-with-content",
+      "blocks": {
+        "i1": {
+          "type": "item",
+          "settings": {
+            "emoji": "🤲",
+            "title": "Automatsko tapkanje",
+            "text": "<p>Ritmično tapka bebu po leđima, kao roditeljska ruka.</p>"
+          }
+        },
+        "i2": {
+          "type": "item",
+          "settings": {
+            "emoji": "🎚️",
+            "title": "3 brzine",
+            "text": "<p>Podesite ritam tapkanja koji vašoj bebi najviše prija.</p>"
+          }
+        },
+        "i3": {
+          "type": "item",
+          "settings": {
+            "emoji": "📡",
+            "title": "Bežični daljinski",
+            "text": "<p>Uključite i isključite ga bez prilaženja krevecu.</p>"
+          }
+        },
+        "i4": {
+          "type": "item",
+          "settings": {
+            "emoji": "🧸",
+            "title": "Duge ruke",
+            "text": "<p>Mekano obgrle bebu i pružaju osećaj sigurnosti.</p>"
+          }
+        },
+        "i5": {
+          "type": "item",
+          "settings": {
+            "emoji": "🫧",
+            "title": "Minky pliš",
+            "text": "<p>Ultra mekan, prijatan za kožu i prozračan.</p>"
+          }
+        },
+        "i6": {
+          "type": "item",
+          "settings": {
+            "emoji": "🔋",
+            "title": "Punjiva baterija",
+            "text": "<p>Puni se preko USB kabla koji dobijate u paketu.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "i1",
+        "i2",
+        "i3",
+        "i4",
+        "i5",
+        "i6"
+      ],
+      "name": "Ikone — prednosti",
+      "settings": {
+        "heading": "Zašto ga mame obožavaju",
+        "heading_alignment": "center",
+        "columns": "3",
+        "icon_size": 56,
+        "background_color": "#ffffff",
+        "accent_color": "#13213d",
+        "highlight_color": "#dbe8fb",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_remote": {
+      "type": "cro-media-with-text",
+      "name": "Slika — tapkanje na daljinski",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/02_daljinski.jpg",
+        "image_url": "",
+        "image_alt": "Pametni jastuk zeka sa daljinskim upravljačem",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "right",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Tapkanje na daljinski",
+        "highlight_words": "daljinski",
+        "text": "<p>Šaka na ruci jastuka ima <strong>automatsko ritmično tapkanje</strong> koje podseća na dodir roditelja. Birate između <strong>3 brzine</strong>.</p><p>Sve kontrolišete <strong>bežičnim daljinskim</strong> — uključite ga sa kauča ili iz drugog kraja sobe, bez prilaženja krevecu i rizika da probudite bebu.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#13213d",
+        "highlight_color": "#dbe8fb",
+        "button_color": "#21a04a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "ticker": {
+      "type": "cro-ticker",
+      "blocks": {
+        "t1": {
+          "type": "item",
+          "settings": {
+            "text": "Automatsko tapkanje",
+            "icon": ""
+          }
+        },
+        "t2": {
+          "type": "item",
+          "settings": {
+            "text": "3 brzine",
+            "icon": ""
+          }
+        },
+        "t3": {
+          "type": "item",
+          "settings": {
+            "text": "Bežični daljinski",
+            "icon": ""
+          }
+        },
+        "t4": {
+          "type": "item",
+          "settings": {
+            "text": "Minky pliš",
+            "icon": ""
+          }
+        },
+        "t5": {
+          "type": "item",
+          "settings": {
+            "text": "Navlaka se pere",
+            "icon": ""
+          }
+        },
+        "t6": {
+          "type": "item",
+          "settings": {
+            "text": "Plaćanje pouzećem",
+            "icon": ""
+          }
+        }
+      },
+      "block_order": [
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "t5",
+        "t6"
+      ],
+      "name": "Traka — prednosti",
+      "settings": {
+        "background_color": "#13213d",
+        "text_color": "#ffffff",
+        "outer_background": "#ffffff",
+        "speed": 50,
+        "direction": "left",
+        "bar_padding": 16,
+        "aria_label": "Prednosti proizvoda",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_variants": {
+      "type": "cro-media-with-text",
+      "name": "Slika — zeka ili žirafa",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/03_zeka_zirafa.jpg",
+        "image_url": "",
+        "image_alt": "Pametni jastuk za bebe — zeka i žirafa",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Izaberite: zeka ili žirafa",
+        "highlight_words": "zeka ili žirafa",
+        "text": "<p>Napravljen od <strong>premium minky pliša sa tufnicama</strong> — ultra mekan, prijatan pod rukom i prozračan, sa punjenjem od PP pamuka.</p><p>Motor se vadi, pa se <strong>navlaka pere u mašini</strong>. Uvek čist i spreman za novo uspavljivanje.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#13213d",
+        "highlight_color": "#dbe8fb",
+        "button_color": "#21a04a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_hug": {
+      "type": "cro-media-with-text",
+      "name": "Slika — drugar koji grli",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/05_cetiri_drugara.jpg",
+        "image_url": "",
+        "image_alt": "Plišani drugari sa dugim rukama u više boja",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "right",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Drugar koji grli vašu bebu",
+        "highlight_words": "grli",
+        "text": "<p>Jedan jastuk, tri namene: <strong>pomoć pri uspavljivanju</strong> u krevecu, kolicima ili na putu, <strong>oslonac za spavanje na boku</strong> i mekani drugar za igru i maženje.</p><p>Duge ruke nežno obgrle bebu i pružaju joj osećaj sigurnosti kada mama nije tu.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#13213d",
+        "highlight_color": "#dbe8fb",
+        "button_color": "#21a04a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "stats": {
+      "type": "cro-stats",
+      "blocks": {
+        "s1": {
+          "type": "stat",
+          "settings": {
+            "percent": 93,
+            "text": "kaže da <strong>beba lakše zaspi uz tapkanje</strong>"
+          }
+        },
+        "s2": {
+          "type": "stat",
+          "settings": {
+            "percent": 90,
+            "text": "ističe da im <strong>daljinski olakšava uspavljivanje</strong>"
+          }
+        },
+        "s3": {
+          "type": "stat",
+          "settings": {
+            "percent": 95,
+            "text": "kaže da je <strong>pliš izuzetno mekan i prijatan</strong>"
+          }
+        },
+        "s4": {
+          "type": "stat",
+          "settings": {
+            "percent": 88,
+            "text": "primećuje da se <strong>beba ređe budi kada je spuste</strong>"
+          }
+        },
+        "s5": {
+          "type": "stat",
+          "settings": {
+            "percent": 94,
+            "text": "je <strong>preporučilo jastuk drugim mamama</strong>"
+          }
+        }
+      },
+      "block_order": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "name": "Statistika",
+      "settings": {
+        "heading": "Šta kažu roditelji koji ga koriste",
+        "accent_color": "#13213d",
+        "row_background": "#eef1f6",
+        "track_color": "#d5dbe6",
+        "background_color": "#ffffff",
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "image_offer": {
+      "type": "cro-media-with-text",
+      "name": "Slika — akcija",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/04_ponuda.jpg",
+        "image_url": "",
+        "image_alt": "Pametni jastuk za bebe — akcija -40%, 2.690 RSD",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Mirne noći za bebu i za vas",
+        "highlight_words": "Mirne noći",
+        "text": "<p>Pametni jastuk je sada po akcijskoj ceni od <strong>2.690 RSD umesto 4.490 RSD</strong>.</p><p>Plaćate tek kada vam paket stigne — <strong>pouzećem</strong>, bez kartice i avansa. U paketu dobijate jastuk, daljinski i USB kabl za punjenje.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#13213d",
+        "highlight_color": "#dbe8fb",
+        "button_color": "#21a04a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "big_image": {
+      "type": "cro-media-with-text",
+      "name": "Velika slika",
+      "settings": {
+        "video_url": "",
+        "image_url": "",
+        "image_alt": "Pametni jastuk za bebe na akciji -40%",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "auto",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "",
+        "highlight_words": "",
+        "text": "",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#13213d",
+        "highlight_color": "#dbe8fb",
+        "button_color": "#21a04a",
+        "padding_top": 8,
+        "padding_bottom": 8,
+        "image": "shopify://shop_images/06_ponuda_cetiri.jpg"
+      }
+    },
+    "spec": {
+      "type": "cro-spec-table",
+      "blocks": {
+        "r1": {
+          "type": "row",
+          "settings": {
+            "name": "Tip",
+            "value": "Pametni plišani jastuk za uspavljivanje beba"
+          }
+        },
+        "r2": {
+          "type": "row",
+          "settings": {
+            "name": "Materijal",
+            "value": "Minky pliš sa tufnicama, punjenje PP pamuk"
+          }
+        },
+        "r3": {
+          "type": "row",
+          "settings": {
+            "name": "Funkcija",
+            "value": "Automatsko ritmično tapkanje"
+          }
+        },
+        "r4": {
+          "type": "row",
+          "settings": {
+            "name": "Brzine",
+            "value": "3 podesive brzine"
+          }
+        },
+        "r5": {
+          "type": "row",
+          "settings": {
+            "name": "Upravljanje",
+            "value": "Bežični daljinski upravljač"
+          }
+        },
+        "r6": {
+          "type": "row",
+          "settings": {
+            "name": "Napajanje",
+            "value": "Punjiva baterija, USB punjenje"
+          }
+        },
+        "r7": {
+          "type": "row",
+          "settings": {
+            "name": "Održavanje",
+            "value": "Motor se vadi, navlaka se pere u mašini"
+          }
+        },
+        "r8": {
+          "type": "row",
+          "settings": {
+            "name": "Modeli",
+            "value": "Zeka, žirafa"
+          }
+        },
+        "r9": {
+          "type": "row",
+          "settings": {
+            "name": "Sadržaj paketa",
+            "value": "Jastuk, daljinski upravljač, USB kabl"
+          }
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7",
+        "r8",
+        "r9"
+      ],
+      "name": "Specifikacija",
+      "settings": {
+        "heading": "Specifikacija",
+        "heading_alignment": "left",
+        "disclaimer": "Moguća su manja odstupanja u nijansama boja između stvarnog proizvoda i prikaza na slikama.*",
+        "accent_color": "#13213d",
+        "name_background": "#eef1f6",
+        "border_color": "#d5dbe6",
+        "background_color": "#ffffff",
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "declaration": {
+      "type": "cro-declaration",
+      "blocks": {
+        "d1": {
+          "type": "row",
+          "settings": {
+            "label": "Naziv artikla:",
+            "value": "Pametni plišani jastuk za uspavljivanje beba sa funkcijom tapkanja"
+          }
+        },
+        "d2": {
+          "type": "row",
+          "settings": {
+            "label": "Zemlja porekla:",
+            "value": "Kina"
+          }
+        },
+        "d3": {
+          "type": "row",
+          "settings": {
+            "label": "Uvoznik:",
+            "value": "BINGE DOO"
+          }
+        },
+        "d4": {
+          "type": "row",
+          "settings": {
+            "label": "Proizvođač:",
+            "value": "Kina"
+          }
+        }
+      },
+      "block_order": [
+        "d1",
+        "d2",
+        "d3",
+        "d4"
+      ],
+      "name": "Deklaracija",
+      "settings": {
+        "heading": "Deklaracija proizvoda",
+        "background_color": "#ffffff",
+        "padding_top": 30,
+        "padding_bottom": 40
+      }
+    },
+    "wave": {
+      "type": "cro-wave-divider",
+      "name": "Razdelnik",
+      "settings": {
+        "wave_color": "#eef1f6",
+        "background_color": "#ffffff",
+        "height": 60,
+        "flip": false
+      }
+    },
+    "reviews": {
+      "type": "cro-social-reviews",
+      "blocks": {
+        "c1": {
+          "type": "review",
+          "settings": {
+            "avatar_url": "",
+            "name": "Jelena M.",
+            "time": "pre 2 sata",
+            "text": "Ćerka se budila čim je spustim. Sad je zagrli zeka, uključim tapkanje sa kauča i za par minuta spava. Spas!",
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1080,
+            "reactions": "❤️😍 118"
+          }
+        },
+        "c2": {
+          "type": "review",
+          "settings": {
+            "avatar_url": "",
+            "name": "Marija K.",
+            "time": "",
+            "text": "Pliš je stvarno mekan, a navlaka se pere u mašini kad izvadite motor. Uzela sam žirafu.",
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1080,
+            "reactions": "👍❤️ 76"
+          }
+        },
+        "c3": {
+          "type": "review",
+          "settings": {
+            "avatar_url": "",
+            "name": "Stefan P.",
+            "time": "",
+            "text": "Kupili smo supruzi za bebu, daljinski je odlična stvar. Plaćeno kuriru, stiglo za dva dana.",
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1080,
+            "reactions": "👍❤️ 59"
+          }
+        }
+      },
+      "block_order": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "disabled": true,
+      "name": "Komentari kupaca",
+      "settings": {
+        "badge": "NAJNOVIJI UTISCI",
+        "heading": "Mame kažu: konačno mirne noći",
+        "highlight_words": "mirne noći",
+        "columns": 3,
+        "autoplay": false,
+        "autoplay_speed": 6,
+        "accent_color": "#13213d",
+        "highlight_color": "#dbe8fb",
+        "background_color": "#eef1f6",
+        "padding_top": 30,
+        "padding_bottom": 30
+      }
+    },
+    "faq": {
+      "type": "cro-faq",
+      "blocks": {
+        "q1": {
+          "type": "question",
+          "settings": {
+            "question": "Kako funkcioniše tapkanje?",
+            "answer": "<p>U šaci jastuka je mali motor koji ritmično tapka bebu po leđima, nalik dodiru roditelja. Uključujete ga daljinskim i birate jednu od <strong>3 brzine</strong>.</p>",
+            "open_by_default": false
+          }
+        },
+        "q2": {
+          "type": "question",
+          "settings": {
+            "question": "Kako se puni?",
+            "answer": "<p>Jastuk ima <strong>punjivu bateriju</strong> koja se puni preko USB kabla koji dobijate u paketu.</p>",
+            "open_by_default": false
+          }
+        },
+        "q3": {
+          "type": "question",
+          "settings": {
+            "question": "Da li se može prati?",
+            "answer": "<p>Da. Motor se vadi, a plišana navlaka se pere u mašini.</p>",
+            "open_by_default": false
+          }
+        },
+        "q4": {
+          "type": "question",
+          "settings": {
+            "question": "Koje modele imate?",
+            "answer": "<p>Na raspolaganju su <strong>zeka</strong> i <strong>žirafa</strong> — model birate pri poručivanju.</p>",
+            "open_by_default": false
+          }
+        },
+        "q5": {
+          "type": "question",
+          "settings": {
+            "question": "Da li je bezbedan za bebu?",
+            "answer": "<p>Materijal je mekan, prijatan za kožu i prozračan. Kao i sa svakim plišanim proizvodom, preporučujemo da se koristi <strong>uz nadzor odrasle osobe</strong>.</p>",
+            "open_by_default": false
+          }
+        },
+        "q6": {
+          "type": "question",
+          "settings": {
+            "question": "Mogu li da platim pouzećem?",
+            "answer": "<p>Da. Paket plaćate kuriru pri preuzimanju — bez kartice i bez avansa. Porudžbine primljene do 14h šaljemo istog dana, isporuka je za <strong>1–2 radna dana</strong>.</p>",
+            "open_by_default": false
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "name": "Česta pitanja",
+      "settings": {
+        "heading": "Često postavljana pitanja",
+        "highlight_words": "",
+        "default_icon_url": "",
+        "max_width": 900,
+        "accent_color": "#13213d",
+        "highlight_color": "#dbe8fb",
+        "background_color": "#ffffff",
+        "padding_top": 28,
+        "padding_bottom": 16
+      }
+    },
+    "testimonials": {
+      "type": "cro-testimonial-slider",
+      "blocks": {
+        "t1": {
+          "type": "slide",
+          "settings": {
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1350,
+            "alt": "Utisak kupca 1"
+          }
+        },
+        "t2": {
+          "type": "slide",
+          "settings": {
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1350,
+            "alt": "Utisak kupca 2"
+          }
+        },
+        "t3": {
+          "type": "slide",
+          "settings": {
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1350,
+            "alt": "Utisak kupca 3"
+          }
+        },
+        "t4": {
+          "type": "slide",
+          "settings": {
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1350,
+            "alt": "Utisak kupca 4"
+          }
+        },
+        "t5": {
+          "type": "slide",
+          "settings": {
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1350,
+            "alt": "Utisak kupca 5"
+          }
+        }
+      },
+      "block_order": [
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "t5"
+      ],
+      "disabled": true,
+      "name": "Utisci (slajder)",
+      "settings": {
+        "heading": "Šta drugi kažu o nama?",
+        "highlight_words": "",
+        "columns": 3,
+        "gap": 28,
+        "autoplay": true,
+        "autoplay_speed": 7,
+        "accent_color": "#13213d",
+        "highlight_color": "#dbe8fb",
+        "background_color": "#ffffff",
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "stories": {
+      "type": "cro-insta-stories",
+      "blocks": {
+        "st1": {
+          "type": "story",
+          "settings": {
+            "avatar_url": "",
+            "name": "kupac_1",
+            "image_url": "",
+            "video_url": "",
+            "link": "",
+            "link_label": "Pogledaj proizvod"
+          }
+        },
+        "st2": {
+          "type": "story",
+          "settings": {
+            "avatar_url": "",
+            "name": "kupac_2",
+            "image_url": "",
+            "video_url": "",
+            "link": "",
+            "link_label": "Pogledaj proizvod"
+          }
+        },
+        "st3": {
+          "type": "story",
+          "settings": {
+            "avatar_url": "",
+            "name": "kupac_3",
+            "image_url": "",
+            "video_url": "",
+            "link": "",
+            "link_label": "Pogledaj proizvod"
+          }
+        },
+        "st4": {
+          "type": "story",
+          "settings": {
+            "avatar_url": "",
+            "name": "kupac_4",
+            "image_url": "",
+            "video_url": "",
+            "link": "",
+            "link_label": "Pogledaj proizvod"
+          }
+        }
+      },
+      "block_order": [
+        "st1",
+        "st2",
+        "st3",
+        "st4"
+      ],
+      "disabled": true,
+      "name": "Priče kupaca",
+      "settings": {
+        "heading": "Drugi pričaju o nama",
+        "highlight_words": "",
+        "subheading": "<p>Gradimo zajednicu zadovoljnih kupaca — pridruži se.</p>",
+        "duration": 5,
+        "accent_color": "#13213d",
+        "highlight_color": "#dbe8fb",
+        "background_color": "#ffffff",
+        "padding_top": 12,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_problem",
+    "icons",
+    "image_remote",
+    "ticker",
+    "image_variants",
+    "image_hug",
+    "stats",
+    "image_offer",
+    "big_image",
+    "spec",
+    "declaration",
+    "wave",
+    "reviews",
+    "faq",
+    "testimonials",
+    "stories"
+  ]
+}
