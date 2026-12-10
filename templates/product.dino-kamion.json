@@ -1,0 +1,1046 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "cro-product-main",
+      "blocks": {
+        "stars": {
+          "type": "stars",
+          "disabled": true,
+          "settings": {
+            "rating": 4.8,
+            "star_color": "#00b67a",
+            "label": "1.392 ocene kupaca"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "usps": {
+          "type": "usp_list",
+          "settings": {
+            "item_1": "🦖 3 u 1: kamion, garaža i staza za trke",
+            "item_2": "😋 Dino \"pojede\" svaki autić dok ga guraš",
+            "item_3": "🚗 U setu 6 metalnih autića",
+            "item_4": "🧳 Ručka za nošenje — autići uvek na jednom mestu"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_saving": true,
+            "note": "Specijalna akcija — 40% popusta, uštedite 1.700 RSD"
+          }
+        },
+        "trust": {
+          "type": "trust_badges",
+          "settings": {
+            "image_url_1": "",
+            "emoji_1": "🎁",
+            "title_1": "Idealan poklon",
+            "text_1": "Za male ljubitelje dinosaurusa",
+            "image_url_2": "",
+            "emoji_2": "📸",
+            "title_2": "100% kao na slici",
+            "text_2": "Bez iznenađenja i skrivenih mana",
+            "image_url_3": "",
+            "emoji_3": "🚚",
+            "title_3": "Ekspresna dostava",
+            "text_3": "Na vašoj adresi za 1–2 dana"
+          }
+        },
+        "stock": {
+          "type": "stock",
+          "settings": {
+            "text": "🔴 Požurite! Po akcijskoj ceni ostalo je još samo",
+            "count": "7 komada",
+            "show_bar": true,
+            "percent": 20
+          }
+        },
+        "buy": {
+          "type": "buy",
+          "settings": {
+            "action": "cart",
+            "show_quantity": true,
+            "pulse": true,
+            "button_label": "NARUČI DINO KAMION -40%",
+            "sold_out_label": "Rasprodato",
+            "unavailable_label": "Nedostupno",
+            "adding_label": "Dodajem…",
+            "added_label": "Dodato u korpu",
+            "cart_label": "Idi na korpu",
+            "button_color": "#d65c5b",
+            "button_text_color": "#ffffff",
+            "note": "🔒 Plaćanje pouzećem — platite tek kada paket stigne"
+          }
+        },
+        "countdown": {
+          "type": "countdown",
+          "settings": {
+            "title": "AKCIJA -40% SE USKORO ZAVRŠAVA!",
+            "subtitle": "Cena od 2.490 RSD važi dok traju zalihe",
+            "deadline": "",
+            "rolling_hours": 48
+          }
+        },
+        "description": {
+          "type": "description",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "stars",
+        "title",
+        "usps",
+        "price",
+        "trust",
+        "stock",
+        "buy",
+        "countdown",
+        "description"
+      ],
+      "name": "Proizvod",
+      "settings": {
+        "product": "",
+        "media_position": "left",
+        "media_fit": "contain",
+        "show_thumbnails": true,
+        "thumbnails_per_row": 5,
+        "media_radius": 0,
+        "enable_zoom": true,
+        "show_discount_badge": false,
+        "sticky_info": false,
+        "accent_color": "#4a2c2a",
+        "enable_sticky_atc": true,
+        "sticky_button_label": "NARUČI DINO KAMION -40%",
+        "sticky_button_color": "#d65c5b",
+        "padding_top": 0,
+        "padding_bottom": 24
+      }
+    },
+    "image_problem": {
+      "type": "cro-media-with-text",
+      "name": "Slika — umesto telefona",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/dino_01_umesto_telefona.jpg",
+        "image_url": "",
+        "image_alt": "Dete se igra dino kamionom i metalnim autićima na podu",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Umesto telefona — sati igre na podu",
+        "highlight_words": "sati igre",
+        "text": "<p>Dete stalno traži telefon ili tablet, a igračke posle pet minuta završe u ćošku?</p><p>Dino kamion je igračka koja <strong>zaokupi pažnju satima</strong>: gura se, „jede“ autiće, rasklapa se u stazu i ponovo sklapa u garažu. Igra u kojoj dete <strong>koristi ruke i maštu</strong>, a ne ekran.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#4a2c2a",
+        "highlight_color": "#f9d5d0",
+        "button_color": "#d65c5b",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "icons": {
+      "type": "cro-icons-with-content",
+      "blocks": {
+        "i1": {
+          "type": "item",
+          "settings": {
+            "emoji": "🦖",
+            "title": "3 u 1",
+            "text": "<p>Kamion, garaža i staza za trke u jednoj igrački.</p>"
+          }
+        },
+        "i2": {
+          "type": "item",
+          "settings": {
+            "emoji": "😋",
+            "title": "Jede autiće",
+            "text": "<p>Guraš kamion — usta se sama otvaraju i „pojedu“ autić.</p>"
+          }
+        },
+        "i3": {
+          "type": "item",
+          "settings": {
+            "emoji": "🏁",
+            "title": "Dino staza",
+            "text": "<p>Rasklopi se u stazu niz koju se autići spuštaju.</p>"
+          }
+        },
+        "i4": {
+          "type": "item",
+          "settings": {
+            "emoji": "🚗",
+            "title": "6 metalnih autića",
+            "text": "<p>Čvrsti metalni autići dolaze u setu.</p>"
+          }
+        },
+        "i5": {
+          "type": "item",
+          "settings": {
+            "emoji": "🧳",
+            "title": "Ručka za nošenje",
+            "text": "<p>Autići se čuvaju unutra — ponesite ga svuda.</p>"
+          }
+        },
+        "i6": {
+          "type": "item",
+          "settings": {
+            "emoji": "🔋",
+            "title": "Bez baterija",
+            "text": "<p>Radi na guranje, bez punjenja i bez baterija.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "i1",
+        "i2",
+        "i3",
+        "i4",
+        "i5",
+        "i6"
+      ],
+      "name": "Ikone — prednosti",
+      "settings": {
+        "heading": "Zašto ga deca obožavaju",
+        "heading_alignment": "center",
+        "columns": "3",
+        "icon_size": 56,
+        "background_color": "#ffffff",
+        "accent_color": "#4a2c2a",
+        "highlight_color": "#f9d5d0",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "gif_eat": {
+      "type": "cro-media-with-text",
+      "name": "GIF — dino jede autiće",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/dino_gif_jede_autice.webp",
+        "image_url": "",
+        "image_alt": "Dino kamion guranjem jede metalni autić",
+        "image_width": 253,
+        "image_height": 317,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "4/5",
+        "media_position": "right",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Gurneš ga — i dino pojede autić!",
+        "highlight_words": "pojede autić",
+        "text": "<p>Dovoljno je da dete <strong>gura kamion po podu</strong> — čeljusti se same otvaraju i dino „guta“ svaki autić koji mu se nađe na putu.</p><p>Autići završavaju u garaži u stomaku dinosaurusa, a deca ovo ponavljaju <strong>iznova i iznova</strong>.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#4a2c2a",
+        "highlight_color": "#f9d5d0",
+        "button_color": "#d65c5b",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_steps": {
+      "type": "cro-media-with-text",
+      "name": "Slika — kako radi",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/dino_02_kako_radi.jpg",
+        "image_url": "",
+        "image_alt": "Kako radi dino kamion u 4 koraka",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Kako funkcioniše?",
+        "highlight_words": "funkcioniše",
+        "text": "<p><strong>1.</strong> Otvorite prednju kapiju.<br><strong>2.</strong> Gurajte kamion — usta se sama otvaraju.<br><strong>3.</strong> Dino „pojede“ svaki autić na svom putu.<br><strong>4.</strong> Autići se spuštaju kroz zadnju kapiju.</p><p>Jednostavno toliko da ga i mališani savladaju <strong>iz prvog puta</strong>.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#4a2c2a",
+        "highlight_color": "#f9d5d0",
+        "button_color": "#d65c5b",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "ticker": {
+      "type": "cro-ticker",
+      "blocks": {
+        "t1": {
+          "type": "item",
+          "settings": {
+            "text": "3 u 1",
+            "icon": ""
+          }
+        },
+        "t2": {
+          "type": "item",
+          "settings": {
+            "text": "Jede autiće",
+            "icon": ""
+          }
+        },
+        "t3": {
+          "type": "item",
+          "settings": {
+            "text": "Dino staza",
+            "icon": ""
+          }
+        },
+        "t4": {
+          "type": "item",
+          "settings": {
+            "text": "6 metalnih autića",
+            "icon": ""
+          }
+        },
+        "t5": {
+          "type": "item",
+          "settings": {
+            "text": "Ručka za nošenje",
+            "icon": ""
+          }
+        },
+        "t6": {
+          "type": "item",
+          "settings": {
+            "text": "Plaćanje pouzećem",
+            "icon": ""
+          }
+        }
+      },
+      "block_order": [
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "t5",
+        "t6"
+      ],
+      "name": "Traka — prednosti",
+      "settings": {
+        "background_color": "#d65c5b",
+        "text_color": "#ffffff",
+        "outer_background": "#ffffff",
+        "speed": 50,
+        "direction": "left",
+        "bar_padding": 16,
+        "aria_label": "Prednosti proizvoda",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_transform": {
+      "type": "cro-media-with-text",
+      "name": "Slika — rasklapanje u stazu",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/dino_03_rasklapanje.jpg",
+        "image_url": "",
+        "image_alt": "Dino kamion se rasklapa u stazu za trke",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "right",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Iz kamiona u dino stazu za trke",
+        "highlight_words": "dino stazu",
+        "text": "<p>Jednim pokretom kamion se <strong>uspravi u velikog dinosaurusa</strong>, a rep postaje <strong>staza za trke</strong>.</p><p>Kada se igra završi, sve se ponovo sklopi u kompaktan kamion-garažu.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#4a2c2a",
+        "highlight_color": "#f9d5d0",
+        "button_color": "#d65c5b",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "gif_track": {
+      "type": "cro-media-with-text",
+      "name": "GIF — autići niz stazu",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/dino_gif_staza.webp",
+        "image_url": "",
+        "image_alt": "Autići se spuštaju niz dino stazu",
+        "image_width": 253,
+        "image_height": 317,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "4/5",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Trka niz dino stazu",
+        "highlight_words": "Trka",
+        "text": "<p>Spusti autić na vrh — i <strong>juri niz stazu</strong>! Deca organizuju trke, prave takmičenja i smišljaju svoje igre.</p><p>Igra koja razvija <strong>koordinaciju oko-ruka, maštu i logiku</strong>.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#4a2c2a",
+        "highlight_color": "#f9d5d0",
+        "button_color": "#d65c5b",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_garage": {
+      "type": "cro-media-with-text",
+      "name": "Slika — garaža i nošenje",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/dino_04_garaza.jpg",
+        "image_url": "",
+        "image_alt": "Dino kamion sa ručkom i garažom za autiće",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "right",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Garaža za autiće — ponesite je svuda",
+        "highlight_words": "ponesite je svuda",
+        "text": "<p>U stomaku dinosaurusa je <strong>garaža za 6 autića</strong>, pa igračke više nisu razbacane po kući.</p><p>Zahvaljujući <strong>ručki za nošenje</strong> dino kamion ide sa vama kod bake, na put ili u vrtić.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#4a2c2a",
+        "highlight_color": "#f9d5d0",
+        "button_color": "#d65c5b",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "stats": {
+      "type": "cro-stats",
+      "blocks": {
+        "s1": {
+          "type": "stat",
+          "settings": {
+            "percent": 94,
+            "text": "kaže da se <strong>dete igra satima bez telefona</strong>"
+          }
+        },
+        "s2": {
+          "type": "stat",
+          "settings": {
+            "percent": 92,
+            "text": "ističe da je <strong>„jedenje“ autića deci omiljeno</strong>"
+          }
+        },
+        "s3": {
+          "type": "stat",
+          "settings": {
+            "percent": 90,
+            "text": "kaže da su <strong>autići i kamion čvrsti i izdržljivi</strong>"
+          }
+        },
+        "s4": {
+          "type": "stat",
+          "settings": {
+            "percent": 88,
+            "text": "primećuje da su <strong>igračke sada uvek na jednom mestu</strong>"
+          }
+        },
+        "s5": {
+          "type": "stat",
+          "settings": {
+            "percent": 95,
+            "text": "bi ga <strong>ponovo kupilo kao poklon</strong>"
+          }
+        }
+      },
+      "block_order": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "name": "Statistika",
+      "settings": {
+        "heading": "Šta kažu roditelji koji su ga kupili",
+        "accent_color": "#4a2c2a",
+        "row_background": "#fdefec",
+        "track_color": "#f0cfc9",
+        "background_color": "#ffffff",
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "image_gift": {
+      "type": "cro-media-with-text",
+      "name": "Slika — poklon",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/dino_05_poklon.jpg",
+        "image_url": "",
+        "image_alt": "Mama i dete se igraju dino kamionom",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Poklon od kog se neće odvajati",
+        "highlight_words": "neće odvajati",
+        "text": "<p>Za male ljubitelje <strong>dinosaurusa i autića</strong> — savršen poklon za rođendan ili <strong>Novu godinu</strong>.</p><p>Dolazi <strong>sklopljen i spreman za igru</strong>, od čvrste plastike otporne na udarce sa zaobljenim ivicama.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#4a2c2a",
+        "highlight_color": "#f9d5d0",
+        "button_color": "#d65c5b",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_offer": {
+      "type": "cro-media-with-text",
+      "name": "Slika — akcija",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/dino_06_ponuda.jpg",
+        "image_url": "",
+        "image_alt": "Dino kamion + 6 metalnih autića — akcija -40%, 2.490 RSD",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "right",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Sada 40% jeftinije",
+        "highlight_words": "40% jeftinije",
+        "text": "<p>Dino kamion sa 6 metalnih autića sada je po akcijskoj ceni od <strong>2.490 RSD umesto 4.190 RSD</strong>.</p><p>Plaćate tek kada vam paket stigne — <strong>pouzećem</strong>, bez kartice i avansa.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#4a2c2a",
+        "highlight_color": "#f9d5d0",
+        "button_color": "#d65c5b",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "big_image": {
+      "type": "cro-media-with-text",
+      "name": "Velika slika — dimenzije",
+      "settings": {
+        "video_url": "",
+        "image_url": "",
+        "image_alt": "Dimenzije dino kamiona i autića",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "auto",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "",
+        "highlight_words": "",
+        "text": "",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#4a2c2a",
+        "highlight_color": "#f9d5d0",
+        "button_color": "#d65c5b",
+        "padding_top": 8,
+        "padding_bottom": 8,
+        "image": "shopify://shop_images/dino_07_dimenzije.jpg"
+      }
+    },
+    "spec": {
+      "type": "cro-spec-table",
+      "blocks": {
+        "r1": {
+          "type": "row",
+          "settings": {
+            "name": "Tip",
+            "value": "Dino kamion 3 u 1 — kamion, garaža i staza"
+          }
+        },
+        "r2": {
+          "type": "row",
+          "settings": {
+            "name": "Materijal",
+            "value": "Čvrsta plastika otporna na udarce, metalni autići"
+          }
+        },
+        "r3": {
+          "type": "row",
+          "settings": {
+            "name": "Kamion (sklopljen)",
+            "value": "33 × 11 × 12,5 cm"
+          }
+        },
+        "r4": {
+          "type": "row",
+          "settings": {
+            "name": "Dino staza (rasklopljena)",
+            "value": "50 × 10 × 27 cm"
+          }
+        },
+        "r5": {
+          "type": "row",
+          "settings": {
+            "name": "Autići",
+            "value": "6 kom, 6,7 × 2,6 × 1,7 cm"
+          }
+        },
+        "r6": {
+          "type": "row",
+          "settings": {
+            "name": "Pogon",
+            "value": "Na guranje — bez baterija"
+          }
+        },
+        "r7": {
+          "type": "row",
+          "settings": {
+            "name": "Funkcije",
+            "value": "Jede autiće, staza za spuštanje, garaža"
+          }
+        },
+        "r8": {
+          "type": "row",
+          "settings": {
+            "name": "Nošenje",
+            "value": "Ugrađena ručka"
+          }
+        },
+        "r9": {
+          "type": "row",
+          "settings": {
+            "name": "Sadržaj paketa",
+            "value": "Dino kamion, 6 metalnih autića"
+          }
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7",
+        "r8",
+        "r9"
+      ],
+      "name": "Specifikacija",
+      "settings": {
+        "heading": "Specifikacija",
+        "heading_alignment": "left",
+        "disclaimer": "Moguća su manja odstupanja u nijansama boja između stvarnog proizvoda i prikaza na slikama.*",
+        "accent_color": "#4a2c2a",
+        "name_background": "#fdefec",
+        "border_color": "#f0cfc9",
+        "background_color": "#ffffff",
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "declaration": {
+      "type": "cro-declaration",
+      "blocks": {
+        "d1": {
+          "type": "row",
+          "settings": {
+            "label": "Naziv artikla:",
+            "value": "Dino kamion 3 u 1 sa metalnim autićima"
+          }
+        },
+        "d2": {
+          "type": "row",
+          "settings": {
+            "label": "Zemlja porekla:",
+            "value": "Kina"
+          }
+        },
+        "d3": {
+          "type": "row",
+          "settings": {
+            "label": "Uvoznik:",
+            "value": "BINGE DOO"
+          }
+        },
+        "d4": {
+          "type": "row",
+          "settings": {
+            "label": "Proizvođač:",
+            "value": "Kina"
+          }
+        }
+      },
+      "block_order": [
+        "d1",
+        "d2",
+        "d3",
+        "d4"
+      ],
+      "name": "Deklaracija",
+      "settings": {
+        "heading": "Deklaracija proizvoda",
+        "background_color": "#ffffff",
+        "padding_top": 30,
+        "padding_bottom": 40
+      }
+    },
+    "wave": {
+      "type": "cro-wave-divider",
+      "name": "Razdelnik",
+      "settings": {
+        "wave_color": "#fdefec",
+        "background_color": "#ffffff",
+        "height": 60,
+        "flip": false
+      }
+    },
+    "reviews": {
+      "type": "cro-social-reviews",
+      "blocks": {
+        "c1": {
+          "type": "review",
+          "settings": {
+            "avatar_url": "",
+            "name": "Ivana R.",
+            "time": "pre 3 sata",
+            "text": "Sin ga ne ispušta iz ruku, najviše voli kad dino pojede autić. Konačno nešto što ga drži dalje od telefona!",
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1080,
+            "reactions": "❤️😍 104"
+          }
+        },
+        "c2": {
+          "type": "review",
+          "settings": {
+            "avatar_url": "",
+            "name": "Nikola S.",
+            "time": "",
+            "text": "Kupio sam za rođendan, deca su se smenjivala na stazi celo popodne. Autići su metalni i čvrsti.",
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1080,
+            "reactions": "👍❤️ 71"
+          }
+        },
+        "c3": {
+          "type": "review",
+          "settings": {
+            "avatar_url": "",
+            "name": "Milica J.",
+            "time": "",
+            "text": "Stiglo za dva dana, platila kuriru. Sviđa mi se što se svi autići pospreme unutra.",
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1080,
+            "reactions": "👍❤️ 58"
+          }
+        }
+      },
+      "block_order": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "disabled": true,
+      "name": "Komentari kupaca",
+      "settings": {
+        "badge": "NAJNOVIJI UTISCI",
+        "heading": "Roditelji kažu: igra satima",
+        "highlight_words": "igra satima",
+        "columns": 3,
+        "autoplay": false,
+        "autoplay_speed": 6,
+        "accent_color": "#4a2c2a",
+        "highlight_color": "#f9d5d0",
+        "background_color": "#fdefec",
+        "padding_top": 30,
+        "padding_bottom": 30
+      }
+    },
+    "faq": {
+      "type": "cro-faq",
+      "blocks": {
+        "q1": {
+          "type": "question",
+          "settings": {
+            "question": "Za koji uzrast je igračka?",
+            "answer": "<p>Preporučujemo je za decu od <strong>3 godine naviše</strong>, jer set sadrži male metalne autiće.</p>",
+            "open_by_default": false
+          }
+        },
+        "q2": {
+          "type": "question",
+          "settings": {
+            "question": "Da li su potrebne baterije?",
+            "answer": "<p>Ne. Dino kamion radi <strong>na guranje</strong> — usta se otvaraju mehanički dok dete gura kamion.</p>",
+            "open_by_default": false
+          }
+        },
+        "q3": {
+          "type": "question",
+          "settings": {
+            "question": "Koliko autića dobijam?",
+            "answer": "<p>U setu je <strong>6 metalnih autića</strong>. Garaža u kamionu služi za njihovo čuvanje.</p>",
+            "open_by_default": false
+          }
+        },
+        "q4": {
+          "type": "question",
+          "settings": {
+            "question": "Koje su dimenzije?",
+            "answer": "<p>Sklopljen kamion je <strong>33 × 11 × 12,5 cm</strong>, a rasklopljen u dino stazu <strong>50 × 10 × 27 cm</strong>.</p>",
+            "open_by_default": false
+          }
+        },
+        "q5": {
+          "type": "question",
+          "settings": {
+            "question": "Da li dolazi sklopljen?",
+            "answer": "<p>Da, dolazi <strong>sklopljen i spreman za igru</strong> odmah po otvaranju paketa.</p>",
+            "open_by_default": false
+          }
+        },
+        "q6": {
+          "type": "question",
+          "settings": {
+            "question": "Mogu li da platim pouzećem?",
+            "answer": "<p>Da. Paket plaćate kuriru pri preuzimanju — bez kartice i bez avansa. Porudžbine primljene do 14h šaljemo istog dana, isporuka je za <strong>1–2 radna dana</strong>.</p>",
+            "open_by_default": false
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "name": "Česta pitanja",
+      "settings": {
+        "heading": "Često postavljana pitanja",
+        "highlight_words": "",
+        "default_icon_url": "",
+        "max_width": 900,
+        "accent_color": "#4a2c2a",
+        "highlight_color": "#f9d5d0",
+        "background_color": "#ffffff",
+        "padding_top": 28,
+        "padding_bottom": 16
+      }
+    },
+    "testimonials": {
+      "type": "cro-testimonial-slider",
+      "blocks": {
+        "t1": {
+          "type": "slide",
+          "settings": {
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1350,
+            "alt": "Utisak kupca 1"
+          }
+        },
+        "t2": {
+          "type": "slide",
+          "settings": {
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1350,
+            "alt": "Utisak kupca 2"
+          }
+        },
+        "t3": {
+          "type": "slide",
+          "settings": {
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1350,
+            "alt": "Utisak kupca 3"
+          }
+        },
+        "t4": {
+          "type": "slide",
+          "settings": {
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1350,
+            "alt": "Utisak kupca 4"
+          }
+        },
+        "t5": {
+          "type": "slide",
+          "settings": {
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1350,
+            "alt": "Utisak kupca 5"
+          }
+        }
+      },
+      "block_order": [
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "t5"
+      ],
+      "disabled": true,
+      "name": "Utisci (slajder)",
+      "settings": {
+        "heading": "Šta drugi kažu o nama?",
+        "highlight_words": "",
+        "columns": 3,
+        "gap": 28,
+        "autoplay": true,
+        "autoplay_speed": 7,
+        "accent_color": "#4a2c2a",
+        "highlight_color": "#f9d5d0",
+        "background_color": "#ffffff",
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "stories": {
+      "type": "cro-insta-stories",
+      "blocks": {
+        "st1": {
+          "type": "story",
+          "settings": {
+            "avatar_url": "",
+            "name": "kupac_1",
+            "image_url": "",
+            "video_url": "",
+            "link": "",
+            "link_label": "Pogledaj proizvod"
+          }
+        },
+        "st2": {
+          "type": "story",
+          "settings": {
+            "avatar_url": "",
+            "name": "kupac_2",
+            "image_url": "",
+            "video_url": "",
+            "link": "",
+            "link_label": "Pogledaj proizvod"
+          }
+        },
+        "st3": {
+          "type": "story",
+          "settings": {
+            "avatar_url": "",
+            "name": "kupac_3",
+            "image_url": "",
+            "video_url": "",
+            "link": "",
+            "link_label": "Pogledaj proizvod"
+          }
+        },
+        "st4": {
+          "type": "story",
+          "settings": {
+            "avatar_url": "",
+            "name": "kupac_4",
+            "image_url": "",
+            "video_url": "",
+            "link": "",
+            "link_label": "Pogledaj proizvod"
+          }
+        }
+      },
+      "block_order": [
+        "st1",
+        "st2",
+        "st3",
+        "st4"
+      ],
+      "disabled": true,
+      "name": "Priče kupaca",
+      "settings": {
+        "heading": "Drugi pričaju o nama",
+        "highlight_words": "",
+        "subheading": "<p>Gradimo zajednicu zadovoljnih kupaca — pridruži se.</p>",
+        "duration": 5,
+        "accent_color": "#4a2c2a",
+        "highlight_color": "#f9d5d0",
+        "background_color": "#ffffff",
+        "padding_top": 12,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_problem",
+    "icons",
+    "gif_eat",
+    "image_steps",
+    "ticker",
+    "image_transform",
+    "gif_track",
+    "image_garage",
+    "stats",
+    "image_gift",
+    "image_offer",
+    "big_image",
+    "spec",
+    "declaration",
+    "wave",
+    "reviews",
+    "faq",
+    "testimonials",
+    "stories"
+  ]
+}
