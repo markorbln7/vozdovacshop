@@ -79,7 +79,7 @@
             "adding_label": "Dodajem…",
             "added_label": "Dodato u korpu",
             "cart_label": "Idi na korpu",
-            "button_color": "#21a04a",
+            "button_color": "#d65c5b",
             "button_text_color": "#ffffff",
             "note": "🔒 Plaćanje pouzećem — platite tek kada paket stigne"
           }
@@ -121,10 +121,10 @@
         "enable_zoom": true,
         "show_discount_badge": false,
         "sticky_info": false,
-        "accent_color": "#13213d",
+        "accent_color": "#4a2c2a",
         "enable_sticky_atc": true,
         "sticky_button_label": "NARUČI JASTUK -40%",
-        "sticky_button_color": "#21a04a",
+        "sticky_button_color": "#d65c5b",
         "padding_top": 0,
         "padding_bottom": 24
       }
@@ -134,7 +134,7 @@
       "name": "Slika — beba se budi",
       "settings": {
         "video_url": "",
-        "image": "shopify://shop_images/01_hook_krevetac.jpg",
+        "image": "shopify://shop_images/01_hook_krevetac_1.jpg",
         "image_url": "",
         "image_alt": "Beba spava zagrljena uz pametni jastuk zeku",
         "image_width": 1080,
@@ -152,9 +152,9 @@
         "button_label": "",
         "button_link": "",
         "background_color": "#ffffff",
-        "accent_color": "#13213d",
-        "highlight_color": "#dbe8fb",
-        "button_color": "#21a04a",
+        "accent_color": "#4a2c2a",
+        "highlight_color": "#f9d5d0",
+        "button_color": "#d65c5b",
         "padding_top": 20,
         "padding_bottom": 20
       }
@@ -226,8 +226,8 @@
         "columns": "3",
         "icon_size": 56,
         "background_color": "#ffffff",
-        "accent_color": "#13213d",
-        "highlight_color": "#dbe8fb",
+        "accent_color": "#4a2c2a",
+        "highlight_color": "#f9d5d0",
         "padding_top": 20,
         "padding_bottom": 20
       }
@@ -237,7 +237,7 @@
       "name": "Slika — tapkanje na daljinski",
       "settings": {
         "video_url": "",
-        "image": "shopify://shop_images/02_daljinski.jpg",
+        "image": "shopify://shop_images/02_daljinski_1.jpg",
         "image_url": "",
         "image_alt": "Pametni jastuk zeka sa daljinskim upravljačem",
         "image_width": 1080,
@@ -255,9 +255,9 @@
         "button_label": "",
         "button_link": "",
         "background_color": "#ffffff",
-        "accent_color": "#13213d",
-        "highlight_color": "#dbe8fb",
-        "button_color": "#21a04a",
+        "accent_color": "#4a2c2a",
+        "highlight_color": "#f9d5d0",
+        "button_color": "#d65c5b",
         "padding_top": 20,
         "padding_bottom": 20
       }
@@ -318,7 +318,7 @@
       ],
       "name": "Traka — prednosti",
       "settings": {
-        "background_color": "#13213d",
+        "background_color": "#d65c5b",
         "text_color": "#ffffff",
         "outer_background": "#ffffff",
         "speed": 50,
@@ -334,7 +334,7 @@
       "name": "Slika — zeka ili žirafa",
       "settings": {
         "video_url": "",
-        "image": "shopify://shop_images/03_zeka_zirafa.jpg",
+        "image": "shopify://shop_images/03_zeka_zirafa_1.jpg",
         "image_url": "",
         "image_alt": "Pametni jastuk za bebe — zeka i žirafa",
         "image_width": 1080,
@@ -352,9 +352,9 @@
         "button_label": "",
         "button_link": "",
         "background_color": "#ffffff",
-        "accent_color": "#13213d",
-        "highlight_color": "#dbe8fb",
-        "button_color": "#21a04a",
+        "accent_color": "#4a2c2a",
+        "highlight_color": "#f9d5d0",
+        "button_color": "#d65c5b",
         "padding_top": 20,
         "padding_bottom": 20
       }
@@ -364,7 +364,7 @@
       "name": "Slika — drugar koji grli",
       "settings": {
         "video_url": "",
-        "image": "shopify://shop_images/05_cetiri_drugara.jpg",
+        "image": "shopify://shop_images/05_cetiri_drugara_1.jpg",
         "image_url": "",
         "image_alt": "Plišani drugari sa dugim rukama u više boja",
         "image_width": 1080,
@@ -382,9 +382,9 @@
         "button_label": "",
         "button_link": "",
         "background_color": "#ffffff",
-        "accent_color": "#13213d",
-        "highlight_color": "#dbe8fb",
-        "button_color": "#21a04a",
+        "accent_color": "#4a2c2a",
+        "highlight_color": "#f9d5d0",
+        "button_color": "#d65c5b",
         "padding_top": 20,
         "padding_bottom": 20
       }
@@ -438,9 +438,9 @@
       "name": "Statistika",
       "settings": {
         "heading": "Šta kažu roditelji koji ga koriste",
-        "accent_color": "#13213d",
-        "row_background": "#eef1f6",
-        "track_color": "#d5dbe6",
+        "accent_color": "#4a2c2a",
+        "row_background": "#fdefec",
+        "track_color": "#f0cfc9",
         "background_color": "#ffffff",
         "padding_top": 24,
         "padding_bottom": 24
@@ -451,7 +451,7 @@
       "name": "Slika — akcija",
       "settings": {
         "video_url": "",
-        "image": "shopify://shop_images/04_ponuda.jpg",
+        "image": "shopify://shop_images/04_ponuda_1.jpg",
         "image_url": "",
         "image_alt": "Pametni jastuk za bebe — akcija -40%, 2.690 RSD",
         "image_width": 1080,
@@ -469,9 +469,9 @@
         "button_label": "",
         "button_link": "",
         "background_color": "#ffffff",
-        "accent_color": "#13213d",
-        "highlight_color": "#dbe8fb",
-        "button_color": "#21a04a",
+        "accent_color": "#4a2c2a",
+        "highlight_color": "#f9d5d0",
+        "button_color": "#d65c5b",
         "padding_top": 20,
         "padding_bottom": 20
       }
@@ -498,12 +498,12 @@
         "button_label": "",
         "button_link": "",
         "background_color": "#ffffff",
-        "accent_color": "#13213d",
-        "highlight_color": "#dbe8fb",
-        "button_color": "#21a04a",
+        "accent_color": "#4a2c2a",
+        "highlight_color": "#f9d5d0",
+        "button_color": "#d65c5b",
         "padding_top": 8,
         "padding_bottom": 8,
-        "image": "shopify://shop_images/06_ponuda_cetiri.jpg"
+        "image": "shopify://shop_images/06_ponuda_cetiri_1.jpg"
       }
     },
     "spec": {
@@ -589,9 +589,9 @@
         "heading": "Specifikacija",
         "heading_alignment": "left",
         "disclaimer": "Moguća su manja odstupanja u nijansama boja između stvarnog proizvoda i prikaza na slikama.*",
-        "accent_color": "#13213d",
-        "name_background": "#eef1f6",
-        "border_color": "#d5dbe6",
+        "accent_color": "#4a2c2a",
+        "name_background": "#fdefec",
+        "border_color": "#f0cfc9",
         "background_color": "#ffffff",
         "padding_top": 24,
         "padding_bottom": 24
@@ -647,7 +647,7 @@
       "type": "cro-wave-divider",
       "name": "Razdelnik",
       "settings": {
-        "wave_color": "#eef1f6",
+        "wave_color": "#fdefec",
         "background_color": "#ffffff",
         "height": 60,
         "flip": false
@@ -710,9 +710,9 @@
         "columns": 3,
         "autoplay": false,
         "autoplay_speed": 6,
-        "accent_color": "#13213d",
-        "highlight_color": "#dbe8fb",
-        "background_color": "#eef1f6",
+        "accent_color": "#4a2c2a",
+        "highlight_color": "#f9d5d0",
+        "background_color": "#fdefec",
         "padding_top": 30,
         "padding_bottom": 30
       }
@@ -783,8 +783,8 @@
         "highlight_words": "",
         "default_icon_url": "",
         "max_width": 900,
-        "accent_color": "#13213d",
-        "highlight_color": "#dbe8fb",
+        "accent_color": "#4a2c2a",
+        "highlight_color": "#f9d5d0",
         "background_color": "#ffffff",
         "padding_top": 28,
         "padding_bottom": 16
@@ -855,8 +855,8 @@
         "gap": 28,
         "autoplay": true,
         "autoplay_speed": 7,
-        "accent_color": "#13213d",
-        "highlight_color": "#dbe8fb",
+        "accent_color": "#4a2c2a",
+        "highlight_color": "#f9d5d0",
         "background_color": "#ffffff",
         "padding_top": 28,
         "padding_bottom": 28
@@ -923,8 +923,8 @@
         "highlight_words": "",
         "subheading": "<p>Gradimo zajednicu zadovoljnih kupaca — pridruži se.</p>",
         "duration": 5,
-        "accent_color": "#13213d",
-        "highlight_color": "#dbe8fb",
+        "accent_color": "#4a2c2a",
+        "highlight_color": "#f9d5d0",
         "background_color": "#ffffff",
         "padding_top": 12,
         "padding_bottom": 36
