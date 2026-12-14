@@ -419,48 +419,6 @@
         "padding_bottom": 20
       }
     },
-    "stats": {
-      "type": "cro-stats",
-      "disabled": true,
-      "blocks": {
-        "s1": {
-          "type": "stat",
-          "settings": {
-            "percent": 0,
-            "text": "kaže da <strong>dete provodi manje vremena na telefonu</strong>"
-          }
-        },
-        "s2": {
-          "type": "stat",
-          "settings": {
-            "percent": 0,
-            "text": "ističe da <strong>dete brzo savlada daljinski</strong>"
-          }
-        },
-        "s3": {
-          "type": "stat",
-          "settings": {
-            "percent": 0,
-            "text": "se <strong>igra zajedno sa detetom</strong>"
-          }
-        }
-      },
-      "block_order": [
-        "s1",
-        "s2",
-        "s3"
-      ],
-      "name": "Statistika",
-      "settings": {
-        "heading": "Šta kažu roditelji",
-        "accent_color": "#1f5f2e",
-        "row_background": "#eef7e8",
-        "track_color": "#cfe8c2",
-        "background_color": "#ffffff",
-        "padding_top": 24,
-        "padding_bottom": 24
-      }
-    },
     "image_parts": {
       "type": "cro-media-with-text",
       "name": "Slika — delovi",
@@ -839,7 +797,6 @@
     "ticker",
     "image_games",
     "image_gift",
-    "stats",
     "image_parts",
     "image_box",
     "image_set",
