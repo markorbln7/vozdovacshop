@@ -1,0 +1,853 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "cro-product-main",
+      "blocks": {
+        "stars": {
+          "type": "stars",
+          "disabled": true,
+          "settings": {
+            "rating": 4.8,
+            "star_color": "#00b67a",
+            "label": "ocene kupaca"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "usps": {
+          "type": "usp_list",
+          "settings": {
+            "item_1": "🐍 Zmija na daljinski koja jede kockice i raste",
+            "item_2": "🧲 Magnet sam uvuče kockicu — rep je sve duži",
+            "item_3": "🔊 Svetla i zvuci uz svaki zalogaj",
+            "item_4": "🔋 Puni se preko USB kabla — kabl stiže u kompletu"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_saving": true,
+            "note": "Specijalna akcija — 40% popusta, uštedite 1.900 RSD"
+          }
+        },
+        "trust": {
+          "type": "trust_badges",
+          "settings": {
+            "image_url_1": "",
+            "emoji_1": "🎁",
+            "title_1": "Hit poklon",
+            "text_1": "Stiže u kutiji, spremna za poklon",
+            "image_url_2": "",
+            "emoji_2": "📸",
+            "title_2": "100% kao na slici",
+            "text_2": "Bez iznenađenja i skrivenih mana",
+            "image_url_3": "",
+            "emoji_3": "🚚",
+            "title_3": "Ekspresna dostava",
+            "text_3": "Na vašoj adresi za 1–2 dana"
+          }
+        },
+        "stock": {
+          "type": "stock",
+          "settings": {
+            "text": "🔴 Požurite! Po akcijskoj ceni ostalo je još samo",
+            "count": "8 komada",
+            "show_bar": true,
+            "percent": 20
+          }
+        },
+        "buy": {
+          "type": "buy",
+          "settings": {
+            "action": "cart",
+            "show_quantity": true,
+            "pulse": true,
+            "button_label": "NARUČI ZMIJU -40%",
+            "sold_out_label": "Rasprodato",
+            "unavailable_label": "Nedostupno",
+            "adding_label": "Dodajem…",
+            "added_label": "Dodato u korpu",
+            "cart_label": "Idi na korpu",
+            "button_color": "#f28c1a",
+            "button_text_color": "#ffffff",
+            "note": "🔒 Plaćanje pouzećem — platite tek kada paket stigne"
+          }
+        },
+        "countdown": {
+          "type": "countdown",
+          "settings": {
+            "title": "AKCIJA -40% SE USKORO ZAVRŠAVA!",
+            "subtitle": "Cena od 2.890 RSD važi dok traju zalihe",
+            "deadline": "",
+            "rolling_hours": 48
+          }
+        },
+        "description": {
+          "type": "description",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "stars",
+        "title",
+        "usps",
+        "price",
+        "trust",
+        "stock",
+        "buy",
+        "countdown",
+        "description"
+      ],
+      "name": "Proizvod",
+      "settings": {
+        "product": "",
+        "media_position": "left",
+        "media_fit": "contain",
+        "show_thumbnails": true,
+        "thumbnails_per_row": 5,
+        "media_radius": 0,
+        "enable_zoom": true,
+        "show_discount_badge": false,
+        "sticky_info": false,
+        "accent_color": "#1f5f2e",
+        "enable_sticky_atc": true,
+        "sticky_button_label": "NARUČI ZMIJU -40%",
+        "sticky_button_color": "#f28c1a",
+        "padding_top": 0,
+        "padding_bottom": 24
+      }
+    },
+    "image_hook": {
+      "type": "cro-media-with-text",
+      "name": "Slika — umesto telefona",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/01_hook.jpg",
+        "image_url": "",
+        "image_alt": "Dečak upravlja zmijom na daljinski",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Igračka koja pobeđuje telefon",
+        "highlight_words": "pobeđuje telefon",
+        "text": "<p>Sećate se igrice Zmija? Sada je stvarna — i vozi se po podu vaše dnevne sobe.</p><p>Dete daljinskim <strong>vozi glavu zmije</strong>, skuplja kockice i gleda kako <strong>rep raste sa svakim zalogajem</strong>. Igra koja traje satima, bez ekrana.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1f5f2e",
+        "highlight_color": "#d9f0c9",
+        "button_color": "#f28c1a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "icons": {
+      "type": "cro-icons-with-content",
+      "blocks": {
+        "i1": {
+          "type": "item",
+          "settings": {
+            "emoji": "🎮",
+            "title": "Daljinski upravljač",
+            "text": "<p>Napred, nazad i skretanje — lako za male ruke.</p>"
+          }
+        },
+        "i2": {
+          "type": "item",
+          "settings": {
+            "emoji": "🧲",
+            "title": "Magnetne kockice",
+            "text": "<p>Magnet sam uvuče kockicu u usta i zakači je na rep.</p>"
+          }
+        },
+        "i3": {
+          "type": "item",
+          "settings": {
+            "emoji": "🐍",
+            "title": "Rep raste",
+            "text": "<p>Što više pojede, duži joj je rep — do 8 kockica.</p>"
+          }
+        },
+        "i4": {
+          "type": "item",
+          "settings": {
+            "emoji": "🔊",
+            "title": "Svetla i zvuci",
+            "text": "<p>Svaki zalogaj prate zabavni efekti.</p>"
+          }
+        },
+        "i5": {
+          "type": "item",
+          "settings": {
+            "emoji": "🧠",
+            "title": "Uči kroz igru",
+            "text": "<p>Razvija koordinaciju oko-ruka i planiranje putanje.</p>"
+          }
+        },
+        "i6": {
+          "type": "item",
+          "settings": {
+            "emoji": "🔋",
+            "title": "USB punjenje",
+            "text": "<p>Bez kupovine baterija — kabl stiže u kompletu.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "i1",
+        "i2",
+        "i3",
+        "i4",
+        "i5",
+        "i6"
+      ],
+      "name": "Ikone — prednosti",
+      "settings": {
+        "heading": "Zašto je deca obožavaju",
+        "heading_alignment": "center",
+        "columns": "3",
+        "icon_size": 56,
+        "background_color": "#ffffff",
+        "accent_color": "#1f5f2e",
+        "highlight_color": "#d9f0c9",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "video": {
+      "type": "cro-media-with-text",
+      "name": "Video — zmija u akciji",
+      "settings": {
+        "video_url": "",
+        "video": "shopify://files/videos/zmija.mp4",
+        "image_url": "",
+        "image_alt": "Zmija na daljinski jede kockice",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "auto",
+        "media_position": "right",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Pogledajte je u akciji",
+        "highlight_words": "u akciji",
+        "text": "<p>Dovezete zmiju do kockice, <strong>magnet je sam uvuče</strong>, a kockica se zakači na rep uz svetla i zvuke.</p><p>Deca se takmiče ko će brže pokupiti sve kockice — a roditelji se po pravilu priključe posle pet minuta.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1f5f2e",
+        "highlight_color": "#d9f0c9",
+        "button_color": "#f28c1a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_how": {
+      "type": "cro-media-with-text",
+      "name": "Slika — kako se igra",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/03_kako_radi.jpg",
+        "image_url": "",
+        "image_alt": "Kako se igra: usmeri, uhvati, rep raste",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Kako se igra? Tri koraka",
+        "highlight_words": "Tri koraka",
+        "text": "<p><strong>1. Usmeri</strong> — daljinskim dovezite zmiju do kockice.</p><p><strong>2. Uhvati</strong> — magnet sam uvuče kockicu u usta.</p><p><strong>3. Rep raste</strong> — kockica se zakači, a rep je sve duži.</p><p>Bez komplikovanih spojeva — savršeno i za decu koja tek uče da upravljaju.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1f5f2e",
+        "highlight_color": "#d9f0c9",
+        "button_color": "#f28c1a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "ticker": {
+      "type": "cro-ticker",
+      "blocks": {
+        "t1": {
+          "type": "item",
+          "settings": {
+            "text": "Zmija na daljinski",
+            "icon": ""
+          }
+        },
+        "t2": {
+          "type": "item",
+          "settings": {
+            "text": "8 magnetnih kockica",
+            "icon": ""
+          }
+        },
+        "t3": {
+          "type": "item",
+          "settings": {
+            "text": "Svetla i zvuci",
+            "icon": ""
+          }
+        },
+        "t4": {
+          "type": "item",
+          "settings": {
+            "text": "USB punjenje",
+            "icon": ""
+          }
+        },
+        "t5": {
+          "type": "item",
+          "settings": {
+            "text": "Igra bez ekrana",
+            "icon": ""
+          }
+        },
+        "t6": {
+          "type": "item",
+          "settings": {
+            "text": "Plaćanje pouzećem",
+            "icon": ""
+          }
+        }
+      },
+      "block_order": [
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "t5",
+        "t6"
+      ],
+      "name": "Traka — prednosti",
+      "settings": {
+        "background_color": "#23803a",
+        "text_color": "#ffffff",
+        "outer_background": "#ffffff",
+        "speed": 50,
+        "direction": "left",
+        "bar_padding": 16,
+        "aria_label": "Prednosti proizvoda",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_games": {
+      "type": "cro-media-with-text",
+      "name": "Slika — igre",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/04_igre.jpg",
+        "image_url": "",
+        "image_alt": "Tri igre sa zmijom: trka, poligon i precizna vožnja",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "right",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Jedna zmija, bezbroj igara",
+        "highlight_words": "bezbroj igara",
+        "text": "<p><strong>Trka</strong> — ko će brže pokupiti svih 8 kockica?</p><p><strong>Poligon sa preprekama</strong> — napravite stazu od stvari iz kuće.</p><p><strong>Precizna vožnja</strong> — vozite samo unutar zadatog prostora.</p><p>Uz igru dete razvija <strong>koordinaciju oko-ruka</strong> i uči da planira putanju.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1f5f2e",
+        "highlight_color": "#d9f0c9",
+        "button_color": "#f28c1a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_gift": {
+      "type": "cro-media-with-text",
+      "name": "Slika — hit poklon",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/02_poklon.jpg",
+        "image_url": "",
+        "image_alt": "Dečak se igra zmijom na daljinski pored kutije",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Hit poklon ove zime",
+        "highlight_words": "Hit poklon",
+        "text": "<p>Stiže u <strong>lepoj kutiji, spremna za poklon</strong> — idealna za rođendan, Novu godinu ili kao nagrada za đaka.</p><p>Namenjena je deci <strong>od 6 godina</strong>, a zabavlja celu porodicu: roditelji i deca se takmiče zajedno.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1f5f2e",
+        "highlight_color": "#d9f0c9",
+        "button_color": "#f28c1a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "stats": {
+      "type": "cro-stats",
+      "disabled": true,
+      "blocks": {
+        "s1": {
+          "type": "stat",
+          "settings": {
+            "percent": 0,
+            "text": "kaže da <strong>dete provodi manje vremena na telefonu</strong>"
+          }
+        },
+        "s2": {
+          "type": "stat",
+          "settings": {
+            "percent": 0,
+            "text": "ističe da <strong>dete brzo savlada daljinski</strong>"
+          }
+        },
+        "s3": {
+          "type": "stat",
+          "settings": {
+            "percent": 0,
+            "text": "se <strong>igra zajedno sa detetom</strong>"
+          }
+        }
+      },
+      "block_order": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "name": "Statistika",
+      "settings": {
+        "heading": "Šta kažu roditelji",
+        "accent_color": "#1f5f2e",
+        "row_background": "#eef7e8",
+        "track_color": "#cfe8c2",
+        "background_color": "#ffffff",
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "image_parts": {
+      "type": "cro-media-with-text",
+      "name": "Slika — delovi",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/05_delovi.jpg",
+        "image_url": "",
+        "image_alt": "Delovi zmije: glava, usta, magnetne kockice i daljinski",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "right",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Napravljena da izdrži dečju igru",
+        "highlight_words": "izdrži",
+        "text": "<p><strong>Čvrsto kućište</strong> glave štiti mehanizam, a <strong>površina kockica ne klizi</strong> iz ruku.</p><p>Usta hvataju i gutaju kockice, a spoj za rep ih drži na mestu. Daljinski ima jednostavnu dugmad za <strong>napred, nazad i skretanje</strong>.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1f5f2e",
+        "highlight_color": "#d9f0c9",
+        "button_color": "#f28c1a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_box": {
+      "type": "cro-media-with-text",
+      "name": "Slika — u kutiji",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/06_u_kutiji.jpg",
+        "image_url": "",
+        "image_alt": "Sadržaj kutije: zmija, daljinski, 8 kockica, USB kabl i nalepnice",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Sve što dobijate u kutiji",
+        "highlight_words": "u kutiji",
+        "text": "<p>Komplet od 12 delova — sve je spremno za igru čim otvorite kutiju:</p><p>✔ Glava zmije<br>✔ Daljinski upravljač<br>✔ 8 magnetnih kockica<br>✔ USB kabl za punjenje<br>✔ Nalepnice sa brojevima</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1f5f2e",
+        "highlight_color": "#d9f0c9",
+        "button_color": "#f28c1a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_set": {
+      "type": "cro-media-with-text",
+      "name": "Slika — akcija",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/07_set.jpg",
+        "image_url": "",
+        "image_alt": "Zmija na daljinski sa 8 magnetnih kockica — akcija -40%",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "right",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Rep raste sa svakim zalogajem",
+        "highlight_words": "svakim zalogajem",
+        "text": "<p>Zmija je sada po akcijskoj ceni od <strong>2.890 RSD umesto 4.790 RSD</strong>.</p><p>Plaćate tek kada vam paket stigne — <strong>pouzećem</strong>, bez kartice i avansa. Puni se preko USB kabla koji stiže u kompletu.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1f5f2e",
+        "highlight_color": "#d9f0c9",
+        "button_color": "#f28c1a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "big_image": {
+      "type": "cro-media-with-text",
+      "name": "Velika slika",
+      "settings": {
+        "video_url": "",
+        "image_url": "",
+        "image_alt": "Zmija na daljinski + 8 kockica — akcija -40%, 2.890 RSD",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "auto",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "",
+        "highlight_words": "",
+        "text": "",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1f5f2e",
+        "highlight_color": "#d9f0c9",
+        "button_color": "#f28c1a",
+        "padding_top": 8,
+        "padding_bottom": 8,
+        "image": "shopify://shop_images/08_ponuda.jpg"
+      }
+    },
+    "spec": {
+      "type": "cro-spec-table",
+      "blocks": {
+        "r1": {
+          "type": "row",
+          "settings": {
+            "name": "Tip",
+            "value": "Magnetna zmija na daljinski upravljač"
+          }
+        },
+        "r2": {
+          "type": "row",
+          "settings": {
+            "name": "Segmenti",
+            "value": "8 magnetnih kockica (zelene i krem)"
+          }
+        },
+        "r3": {
+          "type": "row",
+          "settings": {
+            "name": "Upravljanje",
+            "value": "Bežični daljinski — napred, nazad, skretanje"
+          }
+        },
+        "r4": {
+          "type": "row",
+          "settings": {
+            "name": "Efekti",
+            "value": "Svetla i zvuci"
+          }
+        },
+        "r5": {
+          "type": "row",
+          "settings": {
+            "name": "Napajanje",
+            "value": "Punjiva baterija, USB punjenje"
+          }
+        },
+        "r6": {
+          "type": "row",
+          "settings": {
+            "name": "Podloga",
+            "value": "Ravne, tvrde površine — parket, laminat, pločice, sto"
+          }
+        },
+        "r7": {
+          "type": "row",
+          "settings": {
+            "name": "Uzrast",
+            "value": "6+ godina"
+          }
+        },
+        "r8": {
+          "type": "row",
+          "settings": {
+            "name": "Sadržaj paketa",
+            "value": "Glava zmije, daljinski, 8 kockica, USB kabl, nalepnice"
+          }
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7",
+        "r8"
+      ],
+      "name": "Specifikacija",
+      "settings": {
+        "heading": "Specifikacija",
+        "heading_alignment": "left",
+        "disclaimer": "Moguća su manja odstupanja u nijansama boja između stvarnog proizvoda i prikaza na slikama.*",
+        "accent_color": "#1f5f2e",
+        "name_background": "#eef7e8",
+        "border_color": "#cfe8c2",
+        "background_color": "#ffffff",
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "declaration": {
+      "type": "cro-declaration",
+      "blocks": {
+        "d1": {
+          "type": "row",
+          "settings": {
+            "label": "Naziv artikla:",
+            "value": "Magnetna zmija na daljinski upravljač sa 8 segmenata"
+          }
+        },
+        "d2": {
+          "type": "row",
+          "settings": {
+            "label": "Zemlja porekla:",
+            "value": "Kina"
+          }
+        },
+        "d3": {
+          "type": "row",
+          "settings": {
+            "label": "Uvoznik:",
+            "value": "BINGE DOO"
+          }
+        },
+        "d4": {
+          "type": "row",
+          "settings": {
+            "label": "Proizvođač:",
+            "value": "Kina"
+          }
+        }
+      },
+      "block_order": [
+        "d1",
+        "d2",
+        "d3",
+        "d4"
+      ],
+      "name": "Deklaracija",
+      "settings": {
+        "heading": "Deklaracija proizvoda",
+        "background_color": "#ffffff",
+        "padding_top": 30,
+        "padding_bottom": 40
+      }
+    },
+    "wave": {
+      "type": "cro-wave-divider",
+      "name": "Razdelnik",
+      "settings": {
+        "wave_color": "#eef7e8",
+        "background_color": "#ffffff",
+        "height": 60,
+        "flip": false
+      }
+    },
+    "reviews": {
+      "type": "cro-social-reviews",
+      "blocks": {
+        "c1": {
+          "type": "review",
+          "settings": {
+            "avatar_url": "",
+            "name": "",
+            "time": "",
+            "text": "",
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1080,
+            "reactions": ""
+          }
+        }
+      },
+      "block_order": [
+        "c1"
+      ],
+      "disabled": true,
+      "name": "Komentari kupaca",
+      "settings": {
+        "badge": "NAJNOVIJI UTISCI",
+        "heading": "Roditelji kažu: konačno igra bez ekrana",
+        "highlight_words": "bez ekrana",
+        "columns": 3,
+        "autoplay": false,
+        "autoplay_speed": 6,
+        "accent_color": "#1f5f2e",
+        "highlight_color": "#d9f0c9",
+        "background_color": "#eef7e8",
+        "padding_top": 30,
+        "padding_bottom": 30
+      }
+    },
+    "faq": {
+      "type": "cro-faq",
+      "blocks": {
+        "q1": {
+          "type": "question",
+          "settings": {
+            "question": "Kako se igra?",
+            "answer": "<p>Daljinskim upravljate glavom zmije i dovozite je do kockice. <strong>Magnet sam uvuče kockicu</strong> u usta, ona se zakači na rep i zmija postaje sve duža.</p>",
+            "open_by_default": false
+          }
+        },
+        "q2": {
+          "type": "question",
+          "settings": {
+            "question": "Za koji uzrast je namenjena?",
+            "answer": "<p>Preporučeni uzrast je <strong>6+ godina</strong>. Komplet sadrži sitne delove i magnete, pa preporučujemo igru uz nadzor odrasle osobe.</p>",
+            "open_by_default": false
+          }
+        },
+        "q3": {
+          "type": "question",
+          "settings": {
+            "question": "Kako se puni?",
+            "answer": "<p>Zmija ima <strong>punjivu bateriju</strong> koja se puni preko USB kabla koji dobijate u kompletu.</p>",
+            "open_by_default": false
+          }
+        },
+        "q4": {
+          "type": "question",
+          "settings": {
+            "question": "Na kojim površinama radi?",
+            "answer": "<p>Najbolje na <strong>ravnim, tvrdim površinama</strong> — parket, laminat, pločice ili veliki sto. Na tepihu i neravnim podlogama kretanje može biti otežano.</p>",
+            "open_by_default": false
+          }
+        },
+        "q5": {
+          "type": "question",
+          "settings": {
+            "question": "Može li više dece da se igra?",
+            "answer": "<p>Komplet ima jednu zmiju i jedan daljinski, pa se deca smenjuju i takmiče ko će <strong>brže pokupiti svih 8 kockica</strong>.</p>",
+            "open_by_default": false
+          }
+        },
+        "q6": {
+          "type": "question",
+          "settings": {
+            "question": "Mogu li da platim pouzećem?",
+            "answer": "<p>Da. Paket plaćate kuriru pri preuzimanju — bez kartice i bez avansa. Porudžbine primljene do 14h šaljemo istog dana, isporuka je za <strong>1–2 radna dana</strong>.</p>",
+            "open_by_default": false
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "name": "Česta pitanja",
+      "settings": {
+        "heading": "Često postavljana pitanja",
+        "highlight_words": "",
+        "default_icon_url": "",
+        "max_width": 900,
+        "accent_color": "#1f5f2e",
+        "highlight_color": "#d9f0c9",
+        "background_color": "#ffffff",
+        "padding_top": 28,
+        "padding_bottom": 16
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_hook",
+    "icons",
+    "video",
+    "image_how",
+    "ticker",
+    "image_games",
+    "image_gift",
+    "stats",
+    "image_parts",
+    "image_box",
+    "image_set",
+    "big_image",
+    "spec",
+    "declaration",
+    "wave",
+    "reviews",
+    "faq"
+  ]
+}
