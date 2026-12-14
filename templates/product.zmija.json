@@ -74,7 +74,7 @@
             "show_quantity": true,
             "pulse": true,
             "button_label": "NARUČI ZMIJU -40%",
-            "sold_out_label": "Rasprodato",
+            "sold_out_label": "Rasprodatos",
             "unavailable_label": "Nedostupno",
             "adding_label": "Dodajem…",
             "added_label": "Dodato u korpu",
