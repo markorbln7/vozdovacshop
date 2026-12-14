@@ -1,0 +1,779 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "cro-product-main",
+      "blocks": {
+        "stars": {
+          "type": "stars",
+          "disabled": true,
+          "settings": {
+            "rating": 4.8,
+            "star_color": "#00b67a",
+            "label": "ocene kupaca"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "usps": {
+          "type": "usp_list",
+          "settings": {
+            "item_1": "🚛 Kamion se rasklopi u trkačku stazu — 2 u 1",
+            "item_2": "🏎️ 3 metalna autića stižu u kompletu",
+            "item_3": "🚀 Lansiranje autića pritiskom na dugme",
+            "item_4": "🅿️ Parking, rampa i staza — 19 delova"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_saving": true,
+            "note": "Specijalna akcija — 40% popusta, uštedite 1.900 RSD"
+          }
+        },
+        "trust": {
+          "type": "trust_badges",
+          "settings": {
+            "image_url_1": "",
+            "emoji_1": "🎁",
+            "title_1": "Hit poklon",
+            "text_1": "Stiže u kutiji, spreman za poklon",
+            "image_url_2": "",
+            "emoji_2": "📸",
+            "title_2": "100% kao na slici",
+            "text_2": "Bez iznenađenja i skrivenih mana",
+            "image_url_3": "",
+            "emoji_3": "🚚",
+            "title_3": "Ekspresna dostava",
+            "text_3": "Na vašoj adresi za 1–2 dana"
+          }
+        },
+        "stock": {
+          "type": "stock",
+          "settings": {
+            "text": "🔴 Požurite! Po akcijskoj ceni ostalo je još samo",
+            "count": "8 komada",
+            "show_bar": true,
+            "percent": 20
+          }
+        },
+        "buy": {
+          "type": "buy",
+          "settings": {
+            "action": "cart",
+            "show_quantity": true,
+            "pulse": true,
+            "button_label": "NARUČI KAMION -40%",
+            "sold_out_label": "Rasprodato",
+            "unavailable_label": "Nedostupno",
+            "adding_label": "Dodajem…",
+            "added_label": "Dodato u korpu",
+            "cart_label": "Idi na korpu",
+            "button_color": "#e8352b",
+            "button_text_color": "#ffffff",
+            "note": "🔒 Plaćanje pouzećem — platite tek kada paket stigne"
+          }
+        },
+        "countdown": {
+          "type": "countdown",
+          "settings": {
+            "title": "AKCIJA -40% SE USKORO ZAVRŠAVA!",
+            "subtitle": "Cena od 2.890 RSD važi dok traju zalihe",
+            "deadline": "",
+            "rolling_hours": 48
+          }
+        },
+        "description": {
+          "type": "description",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "stars",
+        "title",
+        "usps",
+        "price",
+        "trust",
+        "stock",
+        "buy",
+        "countdown",
+        "description"
+      ],
+      "name": "Proizvod",
+      "settings": {
+        "product": "",
+        "media_position": "left",
+        "media_fit": "contain",
+        "show_thumbnails": true,
+        "thumbnails_per_row": 5,
+        "media_radius": 0,
+        "enable_zoom": true,
+        "show_discount_badge": false,
+        "sticky_info": false,
+        "accent_color": "#1a56b8",
+        "enable_sticky_atc": true,
+        "sticky_button_label": "NARUČI KAMION -40%",
+        "sticky_button_color": "#e8352b",
+        "padding_top": 0,
+        "padding_bottom": 24
+      }
+    },
+    "image_hook": {
+      "type": "cro-media-with-text",
+      "name": "Slika — umesto telefona",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/01_kamion_hook.jpg",
+        "image_url": "",
+        "image_alt": "Dečak se igra kamionom koji se rasklopi u trkačku stazu",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Velika avantura za male ljubitelje automobilčića",
+        "highlight_words": "Velika avantura",
+        "text": "<p>Pretvorite običnu igru u uzbudljivu trkačku avanturu! Kamion se u nekoliko jednostavnih koraka pretvara u <strong>trkačku stazu sa parkingom, rampom i mehanizmom za lansiranje</strong> autića.</p><p>Sa čak <strong>19 delova i 3 metalna automobilčića</strong>, ovaj 2 u 1 set pruža mališanima bezbroj mogućnosti za kreativnu i maštovitu igru — bez ekrana.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1a56b8",
+        "highlight_color": "#fff1b8",
+        "button_color": "#e8352b",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "icons": {
+      "type": "cro-icons-with-content",
+      "blocks": {
+        "i1": {
+          "type": "item",
+          "settings": {
+            "emoji": "🚛",
+            "title": "2 u 1 dizajn",
+            "text": "<p>Kamion koji se pretvara u trkačku stazu.</p>"
+          }
+        },
+        "i2": {
+          "type": "item",
+          "settings": {
+            "emoji": "🏎️",
+            "title": "3 metalna autića",
+            "text": "<p>Spremna za uzbudljive trke.</p>"
+          }
+        },
+        "i3": {
+          "type": "item",
+          "settings": {
+            "emoji": "🏁",
+            "title": "Mehanizam za lansiranje",
+            "text": "<p>Pritisni dugme, pokreni autić i započni trku!</p>"
+          }
+        },
+        "i4": {
+          "type": "item",
+          "settings": {
+            "emoji": "🧩",
+            "title": "19 delova",
+            "text": "<p>Zabavno sastavljanje i istraživanje.</p>"
+          }
+        },
+        "i5": {
+          "type": "item",
+          "settings": {
+            "emoji": "🧠",
+            "title": "Podstiče razvoj",
+            "text": "<p>Koordinaciju, finu motoriku i kreativnost.</p>"
+          }
+        },
+        "i6": {
+          "type": "item",
+          "settings": {
+            "emoji": "❤️",
+            "title": "Zabava bez ekrana",
+            "text": "<p>Maštovita i aktivna igra.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "i1",
+        "i2",
+        "i3",
+        "i4",
+        "i5",
+        "i6"
+      ],
+      "name": "Ikone — prednosti",
+      "settings": {
+        "heading": "Zašto će ga mališani obožavati",
+        "heading_alignment": "center",
+        "columns": "3",
+        "icon_size": 56,
+        "background_color": "#ffffff",
+        "accent_color": "#1a56b8",
+        "highlight_color": "#fff1b8",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_2u1": {
+      "type": "cro-media-with-text",
+      "name": "Slika — 2 u 1",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/03_kamion_dva_u_jedan.jpg",
+        "image_url": "",
+        "image_alt": "Kamion se rasklopi u trkačku stazu — 2 u 1",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "right",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Od kamiona do trkačke staze za nekoliko trenutaka",
+        "highlight_words": "trkačke staze",
+        "text": "<p>Otvori kamion, sastavi stazu, postavi automobilčiće i neka trka počne!</p><p>Vozilo se rasklapa u <strong>šarenu podlogu sa stazom</strong>, a kada se igra završi, staza se <strong>ponovo sklopi u kamion</strong> — bez nereda po sobi.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1a56b8",
+        "highlight_color": "#fff1b8",
+        "button_color": "#e8352b",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "ticker": {
+      "type": "cro-ticker",
+      "blocks": {
+        "t1": {
+          "type": "item",
+          "settings": {
+            "text": "Kamion + trkačka staza",
+            "icon": ""
+          }
+        },
+        "t2": {
+          "type": "item",
+          "settings": {
+            "text": "3 metalna autića",
+            "icon": ""
+          }
+        },
+        "t3": {
+          "type": "item",
+          "settings": {
+            "text": "Lansiranje na dugme",
+            "icon": ""
+          }
+        },
+        "t4": {
+          "type": "item",
+          "settings": {
+            "text": "19 delova",
+            "icon": ""
+          }
+        },
+        "t5": {
+          "type": "item",
+          "settings": {
+            "text": "Igra bez ekrana",
+            "icon": ""
+          }
+        },
+        "t6": {
+          "type": "item",
+          "settings": {
+            "text": "Plaćanje pouzećem",
+            "icon": ""
+          }
+        }
+      },
+      "block_order": [
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "t5",
+        "t6"
+      ],
+      "name": "Traka — prednosti",
+      "settings": {
+        "background_color": "#1a56b8",
+        "text_color": "#ffffff",
+        "outer_background": "#ffffff",
+        "speed": 50,
+        "direction": "left",
+        "bar_padding": 16,
+        "aria_label": "Prednosti proizvoda",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_rampa": {
+      "type": "cro-media-with-text",
+      "name": "Slika — rampa",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/05_kamion_rampa.jpg",
+        "image_url": "",
+        "image_alt": "Autići jure niz rampu — katapult ih ispaljuje preko staze",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Pokreni autić pritiskom na dugme",
+        "highlight_words": "pritiskom na dugme",
+        "text": "<p>Na početku staze nalazi se <strong>mehanizam za lansiranje</strong>. Postavite autić i pritisnite dugme kako biste ga poslali niz stazu.</p><p>Autići jure preko staze i spuštaju se <strong>niz rampu</strong> — a deca se takmiče čiji će stići najdalje.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1a56b8",
+        "highlight_color": "#fff1b8",
+        "button_color": "#e8352b",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_parking": {
+      "type": "cro-media-with-text",
+      "name": "Slika — parking",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/06_kamion_parking.jpg",
+        "image_url": "",
+        "image_alt": "Parking, staza i rampa — autići se parkiraju u garaži",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "right",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Parking, staza i rampa",
+        "highlight_words": "Parking",
+        "text": "<p>Posle trke autići se <strong>parkiraju u garaži</strong> — svaki na svoje mesto.</p><p>Deca uređuju prostor za vožnju, raspoređuju dodatke i <strong>smišljaju nove misije</strong>. Svaka igra je drugačija.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1a56b8",
+        "highlight_color": "#fff1b8",
+        "button_color": "#e8352b",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_odozgo": {
+      "type": "cro-media-with-text",
+      "name": "Slika — pogled odozgo",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/07_kamion_odozgo.jpg",
+        "image_url": "",
+        "image_alt": "Pogled odozgo: garaža i trkačka staza",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Ceo grad za trke na jednom mestu",
+        "highlight_words": "na jednom mestu",
+        "text": "<p><strong>Staza sa katapultom</strong> — lansiranje autića pritiskom na dugme.</p><p><strong>Kružna podloga</strong> — šarene oznake, strelice i polja za igru.</p><p><strong>Garaža i parking</strong> — mesto za odmor posle trke.</p><p>Uz igru dete razvija <strong>koordinaciju, finu motoriku i kreativnost</strong>.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1a56b8",
+        "highlight_color": "#fff1b8",
+        "button_color": "#e8352b",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_gift": {
+      "type": "cro-media-with-text",
+      "name": "Slika — hit poklon",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/02_kamion_poklon.jpg",
+        "image_url": "",
+        "image_alt": "Dečak se igra kamionom i trkačkom stazom na tepihu",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "right",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Poklon od kog se neće odvajati",
+        "highlight_words": "neće odvajati",
+        "text": "<p>Kamion, staza i autići u jednom setu — <strong>idealan poklon</strong> za rođendan, Novu godinu i posebne prilike.</p><p>Namenjen je deci <strong>od 3 godine</strong>. Poklonite mališanima uzbuđenje, kreativnost i nezaboravne trkačke avanture!</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1a56b8",
+        "highlight_color": "#fff1b8",
+        "button_color": "#e8352b",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_box": {
+      "type": "cro-media-with-text",
+      "name": "Slika — u kutiji",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/04_kamion_u_kutiji.jpg",
+        "image_url": "",
+        "image_alt": "Sadržaj kutije: kamion, staza, garaža i 3 metalna autića",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Sve što dobijate u kutiji",
+        "highlight_words": "u kutiji",
+        "text": "<p>Komplet od 19 delova — sve je spremno za igru čim otvorite kutiju:</p><p>✔ Kamion koji se rasklopi u podlogu sa stazom<br>✔ Staza sa mehanizmom za lansiranje<br>✔ Rampa i stubovi za stazu<br>✔ Garaža i parking<br>✔ 3 metalna autića</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1a56b8",
+        "highlight_color": "#fff1b8",
+        "button_color": "#e8352b",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "big_image": {
+      "type": "cro-media-with-text",
+      "name": "Velika slika",
+      "settings": {
+        "video_url": "",
+        "image_url": "",
+        "image_alt": "Kamion + staza + 3 metalna autića — akcija -40%, 2.890 RSD",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "auto",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "",
+        "highlight_words": "",
+        "text": "",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1a56b8",
+        "highlight_color": "#fff1b8",
+        "button_color": "#e8352b",
+        "padding_top": 8,
+        "padding_bottom": 8,
+        "image": "shopify://shop_images/08_kamion_ponuda.jpg"
+      }
+    },
+    "spec": {
+      "type": "cro-spec-table",
+      "blocks": {
+        "r1": {
+          "type": "row",
+          "settings": {
+            "name": "Model",
+            "value": "MH2103 – Dog Track"
+          }
+        },
+        "r2": {
+          "type": "row",
+          "settings": {
+            "name": "Vrsta igračke",
+            "value": "Rasklopivi kamion sa podlogom i trkačkom stazom"
+          }
+        },
+        "r3": {
+          "type": "row",
+          "settings": {
+            "name": "Motiv",
+            "value": "Patrolne šape"
+          }
+        },
+        "r4": {
+          "type": "row",
+          "settings": {
+            "name": "Vozila u kompletu",
+            "value": "3 metalna autića"
+          }
+        },
+        "r5": {
+          "type": "row",
+          "settings": {
+            "name": "Oznaka kompleta na ambalaži",
+            "value": "19 PCS"
+          }
+        },
+        "r6": {
+          "type": "row",
+          "settings": {
+            "name": "Pokretanje autića",
+            "value": "Lansiranje pritiskom na dugme"
+          }
+        },
+        "r7": {
+          "type": "row",
+          "settings": {
+            "name": "Uzrast prema ambalaži",
+            "value": "3+ godine"
+          }
+        },
+        "r8": {
+          "type": "row",
+          "settings": {
+            "name": "Dimenzije pakovanja",
+            "value": "39 × 25,5 × 9 cm"
+          }
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7",
+        "r8"
+      ],
+      "name": "Specifikacija",
+      "settings": {
+        "heading": "Karakteristike kompleta",
+        "heading_alignment": "left",
+        "disclaimer": "Moguća su manja odstupanja u nijansama boja između stvarnog proizvoda i prikaza na slikama.*",
+        "accent_color": "#1a56b8",
+        "name_background": "#eaf1fb",
+        "border_color": "#c9daf3",
+        "background_color": "#ffffff",
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "declaration": {
+      "type": "cro-declaration",
+      "blocks": {
+        "d1": {
+          "type": "row",
+          "settings": {
+            "label": "Naziv artikla:",
+            "value": "Kamion i trkačka staza 2 u 1 sa 3 metalna autića MH2103"
+          }
+        },
+        "d2": {
+          "type": "row",
+          "settings": {
+            "label": "Zemlja porekla:",
+            "value": "Kina"
+          }
+        },
+        "d3": {
+          "type": "row",
+          "settings": {
+            "label": "Uvoznik:",
+            "value": "BINGE DOO"
+          }
+        },
+        "d4": {
+          "type": "row",
+          "settings": {
+            "label": "Proizvođač:",
+            "value": "Kina"
+          }
+        }
+      },
+      "block_order": [
+        "d1",
+        "d2",
+        "d3",
+        "d4"
+      ],
+      "name": "Deklaracija",
+      "settings": {
+        "heading": "Deklaracija proizvoda",
+        "background_color": "#ffffff",
+        "padding_top": 30,
+        "padding_bottom": 40
+      }
+    },
+    "wave": {
+      "type": "cro-wave-divider",
+      "name": "Razdelnik",
+      "settings": {
+        "wave_color": "#eaf1fb",
+        "background_color": "#ffffff",
+        "height": 60,
+        "flip": false
+      }
+    },
+    "reviews": {
+      "type": "cro-social-reviews",
+      "blocks": {
+        "c1": {
+          "type": "review",
+          "settings": {
+            "avatar_url": "",
+            "name": "",
+            "time": "",
+            "text": "",
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1080,
+            "reactions": ""
+          }
+        }
+      },
+      "block_order": [
+        "c1"
+      ],
+      "disabled": true,
+      "name": "Komentari kupaca",
+      "settings": {
+        "badge": "NAJNOVIJI UTISCI",
+        "heading": "Roditelji kažu: konačno igra bez ekrana",
+        "highlight_words": "bez ekrana",
+        "columns": 3,
+        "autoplay": false,
+        "autoplay_speed": 6,
+        "accent_color": "#1a56b8",
+        "highlight_color": "#fff1b8",
+        "background_color": "#eaf1fb",
+        "padding_top": 30,
+        "padding_bottom": 30
+      }
+    },
+    "faq": {
+      "type": "cro-faq",
+      "blocks": {
+        "q1": {
+          "type": "question",
+          "settings": {
+            "question": "Kako se igra?",
+            "answer": "<p>Otvorite kamion i rasklopite ga u podlogu sa stazom. Postavite autić na početak staze i <strong>pritisnite dugme</strong> — mehanizam ga lansira niz stazu. Posle igre sve se ponovo sklopi u kamion.</p>",
+            "open_by_default": false
+          }
+        },
+        "q2": {
+          "type": "question",
+          "settings": {
+            "question": "Da li se dobijaju autići?",
+            "answer": "<p>Da, komplet uključuje <strong>tri metalna autića</strong>.</p>",
+            "open_by_default": false
+          }
+        },
+        "q3": {
+          "type": "question",
+          "settings": {
+            "question": "Za koji uzrast je namenjen?",
+            "answer": "<p>Prema ambalaži, preporučeni uzrast je <strong>3+ godine</strong>. Komplet sadrži sitne delove, pa preporučujemo igru uz nadzor odrasle osobe.</p>",
+            "open_by_default": false
+          }
+        },
+        "q4": {
+          "type": "question",
+          "settings": {
+            "question": "Na šta se odnose navedene dimenzije?",
+            "answer": "<p><strong>39 × 25,5 × 9 cm</strong> su dimenzije pakovanja.</p>",
+            "open_by_default": false
+          }
+        },
+        "q5": {
+          "type": "question",
+          "settings": {
+            "question": "Koliko delova ima komplet?",
+            "answer": "<p>Komplet ima <strong>19 delova</strong>: kamion sa podlogom, delove staze sa mehanizmom za lansiranje, rampu, stubove i 3 metalna autića.</p>",
+            "open_by_default": false
+          }
+        },
+        "q6": {
+          "type": "question",
+          "settings": {
+            "question": "Mogu li da platim pouzećem?",
+            "answer": "<p>Da. Paket plaćate kuriru pri preuzimanju — bez kartice i bez avansa. Porudžbine primljene do 14h šaljemo istog dana, isporuka je za <strong>1–2 radna dana</strong>.</p>",
+            "open_by_default": false
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "name": "Česta pitanja",
+      "settings": {
+        "heading": "Često postavljana pitanja",
+        "highlight_words": "",
+        "default_icon_url": "",
+        "max_width": 900,
+        "accent_color": "#1a56b8",
+        "highlight_color": "#fff1b8",
+        "background_color": "#ffffff",
+        "padding_top": 28,
+        "padding_bottom": 16
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_hook",
+    "icons",
+    "image_2u1",
+    "ticker",
+    "image_rampa",
+    "image_parking",
+    "image_odozgo",
+    "image_gift",
+    "image_box",
+    "big_image",
+    "spec",
+    "declaration",
+    "wave",
+    "reviews",
+    "faq"
+  ]
+}
