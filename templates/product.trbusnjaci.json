@@ -1,0 +1,766 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "cro-product-main",
+      "blocks": {
+        "stars": {
+          "type": "stars",
+          "disabled": true,
+          "settings": {
+            "rating": 4.8,
+            "star_color": "#00b67a",
+            "label": "ocene kupaca"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "usps": {
+          "type": "usp_list",
+          "settings": {
+            "item_1": "💪 Trbušnjaci kod kuće — bez teretane i bez ičije pomoći",
+            "item_2": "🧲 Vakuumske stopice drže spravu za pod — bez bušenja",
+            "item_3": "📏 Podesiva visina valjaka po vašoj meri",
+            "item_4": "🎁 Gumena traka za ruke i leđa stiže u kompletu"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_saving": true,
+            "note": "Specijalna akcija — 40% popusta, uštedite 1.300 RSD"
+          }
+        },
+        "trust": {
+          "type": "trust_badges",
+          "settings": {
+            "image_url_1": "",
+            "emoji_1": "🏠",
+            "title_1": "Trening kod kuće",
+            "text_1": "Bez članarine i odlaska u teretanu",
+            "image_url_2": "",
+            "emoji_2": "📸",
+            "title_2": "100% kao na slici",
+            "text_2": "Bez iznenađenja i skrivenih mana",
+            "image_url_3": "",
+            "emoji_3": "🚚",
+            "title_3": "Ekspresna dostava",
+            "text_3": "Na vašoj adresi za 1–2 dana"
+          }
+        },
+        "stock": {
+          "type": "stock",
+          "settings": {
+            "text": "🔴 Požurite! Po akcijskoj ceni ostalo je još samo",
+            "count": "9 komada",
+            "show_bar": true,
+            "percent": 20
+          }
+        },
+        "buy": {
+          "type": "buy",
+          "settings": {
+            "action": "cart",
+            "show_quantity": true,
+            "pulse": true,
+            "button_label": "NARUČI SPRAVU -40%",
+            "sold_out_label": "Rasprodato",
+            "unavailable_label": "Nedostupno",
+            "adding_label": "Dodajem…",
+            "added_label": "Dodato u korpu",
+            "cart_label": "Idi na korpu",
+            "button_color": "#e3342f",
+            "button_text_color": "#ffffff",
+            "note": "🔒 Plaćanje pouzećem — platite tek kada paket stigne"
+          }
+        },
+        "countdown": {
+          "type": "countdown",
+          "settings": {
+            "title": "AKCIJA -40% SE USKORO ZAVRŠAVA!",
+            "subtitle": "Cena od 1.990 RSD važi dok traju zalihe",
+            "deadline": "",
+            "rolling_hours": 48
+          }
+        },
+        "description": {
+          "type": "description",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "stars",
+        "title",
+        "usps",
+        "price",
+        "trust",
+        "stock",
+        "buy",
+        "countdown",
+        "description"
+      ],
+      "name": "Proizvod",
+      "settings": {
+        "product": "",
+        "media_position": "left",
+        "media_fit": "contain",
+        "show_thumbnails": true,
+        "thumbnails_per_row": 5,
+        "media_radius": 0,
+        "enable_zoom": true,
+        "show_discount_badge": false,
+        "sticky_info": false,
+        "accent_color": "#1c1c1c",
+        "enable_sticky_atc": true,
+        "sticky_button_label": "NARUČI SPRAVU -40%",
+        "sticky_button_color": "#e3342f",
+        "padding_top": 0,
+        "padding_bottom": 24
+      }
+    },
+    "image_hook": {
+      "type": "cro-media-with-text",
+      "name": "Slika — trening kod kuće",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/01_trbusnjaci_hook.jpg",
+        "image_url": "",
+        "image_alt": "Žena radi trbušnjake na spravi sa vakuumskim držačem kod kuće",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Trbušnjaci kod kuće, bez teretane",
+        "highlight_words": "bez teretane",
+        "text": "<p>Znate taj osećaj — legnete da radite trbušnjake, a noge vam stalno lete sa poda. Pa se zakačite ispod kauča, ili zamolite nekog da vam drži stopala.</p><p>Ova sprava to rešava: <strong>zalepi se za pod i čvrsto drži vaša stopala</strong>, a vi se fokusirate samo na vežbu. Trening stomaka za 15 minuta, u dnevnoj sobi.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1c1c1c",
+        "highlight_color": "#ffe7a1",
+        "button_color": "#e3342f",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "icons": {
+      "type": "cro-icons-with-content",
+      "blocks": {
+        "i1": {
+          "type": "item",
+          "settings": {
+            "emoji": "🧲",
+            "title": "Vakuumske stopice",
+            "text": "<p>Drže spravu za pod — bez bušenja i šrafova.</p>"
+          }
+        },
+        "i2": {
+          "type": "item",
+          "settings": {
+            "emoji": "📏",
+            "title": "Podesiva visina",
+            "text": "<p>Namestite valjke po visini i dužini nogu.</p>"
+          }
+        },
+        "i3": {
+          "type": "item",
+          "settings": {
+            "emoji": "☁️",
+            "title": "Mekani valjci",
+            "text": "<p>Memorijska pena sa TPR protivkliznim slojem — udobno i bez žuljanja.</p>"
+          }
+        },
+        "i4": {
+          "type": "item",
+          "settings": {
+            "emoji": "💪",
+            "title": "Gumena traka",
+            "text": "<p>Dodatne vežbe za ruke, ramena i leđa.</p>"
+          }
+        },
+        "i5": {
+          "type": "item",
+          "settings": {
+            "emoji": "🛡️",
+            "title": "Nerđajući čelik 304",
+            "text": "<p>Čvrsta konstrukcija koja nosi do 150 kg.</p>"
+          }
+        },
+        "i6": {
+          "type": "item",
+          "settings": {
+            "emoji": "⏱️",
+            "title": "Postavite za minut",
+            "text": "<p>Spustite na pod, pritisnite polugu — spremno.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "i1",
+        "i2",
+        "i3",
+        "i4",
+        "i5",
+        "i6"
+      ],
+      "name": "Ikone — prednosti",
+      "settings": {
+        "heading": "Zašto baš ova sprava",
+        "heading_alignment": "center",
+        "columns": "3",
+        "icon_size": 56,
+        "background_color": "#ffffff",
+        "accent_color": "#1c1c1c",
+        "highlight_color": "#ffe7a1",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_noge": {
+      "type": "cro-media-with-text",
+      "name": "Slika — nemaš ko da drži noge",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/02_trbusnjaci_noge.jpg",
+        "image_url": "",
+        "image_alt": "Muškarac radi trbušnjake sa stopalima ispod valjaka sprave",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "right",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Nemaš ko da ti drži noge?",
+        "highlight_words": "drži noge",
+        "text": "<p>Vakuumske stopice drže <strong>umesto partnera</strong>. Stopala zavučete ispod valjaka i radite pravilne trbušnjake — bez cimanja, bez klizanja.</p><p>Kada su noge fiksirane, <strong>sav napor ide u stomak</strong>, a ne u vrat i leđa.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1c1c1c",
+        "highlight_color": "#ffe7a1",
+        "button_color": "#e3342f",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_vakuum": {
+      "type": "cro-media-with-text",
+      "name": "Slika — vakuumske stopice",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/03_trbusnjaci_vakuum.jpg",
+        "image_url": "",
+        "image_alt": "Žena vežba sa gumenom trakom dok vakuumske stopice drže spravu za pod",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Drži se za pod, ne za vas",
+        "highlight_words": "za pod",
+        "text": "<p><strong>1. Spustite</strong> spravu na ravan, gladak pod.</p><p><strong>2. Pritisnite polugu</strong> — vakuumske stopice se prilepe za podlogu.</p><p><strong>3. Vežbajte</strong> — kada završite, otpustite polugu i sprava se lako odvaja.</p><p>Deklarisana jačina vakuumskog držača je <strong>do 50 kg</strong>. Bez bušenja, bez šrafova i bez tragova na podu — najbolje drži na <strong>pločicama, laminatu i parketu</strong>.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1c1c1c",
+        "highlight_color": "#ffe7a1",
+        "button_color": "#e3342f",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "ticker": {
+      "type": "cro-ticker",
+      "blocks": {
+        "t1": {
+          "type": "item",
+          "settings": {
+            "text": "Vakuumske stopice",
+            "icon": ""
+          }
+        },
+        "t2": {
+          "type": "item",
+          "settings": {
+            "text": "Podesiva visina",
+            "icon": ""
+          }
+        },
+        "t3": {
+          "type": "item",
+          "settings": {
+            "text": "Nosivost do 150 kg",
+            "icon": ""
+          }
+        },
+        "t4": {
+          "type": "item",
+          "settings": {
+            "text": "Gumena traka u kompletu",
+            "icon": ""
+          }
+        },
+        "t5": {
+          "type": "item",
+          "settings": {
+            "text": "Trening kod kuće",
+            "icon": ""
+          }
+        },
+        "t6": {
+          "type": "item",
+          "settings": {
+            "text": "Plaćanje pouzećem",
+            "icon": ""
+          }
+        }
+      },
+      "block_order": [
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "t5",
+        "t6"
+      ],
+      "name": "Traka — prednosti",
+      "settings": {
+        "background_color": "#1c1c1c",
+        "text_color": "#ffc21a",
+        "outer_background": "#ffffff",
+        "speed": 50,
+        "direction": "left",
+        "bar_padding": 16,
+        "aria_label": "Prednosti proizvoda",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_visina": {
+      "type": "cro-media-with-text",
+      "name": "Slika — podesiva visina",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/04_trbusnjaci_visina.jpg",
+        "image_url": "",
+        "image_alt": "Stopala ispod valjaka sprave za trbušnjake na podu",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "right",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Podesite visinu za sebe",
+        "highlight_words": "za sebe",
+        "text": "<p>Stub ima <strong>više rupa za podešavanje</strong>, pa valjke namestite tačno po dužini svojih nogu — za niže i više, za početnike i iskusne.</p><p>Valjci od <strong>memorijske pene sa TPR protivkliznim slojem</strong> drže stopala čvrsto i udobno, bez žuljanja i crvenih tragova.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1c1c1c",
+        "highlight_color": "#ffe7a1",
+        "button_color": "#e3342f",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_set": {
+      "type": "cro-media-with-text",
+      "name": "Slika — šta je u setu",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/05_trbusnjaci_set.jpg",
+        "image_url": "",
+        "image_alt": "Delovi sprave: mekani valjci, podesivi stub, vakuumske stopice i gumena traka",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Sve što vam treba za trening stomaka",
+        "highlight_words": "za trening stomaka",
+        "text": "<p>Dobijate kompletan set — spreman za vežbanje čim ga otvorite:</p><p>✔ Valjci od memorijske pene sa TPR slojem<br>✔ Stub od nerđajućeg čelika 304 sa podesivom visinom<br>✔ Vakuumske stopice<br>✔ Gumena traka sa ručkama za ruke i leđa</p><p>Uz traku radite i <strong>veslanje, vežbe za ramena i bicepse</strong> — jedna sprava, ceo trening. Dimenzije su samo <strong>28 × 38 × 8 cm</strong>, pa posle treninga stane u fioku ili ispod kreveta.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1c1c1c",
+        "highlight_color": "#ffe7a1",
+        "button_color": "#e3342f",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_offer": {
+      "type": "cro-media-with-text",
+      "name": "Slika — akcija",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/06_trbusnjaci_ponuda.jpg",
+        "image_url": "",
+        "image_alt": "Sprava za trbušnjake sa vakuumskim držačem i gumenom trakom — akcija -40%",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "right",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Teretana u fioci za 1.990 RSD",
+        "highlight_words": "1.990 RSD",
+        "text": "<p>Sprava je sada po akcijskoj ceni od <strong>1.990 RSD umesto 3.290 RSD</strong> — manje od jedne mesečne članarine u teretani.</p><p>Plaćate tek kada vam paket stigne — <strong>pouzećem</strong>, bez kartice i avansa.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#1c1c1c",
+        "highlight_color": "#ffe7a1",
+        "button_color": "#e3342f",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "spec": {
+      "type": "cro-spec-table",
+      "blocks": {
+        "r1": {
+          "type": "row",
+          "settings": {
+            "name": "Tip",
+            "value": "Sprava za trening stomaka sa vakuumskim držačem"
+          }
+        },
+        "r2": {
+          "type": "row",
+          "settings": {
+            "name": "Kataloški broj",
+            "value": "LEDX800"
+          }
+        },
+        "r3": {
+          "type": "row",
+          "settings": {
+            "name": "Materijal konstrukcije",
+            "value": "Nerđajući čelik 304"
+          }
+        },
+        "r4": {
+          "type": "row",
+          "settings": {
+            "name": "Materijal oslonaca",
+            "value": "TPR i memorijska pena"
+          }
+        },
+        "r5": {
+          "type": "row",
+          "settings": {
+            "name": "Boja",
+            "value": "Tamnosiva i crna"
+          }
+        },
+        "r6": {
+          "type": "row",
+          "settings": {
+            "name": "Dimenzije",
+            "value": "28 × 38 × 8 cm"
+          }
+        },
+        "r7": {
+          "type": "row",
+          "settings": {
+            "name": "Težina",
+            "value": "2,8 kg"
+          }
+        },
+        "r8": {
+          "type": "row",
+          "settings": {
+            "name": "Maksimalna nosivost",
+            "value": "150 kg"
+          }
+        },
+        "r9": {
+          "type": "row",
+          "settings": {
+            "name": "Jačina vakuumskog držača",
+            "value": "Do 50 kg (deklarisano)"
+          }
+        },
+        "r10": {
+          "type": "row",
+          "settings": {
+            "name": "Podloga",
+            "value": "Ravne, glatke površine — pločice, laminat, parket"
+          }
+        },
+        "r11": {
+          "type": "row",
+          "settings": {
+            "name": "Sadržaj paketa",
+            "value": "Sprava sa valjcima, gumena traka sa ručkama"
+          }
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7",
+        "r8",
+        "r9",
+        "r10",
+        "r11"
+      ],
+      "name": "Specifikacija",
+      "settings": {
+        "heading": "Specifikacija",
+        "heading_alignment": "left",
+        "disclaimer": "Moguća su manja odstupanja u nijansama boja između stvarnog proizvoda i prikaza na slikama.*",
+        "accent_color": "#1c1c1c",
+        "name_background": "#fff6db",
+        "border_color": "#f0e2b6",
+        "background_color": "#ffffff",
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "declaration": {
+      "type": "cro-declaration",
+      "blocks": {
+        "d1": {
+          "type": "row",
+          "settings": {
+            "label": "Naziv artikla:",
+            "value": "Sprava za trening stomaka sa vakuumskim držačem"
+          }
+        },
+        "d2": {
+          "type": "row",
+          "settings": {
+            "label": "Kataloški broj:",
+            "value": "LEDX800"
+          }
+        },
+        "d3": {
+          "type": "row",
+          "settings": {
+            "label": "Zemlja porekla:",
+            "value": "Kina"
+          }
+        },
+        "d4": {
+          "type": "row",
+          "settings": {
+            "label": "Zemlja uvoza:",
+            "value": "Srbija"
+          }
+        },
+        "d5": {
+          "type": "row",
+          "settings": {
+            "label": "Uvoznik:",
+            "value": "BINGE DOO"
+          }
+        },
+        "d6": {
+          "type": "row",
+          "settings": {
+            "label": "Proizvođač:",
+            "value": "Kina"
+          }
+        }
+      },
+      "block_order": [
+        "d1",
+        "d2",
+        "d3",
+        "d4",
+        "d5",
+        "d6"
+      ],
+      "name": "Deklaracija",
+      "settings": {
+        "heading": "Deklaracija proizvoda",
+        "background_color": "#ffffff",
+        "padding_top": 30,
+        "padding_bottom": 40
+      }
+    },
+    "wave": {
+      "type": "cro-wave-divider",
+      "name": "Razdelnik",
+      "settings": {
+        "wave_color": "#fff6db",
+        "background_color": "#ffffff",
+        "height": 60,
+        "flip": false
+      }
+    },
+    "reviews": {
+      "type": "cro-social-reviews",
+      "blocks": {
+        "c1": {
+          "type": "review",
+          "settings": {
+            "avatar_url": "",
+            "name": "",
+            "time": "",
+            "text": "",
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1080,
+            "reactions": ""
+          }
+        }
+      },
+      "block_order": [
+        "c1"
+      ],
+      "disabled": true,
+      "name": "Komentari kupaca",
+      "settings": {
+        "badge": "NAJNOVIJI UTISCI",
+        "heading": "Kupci kažu: konačno trbušnjaci kod kuće",
+        "highlight_words": "kod kuće",
+        "columns": 3,
+        "autoplay": false,
+        "autoplay_speed": 6,
+        "accent_color": "#1c1c1c",
+        "highlight_color": "#ffe7a1",
+        "background_color": "#fff6db",
+        "padding_top": 30,
+        "padding_bottom": 30
+      }
+    },
+    "faq": {
+      "type": "cro-faq",
+      "blocks": {
+        "q1": {
+          "type": "question",
+          "settings": {
+            "question": "Na kojim podovima drže vakuumske stopice?",
+            "answer": "<p>Najbolje drže na <strong>ravnim, glatkim površinama</strong> — pločice, laminat, lakirani parket, linoleum. Na tepihu, itisonu i hrapavim podlogama vakuum ne može da se uhvati.</p>",
+            "open_by_default": false
+          }
+        },
+        "q2": {
+          "type": "question",
+          "settings": {
+            "question": "Da li sprava klizi tokom vežbanja?",
+            "answer": "<p>Ne, ako je pod čist i gladak. Pre vežbanja obrišite podlogu i stopice, spustite spravu i <strong>pritisnite polugu</strong> — stopice se čvrsto prilepe.</p>",
+            "open_by_default": false
+          }
+        },
+        "q3": {
+          "type": "question",
+          "settings": {
+            "question": "Da li mora da se buši ili šrafi?",
+            "answer": "<p>Ne. Sprava se drži isključivo vakuumom — <strong>bez bušenja, šrafova i tragova</strong> na podu. Kada završite, otpustite polugu i sklonite je.</p>",
+            "open_by_default": false
+          }
+        },
+        "q4": {
+          "type": "question",
+          "settings": {
+            "question": "Koliko kilograma podnosi?",
+            "answer": "<p>Maksimalna nosivost sprave je <strong>150 kg</strong>, a deklarisana jačina vakuumskog držača je do 50 kg. Konstrukcija je od nerđajućeg čelika 304.</p>",
+            "open_by_default": false
+          }
+        },
+        "q5": {
+          "type": "question",
+          "settings": {
+            "question": "Za koga je namenjena?",
+            "answer": "<p>Za početnike i one koji već vežbaju. Visinu valjaka podešavate po svojoj meri, a gumenom trakom dodajete vežbe za ruke i leđa.</p>",
+            "open_by_default": false
+          }
+        },
+        "q6": {
+          "type": "question",
+          "settings": {
+            "question": "Koliko prostora zauzima?",
+            "answer": "<p>Vrlo malo — dimenzije su <strong>28 × 38 × 8 cm</strong>, a težina 2,8 kg. Posle treninga stane u fioku, ormar ili ispod kreveta.</p>",
+            "open_by_default": false
+          }
+        },
+        "q7": {
+          "type": "question",
+          "settings": {
+            "question": "Mogu li da platim pouzećem?",
+            "answer": "<p>Da. Paket plaćate kuriru pri preuzimanju — bez kartice i bez avansa. Porudžbine primljene do 14h šaljemo istog dana, isporuka je za <strong>1–2 radna dana</strong>.</p>",
+            "open_by_default": false
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6",
+        "q7"
+      ],
+      "name": "Česta pitanja",
+      "settings": {
+        "heading": "Često postavljana pitanja",
+        "highlight_words": "",
+        "default_icon_url": "",
+        "max_width": 900,
+        "accent_color": "#1c1c1c",
+        "highlight_color": "#ffe7a1",
+        "background_color": "#ffffff",
+        "padding_top": 28,
+        "padding_bottom": 16
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_hook",
+    "icons",
+    "image_noge",
+    "image_vakuum",
+    "ticker",
+    "image_visina",
+    "image_set",
+    "image_offer",
+    "spec",
+    "declaration",
+    "wave",
+    "reviews",
+    "faq"
+  ]
+}
