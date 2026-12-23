@@ -38,7 +38,7 @@
           "type": "price",
           "settings": {
             "show_saving": true,
-            "note": "Specijalna akcija — 40% popusta, uštedite 1.300 RSD"
+            "note": "Specijalna akcija — 40% popusta, uštedite 2.000 RSD"
           }
         },
         "trust": {
@@ -88,7 +88,7 @@
           "type": "countdown",
           "settings": {
             "title": "AKCIJA -40% SE USKORO ZAVRŠAVA!",
-            "subtitle": "Cena od 1.990 RSD važi dok traju zalihe",
+            "subtitle": "Cena od 2.990 RSD važi dok traju zalihe",
             "deadline": "",
             "rolling_hours": 48
           }
@@ -378,7 +378,7 @@
         "text_alignment": "left",
         "heading": "Poklon koji se otvara kao pravi atelje",
         "highlight_words": "pravi atelje",
-        "text": "<p>Savršen poklon za <strong>rođendan, Novu godinu ili polazak u školu</strong> — dete otvori kofer i odmah ima ceo atelje pred sobom.</p><p>Set je sada po akcijskoj ceni od <strong>1.990 RSD umesto 3.290 RSD</strong>, a plaćate tek kada vam paket stigne — <strong>pouzećem</strong>, bez kartice i avansa.</p>",
+        "text": "<p>Savršen poklon za <strong>rođendan, Novu godinu ili polazak u školu</strong> — dete otvori kofer i odmah ima ceo atelje pred sobom.</p><p>Set je sada po akcijskoj ceni od <strong>2.990 RSD umesto 4.990 RSD</strong>, a plaćate tek kada vam paket stigne — <strong>pouzećem</strong>, bez kartice i avansa.</p>",
         "button_label": "",
         "button_link": "",
         "background_color": "#ffffff",
