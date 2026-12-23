@@ -1,0 +1,655 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "cro-product-main",
+      "blocks": {
+        "stars": {
+          "type": "stars",
+          "disabled": true,
+          "settings": {
+            "rating": 4.8,
+            "star_color": "#00b67a",
+            "label": "ocene kupaca"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "usps": {
+          "type": "usp_list",
+          "settings": {
+            "item_1": "🎨 145 delova — bojice, flomasteri, tempere, pastele i vodene boje",
+            "item_2": "🦄 Čvrst aluminijumski kofer sa jednorogom i drškom",
+            "item_3": "🗂️ Otvara se na 2 nivoa — svaka boja ima svoje mesto",
+            "item_4": "✅ Netoksične boje, bezbedne za decu od 3 godine"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_saving": true,
+            "note": "Specijalna akcija — 40% popusta, uštedite 1.300 RSD"
+          }
+        },
+        "trust": {
+          "type": "trust_badges",
+          "settings": {
+            "image_url_1": "",
+            "emoji_1": "🎁",
+            "title_1": "Hit poklon",
+            "text_1": "Za rođendan, Novu godinu ili polazak u školu",
+            "image_url_2": "",
+            "emoji_2": "📸",
+            "title_2": "100% kao na slici",
+            "text_2": "Bez iznenađenja i skrivenih mana",
+            "image_url_3": "",
+            "emoji_3": "🚚",
+            "title_3": "Ekspresna dostava",
+            "text_3": "Na vašoj adresi za 1–2 dana"
+          }
+        },
+        "stock": {
+          "type": "stock",
+          "settings": {
+            "text": "🔴 Požurite! Po akcijskoj ceni ostalo je još samo",
+            "count": "7 komada",
+            "show_bar": true,
+            "percent": 20
+          }
+        },
+        "buy": {
+          "type": "buy",
+          "settings": {
+            "action": "cart",
+            "show_quantity": true,
+            "pulse": true,
+            "button_label": "NARUČI SET -40%",
+            "sold_out_label": "Rasprodato",
+            "unavailable_label": "Nedostupno",
+            "adding_label": "Dodajem…",
+            "added_label": "Dodato u korpu",
+            "cart_label": "Idi na korpu",
+            "button_color": "#e8449a",
+            "button_text_color": "#ffffff",
+            "note": "🔒 Plaćanje pouzećem — platite tek kada paket stigne"
+          }
+        },
+        "countdown": {
+          "type": "countdown",
+          "settings": {
+            "title": "AKCIJA -40% SE USKORO ZAVRŠAVA!",
+            "subtitle": "Cena od 1.990 RSD važi dok traju zalihe",
+            "deadline": "",
+            "rolling_hours": 48
+          }
+        },
+        "description": {
+          "type": "description",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "stars",
+        "title",
+        "usps",
+        "price",
+        "trust",
+        "stock",
+        "buy",
+        "countdown",
+        "description"
+      ],
+      "name": "Proizvod",
+      "settings": {
+        "product": "",
+        "media_position": "left",
+        "media_fit": "contain",
+        "show_thumbnails": true,
+        "thumbnails_per_row": 5,
+        "media_radius": 0,
+        "enable_zoom": true,
+        "show_discount_badge": false,
+        "sticky_info": false,
+        "accent_color": "#4f3357",
+        "enable_sticky_atc": true,
+        "sticky_button_label": "NARUČI SET -40%",
+        "sticky_button_color": "#e8449a",
+        "padding_top": 0,
+        "padding_bottom": 24
+      }
+    },
+    "image_hook": {
+      "type": "cro-media-with-text",
+      "name": "Slika — mala umetnica",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/01_umetnicki_hook.jpg",
+        "image_url": "",
+        "image_alt": "Devojčica crta pored otvorenog umetničkog kofera sa jednorogom",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Pravi umetnički kofer za malu umetnicu",
+        "highlight_words": "malu umetnicu",
+        "text": "<p>Otvorite magičan svet mašte i kreativnosti. U jednom koferu dete dobija <strong>sve što mu treba za crtanje, bojenje, skiciranje i slikanje</strong>.</p><p>Bez traženja bojica po kući i bez polomljenih flomastera — <strong>145 delova</strong>, i svaki ima svoje mesto.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#4f3357",
+        "highlight_color": "#fbd3ea",
+        "button_color": "#e8449a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "icons": {
+      "type": "cro-icons-with-content",
+      "blocks": {
+        "i1": {
+          "type": "item",
+          "settings": {
+            "emoji": "🎨",
+            "title": "145 delova",
+            "text": "<p>Bojice, flomasteri, tempere, pastele, vodene boje i četkice.</p>"
+          }
+        },
+        "i2": {
+          "type": "item",
+          "settings": {
+            "emoji": "🧳",
+            "title": "Aluminijumski kofer",
+            "text": "<p>Ojačani metalni uglovi i sigurnosne kopče čuvaju pribor.</p>"
+          }
+        },
+        "i3": {
+          "type": "item",
+          "settings": {
+            "emoji": "🗂️",
+            "title": "Dva nivoa",
+            "text": "<p>Otvara se na više etaža — sve je pregledno i na dohvat ruke.</p>"
+          }
+        },
+        "i4": {
+          "type": "item",
+          "settings": {
+            "emoji": "✅",
+            "title": "Netoksično",
+            "text": "<p>Antialergijske boje, bezbedne za decu od 3 godine.</p>"
+          }
+        },
+        "i5": {
+          "type": "item",
+          "settings": {
+            "emoji": "👜",
+            "title": "Drška za nošenje",
+            "text": "<p>Kod bake i deke, na put, u vrtić ili školu.</p>"
+          }
+        },
+        "i6": {
+          "type": "item",
+          "settings": {
+            "emoji": "🦄",
+            "title": "Motiv jednoroga",
+            "text": "<p>Roze kofer koji deca obožavaju na prvi pogled.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "i1",
+        "i2",
+        "i3",
+        "i4",
+        "i5",
+        "i6"
+      ],
+      "name": "Ikone — prednosti",
+      "settings": {
+        "heading": "Zašto je ovaj set hit kod dece i roditelja",
+        "heading_alignment": "center",
+        "columns": "3",
+        "icon_size": 56,
+        "background_color": "#ffffff",
+        "accent_color": "#4f3357",
+        "highlight_color": "#fbd3ea",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_case": {
+      "type": "cro-media-with-text",
+      "name": "Slika — kofer na 2 nivoa",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/02_umetnicki_kofer.jpg",
+        "image_url": "",
+        "image_alt": "Otvoren aluminijumski kofer sa 145 delova na dva nivoa",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "right",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "145 delova u jednom metalnom koferu",
+        "highlight_words": "metalnom koferu",
+        "text": "<p>Kofer se lagano <strong>otvara na dva nivoa</strong>, pa dete odmah vidi sve boje i bira koju želi — a svaki deo ima <strong>svoje namensko ležište</strong>.</p><p>Čvrsta aluminijumska konstrukcija sa <strong>ojačanim uglovima i sigurnosnim kopčama</strong> čuva pribor od lomljenja i gubitka. Kada se igra završi, sve se vraća na svoje mesto i kofer se zatvori.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#4f3357",
+        "highlight_color": "#fbd3ea",
+        "button_color": "#e8449a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "ticker": {
+      "type": "cro-ticker",
+      "blocks": {
+        "t1": {
+          "type": "item",
+          "settings": {
+            "text": "145 delova",
+            "icon": ""
+          }
+        },
+        "t2": {
+          "type": "item",
+          "settings": {
+            "text": "Aluminijumski kofer",
+            "icon": ""
+          }
+        },
+        "t3": {
+          "type": "item",
+          "settings": {
+            "text": "Netoksične boje",
+            "icon": ""
+          }
+        },
+        "t4": {
+          "type": "item",
+          "settings": {
+            "text": "Za decu 3+",
+            "icon": ""
+          }
+        },
+        "t5": {
+          "type": "item",
+          "settings": {
+            "text": "Savršen poklon",
+            "icon": ""
+          }
+        },
+        "t6": {
+          "type": "item",
+          "settings": {
+            "text": "Plaćanje pouzećem",
+            "icon": ""
+          }
+        }
+      },
+      "block_order": [
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "t5",
+        "t6"
+      ],
+      "name": "Traka — prednosti",
+      "settings": {
+        "background_color": "#4f3357",
+        "text_color": "#ffffff",
+        "outer_background": "#ffffff",
+        "speed": 50,
+        "direction": "left",
+        "bar_padding": 16,
+        "aria_label": "Prednosti proizvoda",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_contents": {
+      "type": "cro-media-with-text",
+      "name": "Slika — šta ima u setu",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/03_umetnicki_sadrzaj.jpg",
+        "image_url": "",
+        "image_alt": "Sadržaj seta: drvene bojice, tempere, mini flomasteri, četkice i palete",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "left",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Šta sve ima u setu?",
+        "highlight_words": "u setu",
+        "text": "<p>✔ 28 drvenih bojica intenzivnih nijansi<br>✔ 33 mini flomastera sa perivim mastilom<br>✔ 24 voštane/uljane pastele<br>✔ 24 tempere u aluminijumskim tubama<br>✔ 24 suve vodene boje u paletama<br>✔ 4 različite četkice za slikanje<br>✔ 2 palete za mešanje boja u obliku cvetića<br>✔ Rezač, gumica i grafitna olovka</p><p>Flomasteri imaju <strong>perivo mastilo</strong> — fleke sa ruku i stola lako se skidaju.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#4f3357",
+        "highlight_color": "#fbd3ea",
+        "button_color": "#e8449a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_gift": {
+      "type": "cro-media-with-text",
+      "name": "Slika — poklon",
+      "settings": {
+        "video_url": "",
+        "image": "shopify://shop_images/04_umetnicki_poklon.jpg",
+        "image_url": "",
+        "image_alt": "Devojčica slika za stolom pored kofera sa jednorogom",
+        "image_width": 1080,
+        "image_height": 1080,
+        "autoplay": true,
+        "allow_sound": true,
+        "media_ratio": "1",
+        "media_position": "right",
+        "media_width": 50,
+        "width": "page",
+        "text_alignment": "left",
+        "heading": "Poklon koji se otvara kao pravi atelje",
+        "highlight_words": "pravi atelje",
+        "text": "<p>Savršen poklon za <strong>rođendan, Novu godinu ili polazak u školu</strong> — dete otvori kofer i odmah ima ceo atelje pred sobom.</p><p>Set je sada po akcijskoj ceni od <strong>1.990 RSD umesto 3.290 RSD</strong>, a plaćate tek kada vam paket stigne — <strong>pouzećem</strong>, bez kartice i avansa.</p>",
+        "button_label": "",
+        "button_link": "",
+        "background_color": "#ffffff",
+        "accent_color": "#4f3357",
+        "highlight_color": "#fbd3ea",
+        "button_color": "#e8449a",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "spec": {
+      "type": "cro-spec-table",
+      "blocks": {
+        "r1": {
+          "type": "row",
+          "settings": {
+            "name": "Tip",
+            "value": "Dečiji umetnički set za crtanje i slikanje"
+          }
+        },
+        "r2": {
+          "type": "row",
+          "settings": {
+            "name": "Broj delova",
+            "value": "145"
+          }
+        },
+        "r3": {
+          "type": "row",
+          "settings": {
+            "name": "Dimenzije kofera",
+            "value": "Pribl. 34,5 × 23,5 × 9 cm"
+          }
+        },
+        "r4": {
+          "type": "row",
+          "settings": {
+            "name": "Materijal kućišta",
+            "value": "Ojačani aluminijum + ABS"
+          }
+        },
+        "r5": {
+          "type": "row",
+          "settings": {
+            "name": "Motiv",
+            "value": "Jednorog (roze)"
+          }
+        },
+        "r6": {
+          "type": "row",
+          "settings": {
+            "name": "Preporučeni uzrast",
+            "value": "3+ godine"
+          }
+        },
+        "r7": {
+          "type": "row",
+          "settings": {
+            "name": "Sadržaj paketa",
+            "value": "28 drvenih bojica, 33 mini flomastera, 24 pastele, 24 tempere, 24 vodene boje, 4 četkice, 2 palete, rezač, gumica, grafitna olovka"
+          }
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7"
+      ],
+      "name": "Specifikacija",
+      "settings": {
+        "heading": "Specifikacija",
+        "heading_alignment": "left",
+        "disclaimer": "Moguća su manja odstupanja u nijansama boja između stvarnog proizvoda i prikaza na slikama.*",
+        "accent_color": "#4f3357",
+        "name_background": "#f7ecf6",
+        "border_color": "#ecd3ea",
+        "background_color": "#ffffff",
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "declaration": {
+      "type": "cro-declaration",
+      "blocks": {
+        "d1": {
+          "type": "row",
+          "settings": {
+            "label": "Naziv artikla:",
+            "value": "Dečiji umetnički set za crtanje i slikanje – aluminijumski kofer 145 delova (jednorog)"
+          }
+        },
+        "d2": {
+          "type": "row",
+          "settings": {
+            "label": "Zemlja porekla:",
+            "value": "Kina"
+          }
+        },
+        "d3": {
+          "type": "row",
+          "settings": {
+            "label": "Zemlja uvoza:",
+            "value": "Srbija"
+          }
+        },
+        "d4": {
+          "type": "row",
+          "settings": {
+            "label": "Uvoznik:",
+            "value": "QIANG SHENG HENG D.O.O"
+          }
+        },
+        "d5": {
+          "type": "row",
+          "settings": {
+            "label": "Proizvođač:",
+            "value": "Kina"
+          }
+        }
+      },
+      "block_order": [
+        "d1",
+        "d2",
+        "d3",
+        "d4",
+        "d5"
+      ],
+      "name": "Deklaracija",
+      "settings": {
+        "heading": "Deklaracija proizvoda",
+        "background_color": "#ffffff",
+        "padding_top": 30,
+        "padding_bottom": 40
+      }
+    },
+    "wave": {
+      "type": "cro-wave-divider",
+      "name": "Razdelnik",
+      "settings": {
+        "wave_color": "#f7ecf6",
+        "background_color": "#ffffff",
+        "height": 60,
+        "flip": false
+      }
+    },
+    "reviews": {
+      "type": "cro-social-reviews",
+      "blocks": {
+        "c1": {
+          "type": "review",
+          "settings": {
+            "avatar_url": "",
+            "name": "",
+            "time": "",
+            "text": "",
+            "image_url": "",
+            "image_width": 1080,
+            "image_height": 1080,
+            "reactions": ""
+          }
+        }
+      },
+      "block_order": [
+        "c1"
+      ],
+      "disabled": true,
+      "name": "Komentari kupaca",
+      "settings": {
+        "badge": "NAJNOVIJI UTISCI",
+        "heading": "Roditelji kažu: sve boje na jednom mestu",
+        "highlight_words": "na jednom mestu",
+        "columns": 3,
+        "autoplay": false,
+        "autoplay_speed": 6,
+        "accent_color": "#4f3357",
+        "highlight_color": "#fbd3ea",
+        "background_color": "#f7ecf6",
+        "padding_top": 30,
+        "padding_bottom": 30
+      }
+    },
+    "faq": {
+      "type": "cro-faq",
+      "blocks": {
+        "q1": {
+          "type": "question",
+          "settings": {
+            "question": "Šta se sve nalazi u koferu?",
+            "answer": "<p>28 drvenih bojica, 33 mini flomastera, 24 voštane/uljane pastele, 24 tempere u tubama, 24 suve vodene boje, 4 četkice, 2 palete za mešanje, rezač, gumica i grafitna olovka — ukupno <strong>145 delova</strong>.</p>",
+            "open_by_default": false
+          }
+        },
+        "q2": {
+          "type": "question",
+          "settings": {
+            "question": "Za koji uzrast je namenjen?",
+            "answer": "<p>Preporučeni uzrast je <strong>3+ godine</strong>. Set sadrži sitne delove i rezač, pa za najmlađe preporučujemo crtanje uz nadzor odrasle osobe.</p>",
+            "open_by_default": false
+          }
+        },
+        "q3": {
+          "type": "question",
+          "settings": {
+            "question": "Da li su boje bezbedne za decu?",
+            "answer": "<p>Da. Sve boje i materijali su <strong>netoksični i antialergijski</strong>, a flomasteri imaju perivo mastilo koje se lako skida sa ruku i stola.</p>",
+            "open_by_default": false
+          }
+        },
+        "q4": {
+          "type": "question",
+          "settings": {
+            "question": "Koliki je kofer?",
+            "answer": "<p>Kofer je dimenzija približno <strong>34,5 × 23,5 × 9 cm</strong>, ima dršku i sigurnosne kopče, pa se lako nosi kod bake i deke, na put ili u vrtić.</p>",
+            "open_by_default": false
+          }
+        },
+        "q5": {
+          "type": "question",
+          "settings": {
+            "question": "Da li je dobar za poklon?",
+            "answer": "<p>Apsolutno — kofer sa jednorogom je <strong>hit poklon za rođendan, Novu godinu ili polazak u školu</strong>. Dete ga otvori i odmah ima ceo atelje pred sobom.</p>",
+            "open_by_default": false
+          }
+        },
+        "q6": {
+          "type": "question",
+          "settings": {
+            "question": "Mogu li da platim pouzećem?",
+            "answer": "<p>Da. Paket plaćate kuriru pri preuzimanju — bez kartice i bez avansa. Porudžbine primljene do 14h šaljemo istog dana, isporuka je za <strong>1–2 radna dana</strong>.</p>",
+            "open_by_default": false
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "name": "Česta pitanja",
+      "settings": {
+        "heading": "Često postavljana pitanja",
+        "highlight_words": "",
+        "default_icon_url": "",
+        "max_width": 900,
+        "accent_color": "#4f3357",
+        "highlight_color": "#fbd3ea",
+        "background_color": "#ffffff",
+        "padding_top": 28,
+        "padding_bottom": 16
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_hook",
+    "icons",
+    "image_case",
+    "ticker",
+    "image_contents",
+    "image_gift",
+    "spec",
+    "declaration",
+    "wave",
+    "reviews",
+    "faq"
+  ]
+}
